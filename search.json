@@ -1223,7 +1223,7 @@
     "href": "portfolio/week-12.html",
     "title": "Community Communication Challenge",
     "section": "",
-    "text": "Memfasilitasi community communication melintasi perbedaan dan power menuju action yang layak.",
+    "text": "CatatanCatatan draf\n\n\n\nKonteks proyek visual novel dan diskusi saya dengan Rendy tercatat pada Week 3–4. Pandangan anggota teknis, koordinator, dan calon pemain belum terdokumentasi. Bagian itu ditulis sebagai pertanyaan atau rencana untuk divalidasi, bukan sebagai hasil rapat.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1233,52 +1233,74 @@
     "objectID": "portfolio/week-12.html#kompetensi-target",
     "href": "portfolio/week-12.html#kompetensi-target",
     "title": "Community Communication Challenge",
-    "section": "",
-    "text": "Memfasilitasi community communication melintasi perbedaan dan power menuju action yang layak.",
+    "section": "Kompetensi target",
+    "text": "Kompetensi target\nMemisahkan fakta, interpretasi, nilai, dan posisi; lalu merancang deliberasi yang memberi ruang bagi kepentingan serta perbedaan pendapat dalam kelompok.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-12.html#evidence-wajib",
-    "href": "portfolio/week-12.html#evidence-wajib",
+    "objectID": "portfolio/week-12.html#community-map",
+    "href": "portfolio/week-12.html#community-map",
     "title": "Community Communication Challenge",
-    "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nCommunity person map dan fact/story/value/position.\nSedikitnya tiga frames dan lima options.\nDeliberation evidence, safeguard, action, dan review plan.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 12 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "section": "Community map",
+    "text": "Community map\nTopik deliberasi: bagaimana membuat good ending dan bad ending terasa berbeda, pilihan pemain bermakna, dan cerita tetap dapat diterapkan dalam proyek visual novel.\n\n\n\n\n\n\n\n\n\n\nPerson/role\nFact yang tersedia\nStory atau interpretasi\nValue/interest\nPosition atau hal yang perlu divalidasi\n\n\n\n\nSaya, story writer\nDi Week 3 saya menyampaikan kekhawatiran tentang karakter yang selamat pada good ending\nJika karakter selamat tanpa dasar, konsekuensi cerita mungkin terasa lemah\nKonsistensi cerita dan konsekuensi pilihan\nAwalnya menginginkan hanya MC yang selamat pada kedua ending\n\n\nRendy, story writer\nDi Week 3 Rendy mengusulkan agar satu karakter dapat selamat pada good ending karena pilihan sebelumnya\nJika semua karakter lain mati pada kedua ending, perbedaan ending mungkin kurang terasa\nPerbedaan ending dan dampak pilihan pemain\nSatu karakter lain dapat diselamatkan melalui pilihan pemain sebelumnya\n\n\nAnggota teknis\nBelum ada masukan teknis yang tercatat\nBelum diketahui apakah cabang cerita yang diusulkan mudah diterapkan\nPerlu divalidasi: kejelasan kondisi cabang dan kemampuan implementasi\nTanyakan apa batas teknisnya\n\n\nKoordinator kelompok\nBelum ada keputusan atau arahan yang tercatat\nBelum diketahui apakah konsep perlu dipersempit agar mudah dikoordinasikan\nPerlu divalidasi: scope, pembagian tugas, dan waktu integrasi\nTanyakan keputusan apa yang perlu difinalkan\n\n\nCalon pemain/reviewer\nBelum ada hasil playtest yang tercatat\nBelum diketahui apakah perbedaan ending terasa jelas bagi pemain\nPerlu divalidasi: pemahaman alur dan dampak pilihan\nTanyakan bagian ending yang dipahami atau membingungkan",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-12.html#konteks-performance",
-    "href": "portfolio/week-12.html#konteks-performance",
+    "objectID": "portfolio/week-12.html#tiga-frames",
+    "href": "portfolio/week-12.html#tiga-frames",
     "title": "Community Communication Challenge",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Tiga frames",
+    "text": "Tiga frames\n\nKonsekuensi cerita: bagaimana pilihan pemain menghasilkan akibat yang masuk akal?\nPengalaman pemain: apakah good ending dan bad ending terasa cukup berbeda?\nKelayakan kelompok: apakah cabang cerita dapat dijelaskan dan diterapkan oleh tim?\n\nKetiga frame ini membantu membahas masalah dari beberapa sudut tanpa menjadikan salah satu anggota sebagai penyebab masalah.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-12.html#evidence",
-    "href": "portfolio/week-12.html#evidence",
+    "objectID": "portfolio/week-12.html#lima-options",
+    "href": "portfolio/week-12.html#lima-options",
     "title": "Community Communication Challenge",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Lima options",
+    "text": "Lima options\n\nSatu karakter dapat selamat pada good ending jika pilihan pemain sebelumnya memenuhi kondisi tertentu; pada bad ending hanya MC yang selamat.\nTidak ada karakter lain yang selamat pada kedua ending, tetapi konsekuensi pilihan pemain ditunjukkan melalui perubahan hubungan atau adegan.\nBuat satu cabang pendek sebagai prototype untuk melihat apakah kondisi pilihan mudah dipahami.\nMinta calon pemain membaca atau mencoba bagian ending, lalu catat bagian yang membingungkan.\nTunda penguncian ending sampai penulis, anggota teknis, dan koordinator memberikan masukan.\n\nOption 1 sesuai dengan kompromi yang tercatat dalam diskusi saya dan Rendy. Option tersebut belum menjadi keputusan seluruh kelompok.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-12.html#analisis-komunikasi",
-    "href": "portfolio/week-12.html#analisis-komunikasi",
+    "objectID": "portfolio/week-12.html#rencana-deliberasi",
+    "href": "portfolio/week-12.html#rencana-deliberasi",
     "title": "Community Communication Challenge",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "section": "Rencana deliberasi",
+    "text": "Rencana deliberasi\nDalam diskusi kelompok, saya akan:\n\nmeminta tiap anggota menjelaskan kebutuhan atau batasnya tanpa dipotong;\nmerangkum pendapat masing-masing dan memberi kesempatan untuk mengoreksi;\nmembedakan fakta yang sudah tercatat dari dugaan tentang pemain atau kemampuan teknis;\nmembandingkan options berdasarkan konsekuensi cerita, pengalaman pemain, dan kelayakan kerja;\nmencatat persetujuan, keberatan, dan pertanyaan yang belum terjawab.\n\nCommon ground sementara: cerita perlu menjaga konsekuensi, pilihan pemain perlu terasa berarti, dan rancangan harus cukup jelas bagi kelompok untuk diterapkan. Ini dugaan yang perlu dikonfirmasi oleh anggota lain.",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#sufficient-agreement-safeguards-dan-action",
+    "href": "portfolio/week-12.html#sufficient-agreement-safeguards-dan-action",
+    "title": "Community Communication Challenge",
+    "section": "Sufficient agreement, safeguards, dan action",
+    "text": "Sufficient agreement, safeguards, dan action\nBelum ada evidence deliberasi multipihak atau keputusan kelompok. Usulan langkah kecil adalah membuat prototype satu cabang ending dengan kondisi pilihan yang jelas, lalu meminta anggota teknis dan calon reviewer memeriksa alurnya.\nSafeguards yang diusulkan:\n\nberi setiap anggota kesempatan bicara sebelum voting atau keputusan;\nkritik rancangan, bukan pribadi yang mengusulkannya;\ncatat dissent dan pertanyaan yang belum selesai;\njangan menyatakan konsensus jika ada anggota yang belum menyetujui;\ntentukan penanggung jawab dan batas waktu setelah kelompok menyepakatinya.\n\nReview yang diusulkan: setelah prototype diperiksa, tanyakan apakah kondisi pilihan dapat diterapkan, apakah ending cukup berbeda, dan apakah pemain memahami konsekuensinya. Catat revisi yang disepakati serta dissent yang masih ada.",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#evidence-dan-refleksi",
+    "href": "portfolio/week-12.html#evidence-dan-refleksi",
+    "title": "Community Communication Challenge",
+    "section": "Evidence dan refleksi",
+    "text": "Evidence dan refleksi\n\nDiskusi saya dengan Rendy mengenai nasib karakter pada good ending dan bad ending tercatat pada portfolio Week 3.\nAdaptasi saya terhadap usulan Rendy tercatat pada portfolio Week 4.\nBelum ada transkrip rapat dengan anggota teknis, koordinator, atau calon pemain; belum ada hasil prototype atau playtest.\n\nSaya belajar bahwa kesepakatan dua orang belum otomatis menjadi kesepakatan seluruh kelompok. Saya perlu memeriksa kepentingan anggota lain dan mempertahankan keberatan yang belum selesai, bukan menganggap diam sebagai persetujuan.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1289,7 +1311,7 @@
     "href": "portfolio/week-12.html#penggunaan-ai",
     "title": "Community Communication Challenge",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Penggunaan AI\nAI membantu menyusun frames, options, dan pertanyaan deliberasi. AI tidak menentukan ending, tidak mewakili pendapat anggota lain, dan tidak membuktikan bahwa kelompok telah menyetujui suatu pilihan. Keputusan tetap perlu dibuat dan dikonfirmasi oleh kelompok.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1300,7 +1322,7 @@
     "href": "portfolio/week-12.html#feedback-dan-tindak-lanjut",
     "title": "Community Communication Challenge",
     "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "text": "Feedback dan tindak lanjut\nFeedback yang tercatat: Rendy menjelaskan bahwa satu karakter dapat selamat karena pilihan pemain sebelumnya. Penjelasan itu mengubah pemahaman saya tentang usulannya.\nAdaptation/replay: Saya menerima opsi yang menghubungkan keselamatan karakter dengan pilihan sebelumnya, karena dengan begitu konsekuensi cerita tetap ada. Opsi tersebut masih perlu dibahas bersama anggota kelompok lain.\nNext practice: Sebelum menyatakan ada kesepakatan kelompok, saya akan merangkum kepentingan tiap anggota dan meminta mereka mengoreksi rangkuman tersebut.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1311,7 +1333,7 @@
     "href": "portfolio/week-12.html#self-assessment",
     "title": "Community Communication Challenge",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\nPeta stakeholder selain saya dan Rendy masih perlu divalidasi\n\n\nObjective & State\n—\nBelum ada bukti state anggota lain dari deliberasi langsung\n\n\nRepertoire, Language & AI\n—\nRencana facilitation sudah disusun; belum diuji dalam rapat multipihak\n\n\nResponse & Adaptation\n—\nAdaptasi yang tercatat hanya berasal dari diskusi dua orang\n\n\nAgreement, Action & Relationship\n—\nBelum ada agreement, dissent, atau collective action multipihak yang terverifikasi\n\n\n\nTotal: — / 20. Lengkapi penilaian setelah deliberasi multipihak dilakukan.\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"

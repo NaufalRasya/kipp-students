@@ -1,25 +1,110 @@
 ---
 title: "Action & Agreement Challenge"
 week: 10
-status: "Belum dimulai"
+status: "Siap dinilai"
 self_score: "—"
 assessor_score: "—"
 description: "Barrier, authority, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
 ---
 
-## Kompetensi target
-
-Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eksplisit.
-
-## Evidence wajib
-
-- Barrier dan authority map.
-- Options dan trade-off yang dibahas.
-- Agreement dengan owner/deadline serta bukti action atau review.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+::: {.callout-note title="Catatan draf"}
+Draf ini melanjutkan kasus perjalanan pulang Owen. Desire-state dan response sebelumnya belum dikonfirmasi lewat percakapan lanjutan. Micro-agreement berikut adalah usulan untuk diuji, bukan kesepakatan atau tindakan yang sudah terjadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Kompetensi target
+
+Menemukan hambatan antara keinginan dan tindakan, lalu menyusun agreement yang jelas, realistis, dan menghormati pilihan kedua pihak.
+
+## Desire–action gap dan barrier map
+
+Dari catatan Week 5, pulang bersama membantu jika jadwal dan rute kami cocok. Namun, itu belum berarti kami sudah menyepakati sistem koordinasi tetap.
+
+| Barrier | Person yang berwenang | Dampak |
+|---|---|---|
+| Jadwal kuliah dan waktu pulang berbeda | Owen dan saya masing-masing mengatur jadwal sendiri | Tidak semua hari bisa pulang bersama |
+| Rute atau tujuan tidak cocok | Owen memilih cara pulangnya; saya menentukan perjalanan saya | Tawaran tumpangan tidak selalu sesuai |
+| Jadwal berubah mendadak | Masing-masing memberi kabar tentang perubahan yang diketahui | Informasi awal bisa tidak berlaku lagi |
+| Risiko merasa wajib menunggu atau menerima | Owen dapat menolak; saya dapat membatalkan jika perjalanan saya berubah | Perlu menjaga pilihan tetap bebas |
+
+**Authority:** Saya hanya dapat menawarkan tumpangan ketika perjalanan saya memang sesuai. Saya tidak dapat menjamin ketersediaan setiap hari. Owen tetap menentukan apakah tawaran itu cocok baginya.
+
+## Options dan trade-off
+
+1. **Tidak mengubah kebiasaan:** masing-masing mengatur transportasi sendiri. Tidak perlu koordinasi tambahan, tetapi ketidakpastian tetap ada.
+2. **Pesan sukarela saat jadwal cocok:** saya memberi kabar jika sudah tahu waktu dan arah pulang. Usahanya kecil, tetapi hanya membantu pada hari tertentu.
+3. **Membuat jadwal tetap:** lebih mudah diperkirakan, tetapi kurang fleksibel jika jadwal berubah dan bisa terasa seperti kewajiban.
+
+Opsi kedua tampak paling ringan sebagai percobaan, tetapi perlu ditanyakan kepada Owen terlebih dahulu.
+
+## Usulan micro-agreement
+
+**Status: usulan, belum disepakati.**
+
+> **Scope:** hanya pada hari ketika waktu dan arah perjalanan kami memang cocok.  
+> **Owner:** saya memberi kabar jika sudah mengetahui rencana pulang saya.  
+> **Action:** Owen bebas menerima, menolak, atau memilih transportasi lain.  
+> **Waktu:** pesan dikirim sebelum saya berangkat, jika memungkinkan.  
+> **Dependency:** jadwal, rute, dan kondisi perjalanan harus cocok.  
+> **Stop rule:** jika jadwal berubah atau salah satu pihak tidak nyaman, rencana dibatalkan tanpa kewajiban menunggu.  
+> **Review:** tanyakan setelah beberapa kesempatan apakah cara ini membantu atau justru menambah kerepotan.
+
+Micro-agreement ini belum boleh dicatat sebagai hasil sampai Owen benar-benar menyetujuinya.
+
+## Evidence dan adaptation
+
+Evidence yang tersedia adalah catatan di [portfolio Week 5](week-05.qmd), yang menyebut bahwa tumpangan membantu ketika jadwal kami sesuai. Catatan itu mendukung manfaat pada situasi tertentu, tetapi tidak membuktikan bahwa Owen menyetujui koordinasi tetap.
+
+Jika Owen mengatakan pesan tambahan merepotkan, saya akan memilih opsi pertama atau mencari cara lain yang ia anggap nyaman. Saya tidak akan mengubah keraguannya menjadi persetujuan.
+
+## Konteks performance
+
+**Tanggal dan setting:** Kasus awal terjadi setelah kuliah, pada episode yang dicatat di Week 5. Percakapan untuk menyepakati micro-agreement belum tercatat.
+
+**Persons dan relationship:** Saya dan Owen adalah teman kuliah. Tindakan perlu mempertahankan kebebasan masing-masing untuk memilih cara pulang.
+
+**Objective:** Menguji apakah pesan sukarela tentang waktu dan arah pulang dapat membantu tanpa menambah beban atau menciptakan kewajiban.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Owen dan saya sama-sama memiliki pilihan atas perjalanan masing-masing. Saya dapat menawarkan bantuan, tetapi tidak menetapkan keputusan Owen. |
+| Objective & state | Ada manfaat tumpangan pada situasi tertentu. Belum ada evidence bahwa Owen berkomitmen pada pengaturan baru. |
+| Repertoire & language | Pilihan disampaikan sebagai opsi, dengan ruang untuk menolak dan membatalkan. |
+| Response & adaptation | Respons nyata terhadap usulan ini belum tersedia. Rencana adaptasi adalah menghentikan atau mengubah opsi jika terasa merepotkan bagi Owen. |
+| Agreement/action | Belum ada agreement atau action baru. Isi tabel micro-agreement masih usulan untuk dibicarakan. |
+| Relationship outcome | Batas dan pilihan Owen tetap dihormati; dampak sebenarnya pada hubungan belum dapat dinilai. |
+
+## Penggunaan AI
+
+AI membantu menyusun barrier map dan membuat rancangan micro-agreement yang mencantumkan owner, action, waktu, dependency, dan review. Usulan ini belum pernah disepakati dengan Owen. AI tidak menentukan pilihan atau persetujuan target.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang tersedia:** Catatan Week 5 menyebut bahwa tumpangan membantu jika jadwal kami cocok. Belum ada feedback Owen mengenai usulan pesan koordinasi.
+
+**Adaptation/replay:** Tanyakan apakah Owen ingin menerima kabar saat perjalanan kami cocok. Jika tidak, saya akan menghormati pilihannya dan tidak mengirim pesan koordinasi rutin.
+
+**Next practice:** Saat menawarkan bantuan, pastikan target memahami bahwa ia bebas menerima atau menolak, lalu catat kesepakatan hanya setelah dikonfirmasi.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Batas kewenangan dan pilihan kedua pihak dijelaskan |
+| Objective & State | 3 | Perbedaan antara manfaat yang pernah dirasakan dan komitmen baru dijaga |
+| Repertoire, Language & AI | 3 | Opsi dan trade-off dijelaskan; penggunaan AI diungkapkan |
+| Response & Adaptation | 3 | Rencana penyesuaian dibuat, tetapi belum diuji dengan respons nyata |
+| Agreement, Action & Relationship | 3 | Micro-agreement dirinci sebagai usulan, bukan diklaim sudah disepakati |
+
+**Total: 15 / 20**
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

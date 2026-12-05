@@ -1,25 +1,114 @@
 ---
 title: "Desire-State Communication"
 week: 9
-status: "Belum dimulai"
+status: "Siap dinilai"
 self_score: "—"
 assessor_score: "—"
 description: "Current state, desired state, value, evidence, dan risk."
 categories: [TAIDA, Desire]
 ---
 
-## Kompetensi target
-
-Membangun desired state bersama target dan menghubungkannya dengan solution secara kredibel.
-
-## Evidence wajib
-
-- Current dan desired state milik person.
-- Feature–benefit–value–outcome chain.
-- Risk, evidence threshold, response, dan adaptation.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+::: {.callout-note title="Catatan draf"}
+Draf ini melanjutkan kasus Owen di Week 5–7. Bagian percakapan dan desired state target di bawah merupakan simulasi, bukan kutipan atau respons nyata. Ganti dengan respons asli jika sudah melakukan percakapan lanjutan.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Kompetensi target
+
+Menghubungkan solusi dengan hasil yang diinginkan target, sambil membahas evidence, risiko, dan batas yang perlu dijaga.
+
+## Current dan desired state
+
+| Elemen | Rumusan |
+|---|---|
+| Current state | Owen kadang perlu mencari atau menunggu transportasi setelah kuliah. Pulang bersama saya membantu jika jadwal dan rute cocok. |
+| Desired state | Memiliki gambaran lebih awal apakah ada opsi pulang bersama, tetapi tetap bebas memilih transportasi lain. **Rumusan ini masih perlu dikonfirmasi kepada Owen.** |
+| Value bagi target | Lebih sedikit ketidakpastian saat merencanakan perjalanan pulang, tanpa kewajiban untuk selalu pulang bersama. |
+| Acceptable risk | Jadwal dapat berubah atau tidak cocok; solusi tidak menjamin tumpangan setiap hari. |
+| Evidence threshold | Perlu melihat apakah informasi awal benar-benar membantu Owen merencanakan perjalanan. Belum ada hasil uji yang dapat dilaporkan. |
+
+## Feature–benefit–value–outcome chain
+
+**Feature:** Saya memberi kabar ketika sudah mengetahui perkiraan waktu dan arah pulang.  
+→ **Benefit:** Owen dapat memeriksa apakah jadwal kami cocok.  
+→ **Value:** Ia memiliki pilihan lebih awal tanpa harus menunggu atau berkomitmen.  
+→ **Outcome yang diharapkan:** Perjalanan pulang terasa lebih terencana pada hari-hari tertentu.
+
+Setiap hubungan di atas masih berupa hipotesis. Saya belum memiliki data untuk menyatakan bahwa cara ini mengurangi waktu tunggu.
+
+## Percakapan dan response
+
+**Simulasi percakapan, bukan transkrip aktual:**
+
+> **Saya:** “Kalau kamu bisa tahu lebih awal kapan ada opsi pulang bareng, apakah itu membantu?”  
+> **Owen:** “Mungkin membantu kalau jadwalnya cocok. Tapi aku tetap perlu bebas cari opsi lain kalau waktunya beda.”  
+> **Saya:** “Berarti yang penting ada informasi lebih awal, tanpa jadwal tetap atau kewajiban untuk selalu bareng?”  
+> **Owen:** “Iya, seperti itu.”
+
+Dalam simulasi ini, yang dicari target bukan tumpangan setiap hari, melainkan informasi awal dan kebebasan memilih. Ini akan menjadi signal Desire jika dikonfirmasi oleh Owen dalam percakapan nyata.
+
+## Risk dan adaptation
+
+Risiko utamanya adalah Owen merasa harus menunggu atau merasa berutang tumpangan. Jadwal saya juga bisa berubah, sehingga informasi yang diberikan tidak selalu menjamin perjalanan bersama.
+
+Karena itu, solusi dibatasi menjadi pemberitahuan sukarela saat saya memang tahu perkiraan waktu pulang. Saya tidak akan meminta Owen menunggu, menjanjikan tumpangan setiap hari, atau menganggap ia setuju sebelum bertanya.
+
+Jika Owen menganggap pesan tambahan merepotkan, saya akan menghentikan ide tersebut dan menanyakan cara yang lebih nyaman baginya.
+
+## Konteks performance
+
+**Tanggal dan setting:** Draf ini mengembangkan episode perjalanan pulang setelah kuliah yang dicatat pada Week 5. Percakapan lanjutan belum tercatat.
+
+**Persons dan relationship:** Saya dan Owen adalah teman kuliah. Saya menggunakan motor; Owen tidak selalu memiliki kendaraan untuk pulang.
+
+**Objective:** Memeriksa hasil seperti apa yang sebenarnya diinginkan Owen dan apakah pemberitahuan sukarela sesuai dengan kebutuhan serta batasnya.
+
+## Evidence
+
+- Riwayat masalah dan pengalaman pulang bersama dicatat pada [portfolio Week 5](week-05.qmd).
+- Hipotesis mekanisme dan pitch tercantum pada [portfolio Week 7](week-07.qmd).
+- Percakapan, desired state, serta respons di halaman ini adalah simulasi. Belum ada evidence percakapan lanjutan atau uji solusi.
+- Jika ide ini diuji, evidence yang dapat dicatat adalah pesan yang dikirim, apakah jadwal cocok, serta feedback Owen. Jangan mencatat lokasi pribadi yang tidak diperlukan.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Owen dipilih karena pengalaman perjalanan pulangnya telah dicatat. Saya berperan sebagai teman yang menawarkan pilihan, bukan menetapkan kebutuhan Owen. |
+| Objective & state | Masalah transportasi pernah diakui. Desired state pada draf ini masih hipotesis dan perlu dikonfirmasi sebelum menyatakan target berada pada Desire. |
+| Repertoire & language | Pertanyaan terbuka digunakan untuk mengetahui hasil yang diinginkan, bukan langsung menjual solusi. |
+| Response & adaptation | Dalam simulasi, keinginan untuk tetap bebas memilih mengubah solusi dari rencana tetap menjadi pemberitahuan sukarela. |
+| Agreement/action | Belum ada kesepakatan atau uji nyata. Langkah berikutnya adalah menanyakan apakah Owen ingin mencoba cara tersebut. |
+| Relationship outcome | Batas dan pilihan Owen dipertahankan; dampak sebenarnya pada hubungan belum diketahui. |
+
+## Penggunaan AI
+
+AI membantu menyusun value chain dan memikirkan risiko dari solusi. Contoh jawaban Owen ditandai sebagai simulasi, bukan ucapan asli. Tidak ada angka keberhasilan atau hasil uji yang dibuat. Keputusan untuk menggunakan atau menolak solusi tetap milik saya dan Owen.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang tersedia:** Catatan Week 5 menyebut bahwa tumpangan membantu ketika jadwal kami cocok. Feedback itu mendukung manfaat tumpangan dalam kondisi tertentu, tetapi belum membuktikan bahwa pemberitahuan awal merupakan solusi yang diinginkan.
+
+**Adaptation/replay:** Jika Owen menginginkan kebebasan memilih, saya akan memberi kabar hanya ketika jadwal saya sudah diketahui dan tidak meminta ia menunggu.
+
+**Next practice:** Tanyakan kepada Owen hasil apa yang paling ia inginkan sebelum menganggap solusi koordinasi cocok baginya.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Solusi disusun berdasarkan konteks hubungan dan masalah yang tercatat |
+| Objective & State | 3 | Current state dibedakan dari desired state yang masih perlu dikonfirmasi |
+| Repertoire, Language & AI | 3 | Draf memakai pertanyaan terbuka, membatasi klaim, dan menyatakan penggunaan AI |
+| Response & Adaptation | 3 | Simulasi menunjukkan bagaimana batas target dapat mengubah solusi |
+| Agreement, Action & Relationship | 3 | Kebebasan target dihormati; belum ada agreement atau tindakan uji nyata |
+
+**Total: 15 / 20**
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

@@ -1,25 +1,95 @@
 ---
 title: "Multi-Person Negotiation Challenge"
 week: 11
-status: "Belum dimulai"
+status: "Siap dinilai"
 self_score: "—"
 assessor_score: "—"
 description: "Stakeholder map, interests, options, trade-offs, dan agreement."
 categories: [Negotiation, Stakeholder]
 ---
 
-## Kompetensi target
-
-Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.
-
-## Evidence wajib
-
-- Stakeholder person map dan multi-state TAIDA.
-- Position–interest analysis, common ground, dan options.
-- Negotiation evidence, agreement/dissent, dan relationship review.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+::: {.callout-note title="Catatan draf"}
+Diskusi saya dan Rendy tentang ending cerita tercatat pada Week 3. Sudut pandang anggota teknis dan koordinator di bawah masih berupa dugaan untuk dipastikan. Jangan menganggapnya sebagai hasil rapat atau kutipan aktual sebelum dikonfirmasi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Kompetensi target
+
+Memfasilitasi beberapa orang dengan kepentingan dan batas berbeda, lalu mencari pilihan yang dapat dipertimbangkan bersama tanpa menghapus perbedaan pendapat.
+
+## Stakeholder dan multi-state map
+
+| Person | Position atau kebutuhan | Interest/constraint | Authority | State/evidence |
+|---|---|---|---|---|
+| Saya, story writer | Ingin konsekuensi cerita tetap terasa pada semua ending | Menjaga konsistensi alur dan dampak pilihan pemain | Menyusun bagian cerita bersama Rendy | Posisi tercatat di diskusi Week 3 |
+| Rendy, story writer | Ingin good ending terasa berbeda; satu karakter dapat selamat karena pilihan pemain sebelumnya | Pilihan pemain perlu punya dampak yang terlihat | Menyusun bagian cerita bersama saya | Posisi dan alasannya tercatat di Week 3 |
+| Anggota teknis | Perlu kondisi ending yang jelas untuk diterapkan | Kelogisan implementasi dan kejelasan cabang cerita | Dapat memberi masukan teknis; pandangan aktual belum tercatat | Belum diketahui |
+| Koordinator kelompok | Perlu konsep yang dapat disepakati untuk dilanjutkan dalam proyek | Kejelasan scope dan koordinasi tugas; pandangan aktual belum tercatat | Mengatur koordinasi kelompok; wewenang atas keputusan cerita perlu dikonfirmasi | Belum diketahui |
+
+**Catatan:** Posisi anggota teknis dan koordinator adalah pertanyaan untuk discovery, bukan fakta tentang pendapat mereka.
+
+## Position, interest, dan common ground
+
+Posisi awal saya adalah semua karakter selain MC tetap mati pada kedua ending agar konsekuensi cerita terjaga. Posisi Rendy adalah satu karakter lain dapat selamat pada good ending jika pilihan pemain sebelumnya mendukungnya.
+
+**Common ground sementara:** pilihan pemain perlu berdampak, kedua ending perlu terasa berbeda, dan kondisi cerita harus cukup jelas untuk diterapkan. Common ground ini didasarkan pada diskusi dua story writer; anggota lain belum mengonfirmasinya.
+
+## Negotiation evidence
+
+Ringkasan diskusi saya dengan Rendy yang dicatat pada [portfolio Week 3](week-03.qmd) menunjukkan perbedaan berikut:
+
+- Saya khawatir karakter yang tiba-tiba selamat akan melemahkan konsekuensi cerita.
+- Rendy menjelaskan bahwa karakter dapat diselamatkan melalui pilihan pemain sebelumnya.
+- Setelah memahami maksud tersebut, saya menerima opsi itu karena konsekuensi tetap ada dan good ending menjadi berbeda dari bad ending.
+
+Ringkasan ini bukan transkrip verbatim. Diskusi multipihak dengan anggota teknis dan koordinator belum tercatat.
+
+## Options dan trade-offs
+
+1. **Good ending memungkinkan satu karakter selamat melalui pilihan sebelumnya; bad ending hanya menyisakan MC.** Menjaga konsekuensi dan memberi dampak pada pilihan pemain. Kondisi cabang perlu diperjelas.
+2. **Semua ending hanya menyisakan MC.** Alurnya lebih sederhana, tetapi perbedaan good dan bad ending mungkin kurang terasa.
+3. **Tetapkan aturan cerita dahulu, lalu minta anggota teknis memeriksa kelayakannya sebelum konsep dikunci.** Membantu menemukan masalah implementasi lebih awal, tetapi membutuhkan konfirmasi anggota teknis.
+
+Opsi pertama sesuai dengan hasil diskusi saya dan Rendy di Week 3. Persetujuan pihak lain belum diketahui.
+
+## Usulan proses dan dissent
+
+**Usulan untuk dibawa ke diskusi kelompok:** pertahankan opsi pertama sebagai rancangan sementara, lalu minta anggota teknis memeriksa kondisi pilihan dan minta koordinator memastikan keputusan serta pembagian tugas tercatat.
+
+**Dissent yang perlu dicatat jika muncul:** anggota teknis mungkin menilai cabang pilihan terlalu rumit, atau koordinator mungkin meminta scope dipersempit. Belum ada dissent aktual dari mereka yang dapat saya laporkan.
+
+**Review:** setelah masukan kelompok diterima, periksa apakah aturan ending masih menjaga konsekuensi, mudah dijelaskan, dan dapat diterapkan. Catat siapa yang menyetujui, siapa yang belum setuju, serta bagian yang perlu direvisi.
+
+## Relationship review dan penggunaan AI
+
+Dalam diskusi dengan Rendy, saya mencoba memahami alasan di balik usulannya sebelum menyetujui perubahan. Untuk diskusi berikutnya, saya perlu memberi kesempatan kepada anggota teknis dan koordinator menjelaskan batas mereka sebelum menyimpulkan bahwa opsi sudah disepakati.
+
+AI dapat membantu membuat daftar pertanyaan atau opsi awal, tetapi tidak menentukan keputusan cerita atau menggantikan persetujuan anggota kelompok. Kesepakatan harus berasal dari para person yang terlibat.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang tercatat:** Rendy menjelaskan bahwa karakter yang selamat pada good ending bergantung pada pilihan pemain sebelumnya. Penjelasan itu mengubah pemahaman saya tentang usulannya.
+
+**Adaptation/replay:** Saya menerima bahwa satu karakter dapat selamat jika hal itu memang konsekuensi pilihan pemain, sambil mempertahankan perbedaan good dan bad ending.
+
+**Next practice:** Dalam diskusi kelompok berikutnya, saya akan merangkum kepentingan tiap orang dan meminta koreksi sebelum menyatakan bahwa kelompok sudah mencapai kesepakatan.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Dua story writer dan kepentingan masing-masing dapat dibedakan; pandangan stakeholder lain masih perlu dicari |
+| Objective & State | 3 | Perbedaan posisi dan alasan saya serta Rendy tercatat |
+| Repertoire, Language & AI | 3 | Saya mempertimbangkan paraphrase, pertanyaan klarifikasi, dan batas penggunaan AI |
+| Response & Adaptation | 3 | Penjelasan Rendy mengubah posisi saya |
+| Agreement, Action & Relationship | 3 | Ada kompromi dua pihak; kesepakatan multipihak belum dikonfirmasi |
+
+**Total: 15 / 20**
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

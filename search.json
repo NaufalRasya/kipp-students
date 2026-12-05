@@ -1421,7 +1421,7 @@
     "href": "portfolio/week-08.html",
     "title": "Portfolio Minggu 8 — UTS KIPP",
     "section": "",
-    "text": "TipMulai mengisi\n\n\n\nBaca instruksi UTS, jalankan ZIP sesuai NIM, lalu isi makalah dan lima laporan pada tabel berikut. Lihat contoh jawaban Minggu 8 untuk acuan struktur dan analisis. Halaman ini merupakan indeks serta refleksi lintas sesi; transkrip lengkap tetap berada dalam masing-masing laporan.",
+    "text": "CatatanCatatan bukti\n\n\n\nNama target dan berkas mengikuti PENUGASAN.md dari ZIP paket 2.0. Beberapa laporan yang ada masih menyebut transkrip parsial atau tanggal yang belum terverifikasi. Catat bagian yang belum lengkap apa adanya; jangan mengarang transkrip atau hasil pelaksanaan.",
     "crumbs": [
       "Beranda",
       "Portfolio Minggu 8 — UTS KIPP"
@@ -1432,7 +1432,7 @@
     "href": "portfolio/week-08.html#identitas-dan-status-paket",
     "title": "Portfolio Minggu 8 — UTS KIPP",
     "section": "Identitas dan status paket",
-    "text": "Identitas dan status paket\n\n\n\n\n\n\n\nElemen\nIsi mahasiswa\n\n\n\n\nNama\n[Isi]\n\n\nNIM\n[Isi sebagai teks; pertahankan nol di awal]\n\n\nKelas\n[Isi]\n\n\nPeriode/tanggal pelaksanaan\n[Isi tanggal aktual setiap sesi pada laporan]\n\n\nVersi bank/paket aktif\n[Salin dari PENUGASAN.md dalam ZIP Anda]\n\n\nModalitas\n[Teks/suara; sumber transkripsi]\n\n\nStatus pengumpulan\n[Belum diunggah/sudah diunggah; bukti bila tersedia]",
+    "text": "Identitas dan status paket\n\n\n\n\n\n\n\nElemen\nIsi mahasiswa\n\n\n\n\nNama\nNaufal Rasya\n\n\nNIM\n18225113\n\n\nKelas\nK01\n\n\nPeriode UTS\n12–16 Oktober 2026\n\n\nJadwal UTS II-2100\n15 Oktober 2026, pukul 09.00–10.40\n\n\nTanggal pelaksanaan tiap sesi\nCantumkan tanggal aktual masing-masing sesi pada laporannya\n\n\nVersi bank/paket aktif\n2.0\n\n\nModalitas\nTeks/chat\n\n\nStatus pengumpulan\nBelum dikonfirmasi; perbarui setelah mengunggah ke portal",
     "crumbs": [
       "Beranda",
       "Portfolio Minggu 8 — UTS KIPP"
@@ -1443,7 +1443,40 @@
     "href": "portfolio/week-08.html#makalah-dan-lima-laporan",
     "title": "Portfolio Minggu 8 — UTS KIPP",
     "section": "Makalah dan lima laporan",
-    "text": "Makalah dan lima laporan\n\n\n\nTahap\nTemplate untuk diisi\nTarget sesuai ZIP\nStatus\nBukti/ID atau bagian yang masih kurang\n\n\n\n\nPra-UTS\npaper.qmd\nKajian empat pertanyaan MBTI/PASK\nBelum dimulai\n[Isi]\n\n\n1\nhasil_1.qmd\nDiri; [nama/ID pembanding]\nBelum dimulai\n[Isi]\n\n\n2a\nhasil_2a.qmd\n[Nama/ID target pertama kasus 2]\nBelum dimulai\n[Isi]\n\n\n2b\nhasil_2b.qmd\n[Nama/ID target kedua; berbeda dari 2a]\nBelum dimulai\n[Isi]\n\n\n3a\nhasil_3a.qmd\n[Nama/ID target pertama kasus 3]\nBelum dimulai\n[Isi]\n\n\n3b\nhasil_3b.qmd\n[Nama/ID target kedua; berbeda dari 3a]\nBelum dimulai\n[Isi]",
+    "text": "Makalah dan lima laporan\n\n\n\nTahap\nBerkas sesuai PENUGASAN.md\nTarget/kasus\nStatus bukti\n\n\n\n\nPra-UTS\npaper.qmd\nEmpat pertanyaan kajian MBTI, komunikasi, SWOT-like, dan PASK\nBerkas tersedia dan berstatus Siap dinilai\n\n\n1\nhasil_1_18225113.qmd\nDiri sebagai target utama; Dimas (K1-04) sebagai pembanding\nLaporan tersedia; transkrip parsial. Tanggal refleksi tercatat 15 Oktober, tetapi tanggal sesi perlu dicocokkan\n\n\n2a\nhasil_2a_18225113.qmd\nElsa (K2-05), konflik pembagian tugas kelompok\nLaporan tersedia; transkrip verbatim dan tanggal sesi belum terverifikasi\n\n\n2b\nhasil_2b_18225113.qmd\nAli (K2-01), tugas kelompok dan tanggung jawab individu\nLaporan tersedia; transkrip verbatim, tanggal, dan ID konfirmasi perlu diperiksa\n\n\n3a\nhasil_3a_18225113.qmd\nAli (K3-01), penggunaan AI untuk membantu layanan pelanggan\nLaporan tersedia; transkrip parsial dan hasil implementasi belum terverifikasi\n\n\n3b\nhasil_3b_18225113.qmd\nBudi (K3-02), perubahan proses kerja dengan dukungan TI/AI\nLaporan tersedia; transkrip parsial dan rencana implementasi belum menjadi bukti pelaksanaan",
+    "crumbs": [
+      "Beranda",
+      "Portfolio Minggu 8 — UTS KIPP"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-08.html#refleksi-lintas-sesi",
+    "href": "portfolio/week-08.html#refleksi-lintas-sesi",
+    "title": "Portfolio Minggu 8 — UTS KIPP",
+    "section": "Refleksi lintas sesi",
+    "text": "Refleksi lintas sesi\nMakalah pra-UTS membahas MBTI sebagai kerangka preferensi untuk membantu mempertimbangkan kebutuhan komunikasi. Preferensi tidak memastikan kemampuan atau karakter seseorang, dan tipe seseorang tidak seharusnya disimpulkan dari satu percakapan.\nPada sesi 1, saya merefleksikan peluang mengambil tanggung jawab lebih besar di kepanitiaan Dies Natalis. Saya melihat perlunya menimbang kesiapan dan waktu, menyusun prioritas, serta belajar dari masukan. Pelaksanaan rencana tersebut belum terverifikasi.\nPada sesi 2a dan 2b, pembahasan berpusat pada masalah tugas kelompok dan tanggung jawab anggota. Saya belajar untuk mendengar kendala, mempertimbangkan pembagian beban, dan membicarakan pilihan bersama tanpa langsung menyalahkan atau mengambil alih pekerjaan orang lain.\nPada sesi 3a dan 3b, saya membahas penggunaan AI untuk membantu layanan pelanggan. Saya mengusulkan pemeriksaan akurasi, pemberian konteks perusahaan, pelatihan staf, dan uji coba bertahap. Biaya, waktu, dan kesiapan staf perlu dipertimbangkan. Usulan tersebut belum membuktikan bahwa implementasi sudah dilakukan.\nPelajaran yang menghubungkan sesi-sesi ini adalah memahami situasi dan kendala sebelum mendorong solusi. Saya perlu memeriksa pemahaman lewat pertanyaan dan rangkuman, menyepakati ukuran keberhasilan, lalu membedakan rencana dari tindakan yang benar-benar sudah dilakukan.",
+    "crumbs": [
+      "Beranda",
+      "Portfolio Minggu 8 — UTS KIPP"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-08.html#momen-adaptasi-dan-replay",
+    "href": "portfolio/week-08.html#momen-adaptasi-dan-replay",
+    "title": "Portfolio Minggu 8 — UTS KIPP",
+    "section": "Momen adaptasi dan replay",
+    "text": "Momen adaptasi dan replay\nUntuk percakapan tentang penggunaan AI, saya akan lebih dulu mengklarifikasi proses kerja, kebutuhan target, dan kekhawatiran mengenai biaya serta kesiapan staf. Setelah itu, saya dapat mengusulkan uji terbatas dengan ukuran yang jelas, seperti akurasi jawaban dan waktu respons, serta memastikan staf tetap dapat memeriksa hasil AI.\nReplay tersebut merupakan rencana perbaikan. Hasilnya perlu ditambahkan jika uji ulang benar-benar dilakukan.",
+    "crumbs": [
+      "Beranda",
+      "Portfolio Minggu 8 — UTS KIPP"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-08.html#batas-bukti",
+    "href": "portfolio/week-08.html#batas-bukti",
+    "title": "Portfolio Minggu 8 — UTS KIPP",
+    "section": "Batas bukti",
+    "text": "Batas bukti\nBeberapa laporan menyebut transkripnya parsial. Tanggal sesi, ID konfirmasi, dan kelengkapan transkrip perlu dicocokkan dengan riwayat asli. Ringkasan di halaman ini tidak menggantikan transkrip lengkap pada laporan masing-masing. Usulan uji coba juga tidak berarti implementasi sudah dilakukan.",
     "crumbs": [
       "Beranda",
       "Portfolio Minggu 8 — UTS KIPP"
@@ -1465,7 +1498,7 @@
     "href": "portfolio/week-08.html#rekap-nilai-komponen",
     "title": "Portfolio Minggu 8 — UTS KIPP",
     "section": "Rekap nilai komponen",
-    "text": "Rekap nilai komponen\n\n\n\n\n\n\n\n\n\n\n\nKomponen\nBobot\nSelf-assessment /100\nUsulan AI /100\nNilai resmi dosen /100\nStatus bukti\n\n\n\n\nMakalah\n10%\n—\n—\n—\nBelum dinilai\n\n\nSesi 1\n18%\n—\n—\n—\nBelum dinilai\n\n\nSesi 2a\n18%\n—\n—\n—\nBelum dinilai\n\n\nSesi 2b\n18%\n—\n—\n—\nBelum dinilai\n\n\nSesi 3a\n18%\n—\n—\n—\nBelum dinilai\n\n\nSesi 3b\n18%\n—\n—\n—\nBelum dinilai\n\n\n\nNilai akhir UTS resmi: Belum dihitung. Isi assessor_score dengan nilai akhir /100 hanya setelah seluruh komponen resmi tersedia; jangan memakai total /20.",
+    "text": "Rekap nilai komponen\n\n\n\n\n\n\n\n\n\n\n\nKomponen\nBobot\nSelf-assessment /100\nUsulan AI /100\nNilai resmi dosen /100\nStatus\n\n\n\n\nMakalah\n10%\n—\n—\n—\nBelum dinilai\n\n\nSesi 1\n18%\n—\n—\n—\nBelum dinilai\n\n\nSesi 2a\n18%\n—\n—\n—\nBelum dinilai\n\n\nSesi 2b\n18%\n—\n—\n—\nBelum dinilai\n\n\nSesi 3a\n18%\n—\n—\n—\nBelum dinilai\n\n\nSesi 3b\n18%\n—\n—\n—\nBelum dinilai\n\n\n\nNilai akhir UTS resmi: Belum dihitung. Hitung hanya setelah nilai makalah dan kelima sesi tersedia. BT berarti belum dapat dinilai, bukan nol.\n\nAssessment dosen\nSkor: — / 100\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Portfolio Minggu 8 — UTS KIPP"

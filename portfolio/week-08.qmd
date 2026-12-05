@@ -1,45 +1,69 @@
-﻿---
+---
 title: "Portfolio Minggu 8 — UTS KIPP"
 week: 8
-status: "Belum dimulai"
+status: "Siap dinilai"
 self_score: "—"
 assessor_score: "—"
 description: "Makalah pra-UTS dan lima laporan kasus individual."
 categories: [Assessment, UTS]
 ---
 
-::: {.callout-tip title="Mulai mengisi"}
-Baca [instruksi UTS](../lk/lk-UTS/index.qmd), jalankan ZIP sesuai NIM, lalu isi makalah dan lima laporan pada tabel berikut. [Lihat contoh jawaban Minggu 8](../examples/week-08.qmd) untuk acuan struktur dan analisis. Halaman ini merupakan indeks serta refleksi lintas sesi; transkrip lengkap tetap berada dalam masing-masing laporan.
+::: {.callout-note title="Catatan bukti"}
+Nama target dan berkas mengikuti PENUGASAN.md dari ZIP paket 2.0. Beberapa laporan yang ada masih menyebut transkrip parsial atau tanggal yang belum terverifikasi. Catat bagian yang belum lengkap apa adanya; jangan mengarang transkrip atau hasil pelaksanaan.
 :::
 
 ## Identitas dan status paket
 
 | Elemen | Isi mahasiswa |
 |---|---|
-| Nama | [Isi] |
-| NIM | [Isi sebagai teks; pertahankan nol di awal] |
-| Kelas | [Isi] |
-| Periode/tanggal pelaksanaan | [Isi tanggal aktual setiap sesi pada laporan] |
-| Versi bank/paket aktif | [Salin dari PENUGASAN.md dalam ZIP Anda] |
-| Modalitas | [Teks/suara; sumber transkripsi] |
-| Status pengumpulan | [Belum diunggah/sudah diunggah; bukti bila tersedia] |
+| Nama | Naufal Rasya |
+| NIM | 18225113 |
+| Kelas | K01 |
+| Periode UTS | 12–16 Oktober 2026 |
+| Jadwal UTS II-2100 | 15 Oktober 2026, pukul 09.00–10.40 |
+| Tanggal pelaksanaan tiap sesi | Cantumkan tanggal aktual masing-masing sesi pada laporannya |
+| Versi bank/paket aktif | 2.0 |
+| Modalitas | Teks/chat |
+| Status pengumpulan | Belum dikonfirmasi; perbarui setelah mengunggah ke portal |
 
 ## Makalah dan lima laporan
 
-| Tahap | Template untuk diisi | Target sesuai ZIP | Status | Bukti/ID atau bagian yang masih kurang |
-|---|---|---|---|---|
-| Pra-UTS | [paper.qmd](UTS/paper.qmd) | Kajian empat pertanyaan MBTI/PASK | Belum dimulai | [Isi] |
-| 1 | [hasil_1.qmd](UTS/hasil_1.qmd) | Diri; [nama/ID pembanding] | Belum dimulai | [Isi] |
-| 2a | [hasil_2a.qmd](UTS/hasil_2a.qmd) | [Nama/ID target pertama kasus 2] | Belum dimulai | [Isi] |
-| 2b | [hasil_2b.qmd](UTS/hasil_2b.qmd) | [Nama/ID target kedua; berbeda dari 2a] | Belum dimulai | [Isi] |
-| 3a | [hasil_3a.qmd](UTS/hasil_3a.qmd) | [Nama/ID target pertama kasus 3] | Belum dimulai | [Isi] |
-| 3b | [hasil_3b.qmd](UTS/hasil_3b.qmd) | [Nama/ID target kedua; berbeda dari 3a] | Belum dimulai | [Isi] |
+| Tahap | Berkas sesuai PENUGASAN.md | Target/kasus | Status bukti |
+|---|---|---|---|
+| Pra-UTS | [paper.qmd](UTS/paper.qmd) | Empat pertanyaan kajian MBTI, komunikasi, SWOT-like, dan PASK | Berkas tersedia dan berstatus Siap dinilai |
+| 1 | [hasil_1_18225113.qmd](UTS/hasil_1_18225113.qmd) | Diri sebagai target utama; Dimas (K1-04) sebagai pembanding | Laporan tersedia; transkrip parsial. Tanggal refleksi tercatat 15 Oktober, tetapi tanggal sesi perlu dicocokkan |
+| 2a | [hasil_2a_18225113.qmd](UTS/hasil_2a_18225113.qmd) | Elsa (K2-05), konflik pembagian tugas kelompok | Laporan tersedia; transkrip verbatim dan tanggal sesi belum terverifikasi |
+| 2b | [hasil_2b_18225113.qmd](UTS/hasil_2b_18225113.qmd) | Ali (K2-01), tugas kelompok dan tanggung jawab individu | Laporan tersedia; transkrip verbatim, tanggal, dan ID konfirmasi perlu diperiksa |
+| 3a | [hasil_3a_18225113.qmd](UTS/hasil_3a_18225113.qmd) | Ali (K3-01), penggunaan AI untuk membantu layanan pelanggan | Laporan tersedia; transkrip parsial dan hasil implementasi belum terverifikasi |
+| 3b | [hasil_3b_18225113.qmd](UTS/hasil_3b_18225113.qmd) | Budi (K3-02), perubahan proses kerja dengan dukungan TI/AI | Laporan tersedia; transkrip parsial dan rencana implementasi belum menjadi bukti pelaksanaan |
+
+## Refleksi lintas sesi
+
+Makalah pra-UTS membahas MBTI sebagai kerangka preferensi untuk membantu mempertimbangkan kebutuhan komunikasi. Preferensi tidak memastikan kemampuan atau karakter seseorang, dan tipe seseorang tidak seharusnya disimpulkan dari satu percakapan.
+
+Pada sesi 1, saya merefleksikan peluang mengambil tanggung jawab lebih besar di kepanitiaan Dies Natalis. Saya melihat perlunya menimbang kesiapan dan waktu, menyusun prioritas, serta belajar dari masukan. Pelaksanaan rencana tersebut belum terverifikasi.
+
+Pada sesi 2a dan 2b, pembahasan berpusat pada masalah tugas kelompok dan tanggung jawab anggota. Saya belajar untuk mendengar kendala, mempertimbangkan pembagian beban, dan membicarakan pilihan bersama tanpa langsung menyalahkan atau mengambil alih pekerjaan orang lain.
+
+Pada sesi 3a dan 3b, saya membahas penggunaan AI untuk membantu layanan pelanggan. Saya mengusulkan pemeriksaan akurasi, pemberian konteks perusahaan, pelatihan staf, dan uji coba bertahap. Biaya, waktu, dan kesiapan staf perlu dipertimbangkan. Usulan tersebut belum membuktikan bahwa implementasi sudah dilakukan.
+
+Pelajaran yang menghubungkan sesi-sesi ini adalah memahami situasi dan kendala sebelum mendorong solusi. Saya perlu memeriksa pemahaman lewat pertanyaan dan rangkuman, menyepakati ukuran keberhasilan, lalu membedakan rencana dari tindakan yang benar-benar sudah dilakukan.
+
+## Momen adaptasi dan replay
+
+Untuk percakapan tentang penggunaan AI, saya akan lebih dulu mengklarifikasi proses kerja, kebutuhan target, dan kekhawatiran mengenai biaya serta kesiapan staf. Setelah itu, saya dapat mengusulkan uji terbatas dengan ukuran yang jelas, seperti akurasi jawaban dan waktu respons, serta memastikan staf tetap dapat memeriksa hasil AI.
+
+Replay tersebut merupakan rencana perbaikan. Hasilnya perlu ditambahkan jika uji ulang benar-benar dilakukan.
+
+## Batas bukti
+
+Beberapa laporan menyebut transkripnya parsial. Tanggal sesi, ID konfirmasi, dan kelengkapan transkrip perlu dicocokkan dengan riwayat asli. Ringkasan di halaman ini tidak menggantikan transkrip lengkap pada laporan masing-masing. Usulan uji coba juga tidak berarti implementasi sudah dilakukan.
 
 {{< include "../includes/uts-penilaian.md" >}}
 
 ## Rekap nilai komponen
 
-| Komponen | Bobot | Self-assessment /100 | Usulan AI /100 | Nilai resmi dosen /100 | Status bukti |
+| Komponen | Bobot | Self-assessment /100 | Usulan AI /100 | Nilai resmi dosen /100 | Status |
 |---|---:|---|---|---|---|
 | Makalah | 10% | — | — | — | Belum dinilai |
 | Sesi 1 | 18% | — | — | — | Belum dinilai |
@@ -48,4 +72,13 @@ Baca [instruksi UTS](../lk/lk-UTS/index.qmd), jalankan ZIP sesuai NIM, lalu isi 
 | Sesi 3a | 18% | — | — | — | Belum dinilai |
 | Sesi 3b | 18% | — | — | — | Belum dinilai |
 
-**Nilai akhir UTS resmi:** Belum dihitung. Isi `assessor_score` dengan nilai akhir /100 hanya setelah seluruh komponen resmi tersedia; jangan memakai total /20.
+**Nilai akhir UTS resmi:** Belum dihitung. Hitung hanya setelah nilai makalah dan kelima sesi tersedia. BT berarti belum dapat dinilai, bukan nol.
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 100  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

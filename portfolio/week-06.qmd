@@ -1,7 +1,7 @@
 ---
 title: "Target–Attention Challenge"
 week: 6
-status: "Belum dimulai"
+status: "Siap dinilai"
 self_score: "—"
 assessor_score: "—"
 description: "Target map, attention pitch, response, dan state assessment."
@@ -12,14 +12,91 @@ categories: [TAIDA, Attention]
 
 Memilih target person yang tepat dan membuat issue diakui relevan melalui evidence.
 
-## Evidence wajib
+## Target map
 
-- Target map dan alasan memilih satu target.
-- Problem/opportunity pitch serta evidence.
-- Response, state sesudah pitch, dan adaptation.
+| Person | Relevance | Authority | Current state |
+|---|---|---|---|
+| Owen, teman kuliah | Tidak selalu memiliki transportasi langsung setelah kuliah; kadang harus mencari atau menunggu kendaraan | Dapat menjelaskan kebutuhannya dan memilih apakah ingin pulang bersama | Problem aware |
+| Teman kuliah yang pulang searah | Mungkin menghadapi situasi serupa, tetapi belum ada evidence dalam episode ini | Dapat memilih berbagi perjalanan jika jadwal dan rute cocok | Belum diketahui |
+| Saya | Menggunakan motor dan kadang memiliki jadwal pulang berdekatan dengan Owen | Dapat menawarkan tumpangan jika waktu, rute, dan kondisi memungkinkan | Awalnya mengira Owen hanya membutuhkan kendaraan |
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 6](../examples/week-06.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+Saya memilih Owen sebagai target awal karena ia mengalami langsung situasi tersebut. Di episode yang sudah dicatat pada Week 5, ia menjelaskan bahwa kadang harus mencari atau menunggu transportasi dan ingin bisa langsung pulang setelah kuliah.
+
+## Attention pitch
+
+Berikut ringkasan pitch berdasarkan episode Week 5, bukan kutipan verbatim:
+
+> “Dari ceritamu, kendalanya sepertinya bukan hanya soal punya kendaraan atau tidak. Kadang kamu perlu mencari atau menunggu transportasi setelah kuliah, padahal ingin langsung pulang. Apakah itu memang bagian yang paling mengganggu?”
+
+Dasar pitch adalah percakapan dan pengalaman yang sudah dicatat di Week 5. Saya tidak memakai angka atau menggeneralisasi pengalaman Owen menjadi masalah semua mahasiswa.
+
+## Response dan state assessment
+
+Dalam catatan Week 5, Owen menjelaskan bahwa bagian yang menyulitkan adalah mencari atau menunggu kendaraan, terutama setelah kuliah ketika ia ingin langsung pulang. Ia juga menyampaikan bahwa tumpangan membantu ketika jadwal kami sesuai. Catatan percakapan tersebut merupakan rekonstruksi, bukan transkrip verbatim.
+
+Respons itu menunjukkan bahwa masalahnya relevan bagi Owen. State-nya dinilai problem aware karena ia dapat menjelaskan hambatan yang dialami. Saya tidak menyimpulkan bahwa ia menginginkan solusi permanen atau bahwa semua mahasiswa memiliki masalah serupa.
+
+## Adaptation
+
+Awalnya saya mengira Owen hanya membutuhkan kendaraan. Setelah mendengar penjelasannya, saya memahami bahwa hambatannya lebih spesifik: ketidakpastian dan waktu untuk mencari atau menunggu transportasi.
+
+Karena itu, bantuan yang sesuai adalah menawarkan pulang bersama hanya saat jadwal dan rute kami cocok, bukan menganggap saya harus selalu mengantar atau Owen selalu membutuhkan tumpangan.
+
+## Konteks performance
+
+**Tanggal dan setting:** September 2026, setelah kegiatan perkuliahan, sesuai episode yang dicatat pada Week 5.
+
+**Persons dan relationship:** Saya dan Owen adalah teman kuliah. Saya menggunakan motor; Owen tidak selalu memiliki kendaraan untuk pulang.
+
+**Objective dan initial state:** Objective saya adalah memeriksa apakah masalah perjalanan pulang yang saya pahami memang relevan bagi Owen. Initial assumption saya adalah Owen membutuhkan tumpangan karena tidak membawa kendaraan. Percakapan menunjukkan bahwa masalah yang ia jelaskan adalah mencari atau menunggu transportasi setelah kuliah.
+
+## Evidence
+
+- Catatan percakapan dan ringkasan episode pada [portfolio Week 5](https://github.com/NaufalRasya/kipp-students/blob/main/portfolio/week-05.qmd).
+- Catatan bahwa kami pulang bersama ketika jadwal dan rute memungkinkan.
+- Kontribusi saya adalah bertanya tentang situasi Owen, mendengarkan jawabannya, lalu menawarkan bantuan dengan memperhatikan batas jadwal dan rute.
+- Percakapan Week 5 ditulis sebagai rekonstruksi; bukan rekaman verbatim.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Owen dipilih karena mengalami situasi secara langsung. Saya berperan sebagai teman yang mencoba memahami kebutuhan sebelum menawarkan bantuan. |
+| Objective & state | Tujuan saya adalah memeriksa relevansi masalah. Owen dapat menjelaskan hambatan mencari atau menunggu transportasi, sehingga state-nya dinilai problem aware. |
+| Repertoire & language | Saya menggunakan pertanyaan terbuka dan klarifikasi dengan bahasa informal yang sesuai dengan hubungan pertemanan. Pitch merangkum masalah dan memberi ruang bagi Owen untuk mengoreksi pemahaman saya. |
+| Response & adaptation | Penjelasan Owen mengubah pemahaman saya dari “membutuhkan kendaraan” menjadi “menghadapi waktu tunggu dan ketidakpastian setelah kuliah”. |
+| Agreement/action | Pulang bersama membantu ketika jadwal dan rute kami sesuai. Tawaran tersebut tidak berlaku sebagai kewajiban setiap hari. |
+| Relationship outcome | Saya berusaha memahami kebutuhan Owen tanpa memaksakan solusi. Batas waktu dan rute tetap dipertimbangkan oleh kami berdua. |
+
+## Penggunaan AI
+
+AI membantu menyusun pengalaman yang sudah dicatat di Week 5 ke dalam bagian target map, attention pitch, response, dan adaptation. Redaksi pitch merupakan ringkasan, bukan kutipan baru. Saya tidak menambahkan angka atau hasil yang tidak tercatat. Keputusan untuk pulang bersama tetap berdasarkan komunikasi dan persetujuan kami.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Dalam catatan Week 5, Owen menyampaikan bahwa tumpangan membantu ketika jadwal kami sesuai. Pengalaman pulang bersama pada waktu yang memungkinkan menjadi evidence bahwa bantuan itu berguna dalam kondisi tertentu.
+
+**Adaptation/replay:** Jika menghadapi situasi serupa, saya akan bertanya tentang kebutuhan dan kendala terlebih dahulu, lalu menawarkan bantuan hanya jika jadwal dan rute memungkinkan.
+
+**Next practice:** Sebelum menawarkan solusi, saya akan merangkum masalah dengan kata-kata sendiri dan memberi kesempatan kepada lawan bicara untuk mengoreksinya.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Owen dipilih karena mengalami masalah secara langsung dan hubungan kami sebagai teman kuliah diketahui |
+| Objective & State | 3 | Hambatan mencari atau menunggu transportasi dibedakan dari asumsi awal saya |
+| Repertoire, Language & AI | 3 | Pitch menggunakan bahasa informal, memberi ruang untuk koreksi, dan penggunaan AI dijelaskan |
+| Response & Adaptation | 3 | Penjelasan Owen mengubah pemahaman saya tentang masalah |
+| Agreement, Action & Relationship | 3 | Pulang bersama dilakukan ketika jadwal dan rute memungkinkan |
+
+**Total: 15 / 20**
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
 :::
-
-{{< include ../includes/evidence-template.md >}}

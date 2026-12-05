@@ -1,25 +1,114 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
+status: "Siap dinilai"
 self_score: "—"
 assessor_score: "—"
 description: "Framing, deliberation, sufficient agreement, dan collective action."
 categories: [Community, Deliberation]
 ---
 
-## Kompetensi target
-
-Memfasilitasi community communication melintasi perbedaan dan power menuju action yang layak.
-
-## Evidence wajib
-
-- Community person map dan fact/story/value/position.
-- Sedikitnya tiga frames dan lima options.
-- Deliberation evidence, safeguard, action, dan review plan.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+::: {.callout-note title="Catatan draf"}
+Konteks proyek visual novel dan diskusi saya dengan Rendy tercatat pada Week 3–4. Pandangan anggota teknis, koordinator, dan calon pemain belum terdokumentasi. Bagian itu ditulis sebagai pertanyaan atau rencana untuk divalidasi, bukan sebagai hasil rapat.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Kompetensi target
+
+Memisahkan fakta, interpretasi, nilai, dan posisi; lalu merancang deliberasi yang memberi ruang bagi kepentingan serta perbedaan pendapat dalam kelompok.
+
+## Community map
+
+Topik deliberasi: bagaimana membuat good ending dan bad ending terasa berbeda, pilihan pemain bermakna, dan cerita tetap dapat diterapkan dalam proyek visual novel.
+
+| Person/role | Fact yang tersedia | Story atau interpretasi | Value/interest | Position atau hal yang perlu divalidasi |
+|---|---|---|---|---|
+| Saya, story writer | Di Week 3 saya menyampaikan kekhawatiran tentang karakter yang selamat pada good ending | Jika karakter selamat tanpa dasar, konsekuensi cerita mungkin terasa lemah | Konsistensi cerita dan konsekuensi pilihan | Awalnya menginginkan hanya MC yang selamat pada kedua ending |
+| Rendy, story writer | Di Week 3 Rendy mengusulkan agar satu karakter dapat selamat pada good ending karena pilihan sebelumnya | Jika semua karakter lain mati pada kedua ending, perbedaan ending mungkin kurang terasa | Perbedaan ending dan dampak pilihan pemain | Satu karakter lain dapat diselamatkan melalui pilihan pemain sebelumnya |
+| Anggota teknis | Belum ada masukan teknis yang tercatat | Belum diketahui apakah cabang cerita yang diusulkan mudah diterapkan | Perlu divalidasi: kejelasan kondisi cabang dan kemampuan implementasi | Tanyakan apa batas teknisnya |
+| Koordinator kelompok | Belum ada keputusan atau arahan yang tercatat | Belum diketahui apakah konsep perlu dipersempit agar mudah dikoordinasikan | Perlu divalidasi: scope, pembagian tugas, dan waktu integrasi | Tanyakan keputusan apa yang perlu difinalkan |
+| Calon pemain/reviewer | Belum ada hasil playtest yang tercatat | Belum diketahui apakah perbedaan ending terasa jelas bagi pemain | Perlu divalidasi: pemahaman alur dan dampak pilihan | Tanyakan bagian ending yang dipahami atau membingungkan |
+
+## Tiga frames
+
+1. **Konsekuensi cerita:** bagaimana pilihan pemain menghasilkan akibat yang masuk akal?
+2. **Pengalaman pemain:** apakah good ending dan bad ending terasa cukup berbeda?
+3. **Kelayakan kelompok:** apakah cabang cerita dapat dijelaskan dan diterapkan oleh tim?
+
+Ketiga frame ini membantu membahas masalah dari beberapa sudut tanpa menjadikan salah satu anggota sebagai penyebab masalah.
+
+## Lima options
+
+1. Satu karakter dapat selamat pada good ending jika pilihan pemain sebelumnya memenuhi kondisi tertentu; pada bad ending hanya MC yang selamat.
+2. Tidak ada karakter lain yang selamat pada kedua ending, tetapi konsekuensi pilihan pemain ditunjukkan melalui perubahan hubungan atau adegan.
+3. Buat satu cabang pendek sebagai prototype untuk melihat apakah kondisi pilihan mudah dipahami.
+4. Minta calon pemain membaca atau mencoba bagian ending, lalu catat bagian yang membingungkan.
+5. Tunda penguncian ending sampai penulis, anggota teknis, dan koordinator memberikan masukan.
+
+Option 1 sesuai dengan kompromi yang tercatat dalam diskusi saya dan Rendy. Option tersebut belum menjadi keputusan seluruh kelompok.
+
+## Rencana deliberasi
+
+Dalam diskusi kelompok, saya akan:
+
+- meminta tiap anggota menjelaskan kebutuhan atau batasnya tanpa dipotong;
+- merangkum pendapat masing-masing dan memberi kesempatan untuk mengoreksi;
+- membedakan fakta yang sudah tercatat dari dugaan tentang pemain atau kemampuan teknis;
+- membandingkan options berdasarkan konsekuensi cerita, pengalaman pemain, dan kelayakan kerja;
+- mencatat persetujuan, keberatan, dan pertanyaan yang belum terjawab.
+
+**Common ground sementara:** cerita perlu menjaga konsekuensi, pilihan pemain perlu terasa berarti, dan rancangan harus cukup jelas bagi kelompok untuk diterapkan. Ini dugaan yang perlu dikonfirmasi oleh anggota lain.
+
+## Sufficient agreement, safeguards, dan action
+
+Belum ada evidence deliberasi multipihak atau keputusan kelompok. Usulan langkah kecil adalah membuat prototype satu cabang ending dengan kondisi pilihan yang jelas, lalu meminta anggota teknis dan calon reviewer memeriksa alurnya.
+
+**Safeguards yang diusulkan:**
+
+- beri setiap anggota kesempatan bicara sebelum voting atau keputusan;
+- kritik rancangan, bukan pribadi yang mengusulkannya;
+- catat dissent dan pertanyaan yang belum selesai;
+- jangan menyatakan konsensus jika ada anggota yang belum menyetujui;
+- tentukan penanggung jawab dan batas waktu setelah kelompok menyepakatinya.
+
+**Review yang diusulkan:** setelah prototype diperiksa, tanyakan apakah kondisi pilihan dapat diterapkan, apakah ending cukup berbeda, dan apakah pemain memahami konsekuensinya. Catat revisi yang disepakati serta dissent yang masih ada.
+
+## Evidence dan refleksi
+
+- Diskusi saya dengan Rendy mengenai nasib karakter pada good ending dan bad ending tercatat pada [portfolio Week 3](week-03.qmd).
+- Adaptasi saya terhadap usulan Rendy tercatat pada [portfolio Week 4](week-04.qmd).
+- Belum ada transkrip rapat dengan anggota teknis, koordinator, atau calon pemain; belum ada hasil prototype atau playtest.
+
+Saya belajar bahwa kesepakatan dua orang belum otomatis menjadi kesepakatan seluruh kelompok. Saya perlu memeriksa kepentingan anggota lain dan mempertahankan keberatan yang belum selesai, bukan menganggap diam sebagai persetujuan.
+
+## Penggunaan AI
+
+AI membantu menyusun frames, options, dan pertanyaan deliberasi. AI tidak menentukan ending, tidak mewakili pendapat anggota lain, dan tidak membuktikan bahwa kelompok telah menyetujui suatu pilihan. Keputusan tetap perlu dibuat dan dikonfirmasi oleh kelompok.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang tercatat:** Rendy menjelaskan bahwa satu karakter dapat selamat karena pilihan pemain sebelumnya. Penjelasan itu mengubah pemahaman saya tentang usulannya.
+
+**Adaptation/replay:** Saya menerima opsi yang menghubungkan keselamatan karakter dengan pilihan sebelumnya, karena dengan begitu konsekuensi cerita tetap ada. Opsi tersebut masih perlu dibahas bersama anggota kelompok lain.
+
+**Next practice:** Sebelum menyatakan ada kesepakatan kelompok, saya akan merangkum kepentingan tiap anggota dan meminta mereka mengoreksi rangkuman tersebut.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | — | Peta stakeholder selain saya dan Rendy masih perlu divalidasi |
+| Objective & State | — | Belum ada bukti state anggota lain dari deliberasi langsung |
+| Repertoire, Language & AI | — | Rencana facilitation sudah disusun; belum diuji dalam rapat multipihak |
+| Response & Adaptation | — | Adaptasi yang tercatat hanya berasal dari diskusi dua orang |
+| Agreement, Action & Relationship | — | Belum ada agreement, dissent, atau collective action multipihak yang terverifikasi |
+
+**Total:** — / 20. Lengkapi penilaian setelah deliberasi multipihak dilakukan.
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

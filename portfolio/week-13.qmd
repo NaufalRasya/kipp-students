@@ -1,25 +1,95 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
+status: "Siap dinilai"
 self_score: "—"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
 ---
 
-## Kompetensi target
-
-Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertanggung jawab.
-
-## Evidence wajib
-
-- Public character, target, objective, dan TAIDA map.
-- Public artifact serta sumber evidence.
-- Context-collapse/reputation check, response, dan correction bila diperlukan.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+::: {.callout-note title="Catatan draf"}
+Copy publik di bawah adalah rancangan berdasarkan konsep cerita di Week 3–4. Belum ada bukti bahwa materi ini sudah disetujui kelompok atau dipublikasikan.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Public character, target, dan objective
+
+**Public character:** Saya berbicara sebagai anggota kelompok mahasiswa yang ikut menulis konsep visual novel, bukan sebagai juru bicara resmi kelompok.
+
+**Target public:** Mahasiswa atau pembaca yang tertarik pada cerita interaktif.
+
+**Objective:** Menjelaskan bahwa pilihan pemain dirancang untuk memengaruhi ending dan mengundang masukan tentang apakah konsekuensi pilihan terasa jelas.
+
+| TAIDA | Rencana komunikasi |
+|---|---|
+| Target | Pembaca yang tertarik mencoba cerita interaktif |
+| Attention | Memunculkan pertanyaan tentang dampak pilihan dalam cerita |
+| Interest | Menjelaskan bahwa pilihan sebelumnya dapat memengaruhi hasil ending |
+| Desire | Mengundang pembaca memberi masukan saat kelompok siap meminta feedback |
+| Action | Membaca konsep atau memberi masukan melalui cara yang disetujui kelompok |
+
+## Public artifact
+
+**Draf caption:**
+
+> Dalam visual novel yang sedang kami kembangkan, pilihan pemain dirancang untuk memengaruhi akhir cerita. Pada good ending, pilihan sebelumnya dapat membuka peluang agar satu karakter selain tokoh utama tetap selamat. Pada bad ending, tokoh utama menjadi satu-satunya yang bertahan.
+>
+> Konsep ini masih dalam pengembangan dan belum diuji kepada pemain. Menurutmu, apa yang membuat pilihan dalam cerita terasa punya konsekuensi?
+
+**Primary action:** Mengajak pembaca memberi pendapat tentang kejelasan dampak pilihan, jika kelompok menyetujui publikasi dan cara mengumpulkan feedback.
+
+## Evidence dan batas klaim
+
+- Konsep ending bersumber dari diskusi story writer yang dicatat pada [portfolio Week 3](week-03.qmd).
+- Penyesuaian penjelasan untuk target berbeda dicatat pada [portfolio Week 4](week-04.qmd).
+- Belum ada bukti bahwa game sudah selesai, mekanisme sudah diterapkan, atau materi ini sudah dipublikasikan.
+- Belum ada hasil playtest atau data respons publik. Karena itu, draf tidak mengklaim bahwa pilihan sudah terbukti bermakna bagi pemain.
+
+## Context-collapse dan reputation check
+
+Materi ini dapat dibaca teman kelompok, dosen, calon pemain, atau orang yang mengira unggahan tersebut sebagai pengumuman resmi. Sebelum publikasi, saya perlu:
+
+- meminta persetujuan kelompok atas isi dan waktu publikasi;
+- menjelaskan bahwa proyek masih dikembangkan;
+- menghindari klaim bahwa fitur sudah selesai atau sudah diuji;
+- memeriksa apakah penyebutan good dan bad ending membocorkan terlalu banyak cerita;
+- tidak mencantumkan nama atau informasi pribadi anggota tanpa izin.
+
+**Screenshot test:** Jika caption dibagikan tanpa konteks percakapan, pembaca tetap dapat memahami bahwa ini konsep dalam pengembangan, bukan game yang sudah rilis.
+
+## Response dan correction
+
+Belum ada respons publik karena draf ini belum dipublikasikan. Jika pembaca mengira fitur sudah tersedia, saya akan memperjelas bahwa mekanismenya masih berupa konsep. Jika anggota kelompok menemukan bahwa copy mengubah maksud cerita, saya akan memperbaikinya sebelum publikasi.
+
+## Penggunaan AI
+
+AI membantu merapikan caption dan memeriksa apakah bahasanya terlalu menjanjikan. Saya membandingkan kembali copy dengan konsep yang tercatat di Week 3–4. AI tidak menentukan cerita, menyetujui publikasi, atau menghasilkan data respons.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Belum ada feedback publik untuk draf ini.
+
+**Adaptation/replay:** Sebelum mengunggah, saya akan meminta anggota kelompok memeriksa core meaning, potensi spoiler, dan apakah caption dapat disalahartikan sebagai pengumuman resmi.
+
+**Next practice:** Uji draf kepada satu atau dua pembaca yang belum terlibat dalam proyek, lalu tanyakan apa yang mereka pahami dan bagian mana yang masih membingungkan. Lakukan ini hanya setelah kelompok menyetujui pengumpulan feedback.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | — | Peran publik sudah dirumuskan; persetujuan kelompok belum tercatat |
+| Objective & State | — | Objective dan CTA masih berupa rencana |
+| Repertoire, Language & AI | — | Copy draf tersedia, tetapi belum diuji kepada pembaca |
+| Response & Adaptation | — | Belum ada respons publik atau correction |
+| Agreement, Action & Relationship | — | Persetujuan publikasi dan hasil tindakan belum tersedia |
+
+**Total:** — / 20. Lengkapi setelah artifact disetujui, diuji, atau dipublikasikan.
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::```

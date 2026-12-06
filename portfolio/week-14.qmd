@@ -1,25 +1,94 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
+status: "Siap dinilai"
 self_score: "—"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
 ---
 
-## Kompetensi target
-
-Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.
-
-## Evidence wajib
-
-- Persons, characters, objective, dan state.
-- AI role, prompt/output, serta human revision.
-- Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+::: {.callout-note title="Batas evidence"}
+Draf ini merujuk pada caption Week 13 yang dibuat AI di percakapan ini. Belum ada bukti bahwa caption sudah disetujui kelompok, direvisi setelah review mereka, atau dipublikasikan.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Communication design
+
+**Persons:** Saya sebagai mahasiswa dan anggota penulis cerita; anggota kelompok yang ikut menentukan isi visual novel; serta pembaca publik yang mungkin melihat caption.
+
+**Objective:** Menyusun draf penjelasan singkat tentang konsep cerita tanpa menyebut proyek sudah selesai, tanpa mengubah konsep ending, dan tanpa berbicara sebagai juru bicara resmi kelompok.
+
+| Tugas | Peran AI | Tanggung jawab manusia |
+|---|---|---|
+| Menyusun draf caption Week 13 | Copilot / language assistant | Memeriksa apakah isi sesuai konsep yang tercatat di Week 3–4 |
+| Menilai apakah draf boleh dipublikasikan | Tidak digunakan | Meminta persetujuan kelompok dan menentukan waktu publikasi |
+| Menjawab komentar pembaca | Tidak digunakan | Saya atau anggota kelompok menjawab sesuai peran dan pengetahuan |
+| Memutuskan isi cerita | Tidak digunakan | Story writer dan kelompok menentukan konsep akhir |
+
+AI membantu menyiapkan bahasa; keputusan mengenai isi cerita dan hubungan dengan kelompok tetap menjadi tanggung jawab manusia.
+
+## Prompt dan output
+
+**Ringkasan instruksi yang diberikan:** Saya meminta bantuan melanjutkan Week 13 dengan konteks visual novel yang telah dibahas pada Week 3–4. Ini ringkasan konteks, bukan kutipan prompt lengkap.
+
+**Contoh output AI dari draf Week 13:**
+
+> “Dalam visual novel yang sedang kami kembangkan, pilihan pemain dirancang untuk memengaruhi akhir cerita.”
+
+AI juga menyusun penjelasan bahwa satu karakter dapat selamat pada good ending karena pilihan sebelumnya. Pernyataan tersebut harus dicocokkan dengan konsep cerita dan disetujui kelompok sebelum digunakan untuk publik.
+
+## Human review dan revision
+
+| Bagian draf AI | Pemeriksaan atau revisi manusia | Status |
+|---|---|---|
+| Pilihan pemain memengaruhi ending | Cocokkan dengan konsep yang tercatat di Week 3–4 | Perlu diperiksa kembali dengan kelompok |
+| Satu karakter dapat selamat pada good ending | Pastikan syarat pilihan sebelumnya sesuai keputusan story writer | Belum dikonfirmasi untuk publikasi |
+| Proyek sedang dikembangkan | Jangan menyatakan game sudah selesai atau diuji | Draf menyebut proyek masih dikembangkan |
+| Ajakan meminta masukan | Pastikan kelompok setuju untuk menerima feedback publik | Belum disetujui atau dipublikasikan |
+
+Saya belum memiliki bukti bahwa anggota kelompok telah memeriksa atau menyetujui draf tersebut. Karena itu, saya tidak mencatatnya sebagai revisi manusia yang sudah selesai.
+
+## Privacy, authority, dan risk
+
+- Bahan yang digunakan berasal dari konsep cerita pada portfolio Week 3–4; saya tidak memasukkan percakapan pribadi anggota kelompok.
+- Nama anggota kelompok atau informasi yang tidak diperlukan tidak perlu dicantumkan pada materi publik.
+- AI tidak memiliki authority untuk menentukan ending, menyetujui publikasi, atau menjawab sebagai wakil kelompok.
+- Risiko utama adalah membocorkan spoiler, mengubah maksud cerita, atau membuat pembaca mengira proyek sudah selesai.
+- Sebelum publikasi, anggota kelompok perlu memeriksa isi dan menyetujui cara penyampaiannya.
+- Saya tidak menggunakan AI untuk membuat statistik, testimoni pemain, atau klaim bahwa mekanisme telah berhasil.
+
+## Evidence dan relationship review
+
+- Draf caption Week 13 yang dihasilkan AI tersedia pada percakapan ini.
+- Konsep cerita yang menjadi sumber pemeriksaan dicatat pada [portfolio Week 3](week-03.qmd) dan [portfolio Week 4](week-04.qmd).
+- Belum ada screenshot publikasi, komentar pembaca, atau feedback kelompok yang dapat dilaporkan.
+- Hubungan dengan anggota kelompok tetap perlu dijaga dengan meminta persetujuan sebelum membagikan konsep proyek.
+
+## Penggunaan AI dan refleksi
+
+AI digunakan sebagai Copilot untuk menyusun bahasa dan struktur caption. Saya perlu membandingkan output dengan konsep sumber dan meminta review kelompok sebelum menggunakannya.
+
+Saya belajar bahwa draf yang terdengar jelas belum tentu sudah akurat atau berwenang untuk dipublikasikan. Tanggung jawab untuk memahami cerita, meminta persetujuan, dan memperbaiki kesalahan tetap ada pada saya dan kelompok.
+
+**Next practice:** Sebelum memakai output AI untuk komunikasi publik, saya akan memeriksa klaim terhadap sumber, menandai bagian yang belum pasti, lalu meminta review dari orang yang berwenang.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | — | Peran AI dan manusia sudah dibedakan; review kelompok belum dilakukan |
+| Objective & State | — | Objective draf jelas; belum ada respons publik untuk dinilai |
+| Repertoire, Language & AI | — | Draf dan penggunaan AI tercatat; pemeriksaan manusia masih perlu dilengkapi |
+| Response & Adaptation | — | Belum ada feedback atau revisi setelah review |
+| Agreement, Action & Relationship | — | Persetujuan kelompok dan publikasi belum terjadi |
+
+**Total:** — / 20. Lengkapi setelah draf ditinjau dan batas penggunaan AI dikonfirmasi.
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

@@ -1,25 +1,90 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
+status: "Siap dinilai"
 self_score: "—"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
 ---
 
-## Kompetensi target
-
-Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment.
-
-## Evidence wajib
-
-- Person/character/state map dan performance plan.
-- Rekaman/transcript, observer feedback, serta decisive adaptation.
-- Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+::: {.callout-note title="Status evidence"}
+Halaman ini merangkum episode yang sudah tercatat di Week 3–4 dan penggunaan AI untuk draf Week 13–14. Belum ada rekaman atau transkrip performance capstone terpadu, feedback observer, maupun hasil playtest. Tambahkan jika sudah dilakukan; jangan menganggap rencana sebagai hasil.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Kompetensi target
+
+Mengintegrasikan pemetaan person, tujuan komunikasi, pembacaan respons, adaptasi, kesepakatan atau dissent, dampak relasi, dan penilaian penggunaan AI.
+
+## Person, character, dan performance plan
+
+**Konteks capstone:** keputusan tentang ending visual novel dan cara menjelaskan konsepnya kepada pembaca publik.
+
+| Person | Character/interest | Authority dan batas evidence |
+|---|---|---|
+| Saya | Story writer yang ingin konsekuensi cerita tetap terasa; dalam catatan Week 1–2 saya juga mengidentifikasi diri sebagai reflective learner yang perlu mengurangi overthinking | Dapat menyampaikan dan menyesuaikan usulan cerita; tidak dapat menyetujui keputusan atas nama seluruh kelompok |
+| Rendy | Story writer yang mengusulkan agar pilihan pemain dapat menyelamatkan satu karakter pada good ending | Dapat menyampaikan usulan sebagai co-writer; kesepakatan berdua tidak membuktikan persetujuan kelompok |
+| Anggota teknis dan koordinator | Kepentingan dan batas mereka belum tercatat dalam diskusi tentang ending | Perlu ditanya langsung sebelum menyimpulkan kelayakan implementasi atau keputusan kelompok |
+| Pembaca publik | Mungkin memahami caption sebagai pengumuman proyek atau sebagai konsep yang masih dikembangkan | Belum ada respons publik; draf perlu disetujui kelompok sebelum dipublikasikan |
+
+**Objective performance yang direncanakan:** memeriksa apakah konsep ending dipahami dan dapat diterapkan, mencatat persetujuan serta keberatan, dan tidak memublikasikan klaim yang belum disetujui kelompok.
+
+**Initial state yang tercatat:** saya dan Rendy memiliki posisi berbeda tentang siapa yang selamat pada ending. Masukan anggota lain belum diketahui.
+
+## Evidence dan decisive adaptation
+
+Dalam diskusi yang dicatat pada [portfolio Week 3](week-03.qmd), saya mengkhawatirkan bahwa karakter yang selamat tanpa dasar akan melemahkan konsekuensi cerita. Rendy menjelaskan bahwa satu karakter dapat selamat karena pilihan pemain sebelumnya.
+
+Penjelasan itu mengubah posisi saya: saya menerima kemungkinan satu karakter selamat pada good ending jika hal itu berasal dari pilihan pemain. Pada Week 4, konsep tersebut dijelaskan dengan bentuk bahasa berbeda untuk teman, technical peer, koordinator, player, dan public.
+
+**Batas evidence:** catatan Week 3 menunjukkan diskusi dua story writer, bukan rapat seluruh kelompok. Transkripnya merupakan rekonstruksi dan tidak membuktikan implementasi game atau hasil playtest.
+
+## Agreement, action, dan dissent
+
+**Kesepakatan yang tercatat antara saya dan Rendy:** pilihan pemain sebelumnya dapat memungkinkan satu karakter selain MC tetap hidup pada good ending; pada bad ending hanya MC yang bertahan.
+
+**Belum terverifikasi:** persetujuan anggota teknis atau koordinator, implementasi cabang cerita, hasil playtest, dan keputusan publikasi. Belum ada dissent dari pihak-pihak tersebut yang dapat saya laporkan.
+
+**Langkah capstone berikutnya:** meminta anggota teknis memeriksa kondisi cabang, meminta koordinator mengonfirmasi scope, lalu meminta pembaca yang belum terlibat menjelaskan apa yang mereka pahami dari ending. Catat persetujuan dan keberatan secara terpisah.
+
+## Observer feedback dan replay
+
+Belum ada feedback observer untuk satu performance terpadu. Replay yang dapat dilakukan setelah diskusi kelompok adalah memeriksa apakah saya sudah:
+
+- merangkum kepentingan setiap orang sebelum menawarkan keputusan;
+- meminta koreksi atas rangkuman saya;
+- memberi ruang untuk dissent tanpa menyebut diam sebagai persetujuan;
+- membatasi kesimpulan sesuai bukti yang tersedia.
+
+## AI critique dan tanggung jawab manusia
+
+AI membantu menyusun draf caption publik pada Week 13. Draf itu menyebut bahwa pilihan pemain dirancang memengaruhi ending dan menandai proyek masih dikembangkan. Catatan penggunaan AI dan batasnya ada pada [portfolio Week 14](week-14.qmd).
+
+AI tidak dapat memverifikasi apakah mekanisme sudah diterapkan, apakah kelompok menyetujui caption, atau bagaimana pembaca akan menafsirkannya. Manusia tetap perlu memeriksa konsep terhadap catatan cerita, meminta persetujuan kelompok, dan menentukan apakah materi layak dipublikasikan. Belum ada publikasi atau respons pembaca yang tercatat.
+
+## Refleksi pribadi
+
+Dari episode yang tercatat, saya belajar bahwa respons orang lain dapat mengubah cara saya memahami masalah. Saya awalnya fokus pada menjaga konsekuensi cerita; penjelasan Rendy menunjukkan bahwa pilihan pemain dapat menjaga konsekuensi sekaligus memberi hasil berbeda pada good ending.
+
+Saya juga perlu membedakan kesepakatan dua orang dari keputusan kelompok, serta membedakan draf AI dari materi yang sudah diverifikasi dan disetujui. Pada performance berikutnya, saya akan mendengar tiap stakeholder, merangkum kepentingannya, lalu menetapkan langkah yang dapat diperiksa.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Saya dan Rendy serta perbedaan kepentingan kami tercatat |
+| Objective & State | 3 | Tujuan menjaga konsekuensi cerita dan perubahan posisi saya tercatat |
+| Repertoire, Language & AI | 3 | Ada adaptasi bahasa dan draf AI dengan batas yang dijelaskan |
+| Response & Adaptation | 3 | Penjelasan Rendy mengubah pemahaman dan posisi saya |
+| Agreement, Action & Relationship | 3 | Ada kesepakatan dua story writer, tetapi belum ada keputusan seluruh kelompok |
+
+**Total: 15 / 20**
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

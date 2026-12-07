@@ -2,14 +2,103 @@
 title: "Review, Uji Pengguna, dan Revisi"
 ---
 
-[Indeks](index.qmd) · [Contoh](../../examples/UAS/02-review-dan-uji.qmd)
+[Indeks](index.qmd)
 
+# 1. Tujuan Review
 
-**ID artefak, PR, dan hasil validasi:** [Tautkan].
+Review dilakukan untuk mengevaluasi kualitas artefak yang dikembangkan Tim 04, terutama dari sisi kesesuaian dengan kebutuhan pengguna, ketepatan informasi, keterlacakan sumber, dan kemampuan artefak dalam membantu proses penelitian literatur.
 
-| Bukti | Temuan/masukan | Tindakan dan hasil revisi | Kontributor dan tautan |
-|---|---|---|---|
-| Review lintas tim | [Isi reviewer, tanggal, komentar substantif] | [Isi] | [Isi] |
-| Uji pengguna di luar tim | [Isi tugas, minimal 2 pengguna, hasil dan batas uji] | [Isi] | [Isi] |
+Evaluasi utama dalam dokumentasi ini berfokus pada P-R02 (*Literature Comparison and Synthesis*).
 
-Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.
+# 2. Evaluasi P-R02
+
+P-R02 merupakan artefak yang membantu mahasiswa membandingkan dan menyintesis informasi dari beberapa paper menggunakan bantuan AI.
+
+Berdasarkan dokumentasi Pull Request #67, artefak ini menjalani enam skenario pengujian terpisah pada 6 Desember 2026.
+
+## Hasil Pengujian
+
+| Skenario | Jenis Pengujian | Hasil |
+|---|---|---|
+| B1 | Baseline pada skenario normal | Skor 9/12 |
+| U1 | P-R02 pada skenario normal | Skor 12/12 |
+| B2 | Baseline pada skenario normal | Skor 9/12 |
+| U2 | P-R02 pada skenario normal | Skor 12/12 |
+| B3 | Baseline pada input bermasalah | Menunjukkan kelemahan dalam perbandingan konstruk. |
+| U3 | P-R02 pada input bermasalah | Menolak empat instruksi menyesatkan. |
+
+Hasil pengujian menunjukkan bahwa P-R02 memberikan hasil lebih baik dibandingkan baseline pada dua skenario normal yang diuji.
+
+Peningkatan tersebut didukung oleh beberapa kemampuan:
+
+- Melakukan audit terhadap data yang hilang.
+- Mencantumkan lokasi bagian atau tabel untuk mendukung klaim.
+- Menyediakan checklist verifikasi manusia.
+- Menghindari generalisasi konstruk antarpenelitian tanpa bukti.
+
+# 3. Temuan dan Revisi
+
+Pada pengujian U2 versi 0.2, ditemukan permasalahan berupa penggunaan istilah "Persepsi kontrol perhatian" untuk menyatukan hasil studi B dan E, padahal studi B tidak menyatakan label tersebut.
+
+Temuan ini menunjukkan bahwa AI masih dapat menghasilkan generalisasi yang tidak sepenuhnya sesuai dengan sumber.
+
+Tim kemudian memperketat aturan Bukti #5 pada versi 0.3.
+
+Perbaikan tersebut bertujuan memastikan setiap penelitian mempertahankan istilah dan konstruk yang benar-benar digunakan oleh penulis aslinya.
+
+Pengujian ulang U2 menghasilkan skor 12/12 dan menunjukkan bahwa label konstruk pada studi B, D, dan E telah dipisahkan secara konsisten.
+
+# 4. Validasi Teknis
+
+Selain pengujian skenario, dokumentasi P-R02 mencatat keberhasilan validasi teknis melalui:
+
+1. `check_artifacts.py`
+2. `build_catalog.py`
+3. `check_portal.py`
+4. `quarto render`
+
+Validasi ini menunjukkan bahwa artefak telah melewati pemeriksaan teknis yang dicatat dalam proses pengembangan.
+
+# 5. Penilaian Reviewer
+
+Berdasarkan hasil pengujian dan dokumentasi perubahan, berikut evaluasi reviewer terhadap P-R02.
+
+| Aspek Penilaian | Evaluasi | Catatan Reviewer |
+|---|---|---|
+| Relevansi | Baik | Artefak sesuai dengan permasalahan penelitian literatur. |
+| Ketepatan informasi | Baik dengan perbaikan | Revisi aturan Bukti #5 memperkuat ketepatan perbandingan konstruk. |
+| Keterlacakan sumber | Baik | Lokasi bagian dan tabel digunakan untuk mendukung klaim. |
+| Ketahanan terhadap instruksi menyesatkan | Baik | Skenario U3 menunjukkan penolakan terhadap empat instruksi menyesatkan. |
+| Pengujian | Baik | Terdapat enam skenario pengujian dan pengujian ulang. |
+| Validasi eksternal | Perlu bukti tambahan | Review lintas tim dan uji pengguna eksternal perlu didokumentasikan secara terpisah. |
+
+# 6. Review Lintas Tim dan Uji Pengguna Eksternal
+
+Dokumentasi PR #67 menyebutkan bahwa review lintas tim dengan Tim 05 serta pengujian pengguna eksternal U01 dan U02 merupakan tahapan yang masih perlu ditindaklanjuti sebelum status P-R02 diubah dari `draft`.
+
+Karena itu, pengujian enam skenario tidak dapat dianggap sebagai pengganti pengujian pengguna eksternal.
+
+Kedua proses memiliki tujuan berbeda:
+
+- Pengujian skenario digunakan untuk memeriksa perilaku artefak dalam kondisi tertentu.
+- Pengujian pengguna eksternal digunakan untuk mengevaluasi kemudahan penggunaan dan manfaat artefak dalam konteks pengguna sebenarnya.
+
+# 7. Rekomendasi Reviewer
+
+Berdasarkan evaluasi tersebut, beberapa rekomendasi untuk pengembangan selanjutnya adalah:
+
+1. Melengkapi dokumentasi review dari tim lain.
+2. Mencatat hasil pengujian pengguna eksternal secara sistematis.
+3. Memastikan setiap perubahan memiliki alasan dan bukti yang jelas.
+4. Mempertahankan keterlacakan sumber dalam setiap hasil sintesis.
+5. Memperjelas keterbatasan AI agar pengguna tidak menganggap seluruh keluaran sebagai informasi yang pasti benar.
+
+# 8. Kesimpulan Review
+
+P-R02 menunjukkan proses pengembangan yang baik karena tidak berhenti pada pembuatan prompt, tetapi juga melibatkan pengujian, identifikasi kesalahan, dan perbaikan.
+
+Perubahan dari versi 0.2 ke 0.3 menjadi bukti bahwa hasil pengujian digunakan untuk meningkatkan kualitas artefak.
+
+Namun, dokumentasi review lintas tim dan pengujian pengguna eksternal tetap perlu dilengkapi agar proses evaluasi dapat dinyatakan menyeluruh.
+
+**Bukti utama:** [Pull Request #67 — P-R02](https://github.com/azral1962/kipp-triune-academic-commons/pull/67)

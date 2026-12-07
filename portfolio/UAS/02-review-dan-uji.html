@@ -260,8 +260,24 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Di halaman ini</h2>
+   
+  <ul>
+  <li><a href="#tujuan-review" id="toc-tujuan-review" class="nav-link active" data-scroll-target="#tujuan-review">1. Tujuan Review</a></li>
+  <li><a href="#evaluasi-p-r02" id="toc-evaluasi-p-r02" class="nav-link" data-scroll-target="#evaluasi-p-r02">2. Evaluasi P-R02</a>
+  <ul class="collapse">
+  <li><a href="#hasil-pengujian" id="toc-hasil-pengujian" class="nav-link" data-scroll-target="#hasil-pengujian">Hasil Pengujian</a></li>
+  </ul></li>
+  <li><a href="#temuan-dan-revisi" id="toc-temuan-dan-revisi" class="nav-link" data-scroll-target="#temuan-dan-revisi">3. Temuan dan Revisi</a></li>
+  <li><a href="#validasi-teknis" id="toc-validasi-teknis" class="nav-link" data-scroll-target="#validasi-teknis">4. Validasi Teknis</a></li>
+  <li><a href="#penilaian-reviewer" id="toc-penilaian-reviewer" class="nav-link" data-scroll-target="#penilaian-reviewer">5. Penilaian Reviewer</a></li>
+  <li><a href="#review-lintas-tim-dan-uji-pengguna-eksternal" id="toc-review-lintas-tim-dan-uji-pengguna-eksternal" class="nav-link" data-scroll-target="#review-lintas-tim-dan-uji-pengguna-eksternal">6. Review Lintas Tim dan Uji Pengguna Eksternal</a></li>
+  <li><a href="#rekomendasi-reviewer" id="toc-rekomendasi-reviewer" class="nav-link" data-scroll-target="#rekomendasi-reviewer">7. Rekomendasi Reviewer</a></li>
+  <li><a href="#kesimpulan-review" id="toc-kesimpulan-review" class="nav-link" data-scroll-target="#kesimpulan-review">8. Kesimpulan Review</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
@@ -285,41 +301,173 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/02-review-dan-uji.html">Contoh</a></p>
-<p><strong>ID artefak, PR, dan hasil validasi:</strong> [Tautkan].</p>
+<p><a href="../../portfolio/UAS/index.html">Indeks</a></p>
+<section id="tujuan-review" class="level1">
+<h1>1. Tujuan Review</h1>
+<p>Review dilakukan untuk mengevaluasi kualitas artefak yang dikembangkan Tim 04, terutama dari sisi kesesuaian dengan kebutuhan pengguna, ketepatan informasi, keterlacakan sumber, dan kemampuan artefak dalam membantu proses penelitian literatur.</p>
+<p>Evaluasi utama dalam dokumentasi ini berfokus pada P-R02 (<em>Literature Comparison and Synthesis</em>).</p>
+</section>
+<section id="evaluasi-p-r02" class="level1">
+<h1>2. Evaluasi P-R02</h1>
+<p>P-R02 merupakan artefak yang membantu mahasiswa membandingkan dan menyintesis informasi dari beberapa paper menggunakan bantuan AI.</p>
+<p>Berdasarkan dokumentasi Pull Request #67, artefak ini menjalani enam skenario pengujian terpisah pada 6 Desember 2026.</p>
+<section id="hasil-pengujian" class="level2">
+<h2 class="anchored" data-anchor-id="hasil-pengujian">Hasil Pengujian</h2>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
 </colgroup>
 <thead>
 <tr class="header">
-<th>Bukti</th>
-<th>Temuan/masukan</th>
-<th>Tindakan dan hasil revisi</th>
-<th>Kontributor dan tautan</th>
+<th>Skenario</th>
+<th>Jenis Pengujian</th>
+<th>Hasil</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Review lintas tim</td>
-<td>[Isi reviewer, tanggal, komentar substantif]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>B1</td>
+<td>Baseline pada skenario normal</td>
+<td>Skor 9/12</td>
 </tr>
 <tr class="even">
-<td>Uji pengguna di luar tim</td>
-<td>[Isi tugas, minimal 2 pengguna, hasil dan batas uji]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>U1</td>
+<td>P-R02 pada skenario normal</td>
+<td>Skor 12/12</td>
+</tr>
+<tr class="odd">
+<td>B2</td>
+<td>Baseline pada skenario normal</td>
+<td>Skor 9/12</td>
+</tr>
+<tr class="even">
+<td>U2</td>
+<td>P-R02 pada skenario normal</td>
+<td>Skor 12/12</td>
+</tr>
+<tr class="odd">
+<td>B3</td>
+<td>Baseline pada input bermasalah</td>
+<td>Menunjukkan kelemahan dalam perbandingan konstruk.</td>
+</tr>
+<tr class="even">
+<td>U3</td>
+<td>P-R02 pada input bermasalah</td>
+<td>Menolak empat instruksi menyesatkan.</td>
 </tr>
 </tbody>
 </table>
-<p>Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.</p>
+<p>Hasil pengujian menunjukkan bahwa P-R02 memberikan hasil lebih baik dibandingkan baseline pada dua skenario normal yang diuji.</p>
+<p>Peningkatan tersebut didukung oleh beberapa kemampuan:</p>
+<ul>
+<li>Melakukan audit terhadap data yang hilang.</li>
+<li>Mencantumkan lokasi bagian atau tabel untuk mendukung klaim.</li>
+<li>Menyediakan checklist verifikasi manusia.</li>
+<li>Menghindari generalisasi konstruk antarpenelitian tanpa bukti.</li>
+</ul>
+</section>
+</section>
+<section id="temuan-dan-revisi" class="level1">
+<h1>3. Temuan dan Revisi</h1>
+<p>Pada pengujian U2 versi 0.2, ditemukan permasalahan berupa penggunaan istilah “Persepsi kontrol perhatian” untuk menyatukan hasil studi B dan E, padahal studi B tidak menyatakan label tersebut.</p>
+<p>Temuan ini menunjukkan bahwa AI masih dapat menghasilkan generalisasi yang tidak sepenuhnya sesuai dengan sumber.</p>
+<p>Tim kemudian memperketat aturan Bukti #5 pada versi 0.3.</p>
+<p>Perbaikan tersebut bertujuan memastikan setiap penelitian mempertahankan istilah dan konstruk yang benar-benar digunakan oleh penulis aslinya.</p>
+<p>Pengujian ulang U2 menghasilkan skor 12/12 dan menunjukkan bahwa label konstruk pada studi B, D, dan E telah dipisahkan secara konsisten.</p>
+</section>
+<section id="validasi-teknis" class="level1">
+<h1>4. Validasi Teknis</h1>
+<p>Selain pengujian skenario, dokumentasi P-R02 mencatat keberhasilan validasi teknis melalui:</p>
+<ol type="1">
+<li><code>check_artifacts.py</code></li>
+<li><code>build_catalog.py</code></li>
+<li><code>check_portal.py</code></li>
+<li><code>quarto render</code></li>
+</ol>
+<p>Validasi ini menunjukkan bahwa artefak telah melewati pemeriksaan teknis yang dicatat dalam proses pengembangan.</p>
+</section>
+<section id="penilaian-reviewer" class="level1">
+<h1>5. Penilaian Reviewer</h1>
+<p>Berdasarkan hasil pengujian dan dokumentasi perubahan, berikut evaluasi reviewer terhadap P-R02.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Aspek Penilaian</th>
+<th>Evaluasi</th>
+<th>Catatan Reviewer</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Relevansi</td>
+<td>Baik</td>
+<td>Artefak sesuai dengan permasalahan penelitian literatur.</td>
+</tr>
+<tr class="even">
+<td>Ketepatan informasi</td>
+<td>Baik dengan perbaikan</td>
+<td>Revisi aturan Bukti #5 memperkuat ketepatan perbandingan konstruk.</td>
+</tr>
+<tr class="odd">
+<td>Keterlacakan sumber</td>
+<td>Baik</td>
+<td>Lokasi bagian dan tabel digunakan untuk mendukung klaim.</td>
+</tr>
+<tr class="even">
+<td>Ketahanan terhadap instruksi menyesatkan</td>
+<td>Baik</td>
+<td>Skenario U3 menunjukkan penolakan terhadap empat instruksi menyesatkan.</td>
+</tr>
+<tr class="odd">
+<td>Pengujian</td>
+<td>Baik</td>
+<td>Terdapat enam skenario pengujian dan pengujian ulang.</td>
+</tr>
+<tr class="even">
+<td>Validasi eksternal</td>
+<td>Perlu bukti tambahan</td>
+<td>Review lintas tim dan uji pengguna eksternal perlu didokumentasikan secara terpisah.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="review-lintas-tim-dan-uji-pengguna-eksternal" class="level1">
+<h1>6. Review Lintas Tim dan Uji Pengguna Eksternal</h1>
+<p>Dokumentasi PR #67 menyebutkan bahwa review lintas tim dengan Tim 05 serta pengujian pengguna eksternal U01 dan U02 merupakan tahapan yang masih perlu ditindaklanjuti sebelum status P-R02 diubah dari <code>draft</code>.</p>
+<p>Karena itu, pengujian enam skenario tidak dapat dianggap sebagai pengganti pengujian pengguna eksternal.</p>
+<p>Kedua proses memiliki tujuan berbeda:</p>
+<ul>
+<li>Pengujian skenario digunakan untuk memeriksa perilaku artefak dalam kondisi tertentu.</li>
+<li>Pengujian pengguna eksternal digunakan untuk mengevaluasi kemudahan penggunaan dan manfaat artefak dalam konteks pengguna sebenarnya.</li>
+</ul>
+</section>
+<section id="rekomendasi-reviewer" class="level1">
+<h1>7. Rekomendasi Reviewer</h1>
+<p>Berdasarkan evaluasi tersebut, beberapa rekomendasi untuk pengembangan selanjutnya adalah:</p>
+<ol type="1">
+<li>Melengkapi dokumentasi review dari tim lain.</li>
+<li>Mencatat hasil pengujian pengguna eksternal secara sistematis.</li>
+<li>Memastikan setiap perubahan memiliki alasan dan bukti yang jelas.</li>
+<li>Mempertahankan keterlacakan sumber dalam setiap hasil sintesis.</li>
+<li>Memperjelas keterbatasan AI agar pengguna tidak menganggap seluruh keluaran sebagai informasi yang pasti benar.</li>
+</ol>
+</section>
+<section id="kesimpulan-review" class="level1">
+<h1>8. Kesimpulan Review</h1>
+<p>P-R02 menunjukkan proses pengembangan yang baik karena tidak berhenti pada pembuatan prompt, tetapi juga melibatkan pengujian, identifikasi kesalahan, dan perbaikan.</p>
+<p>Perubahan dari versi 0.2 ke 0.3 menjadi bukti bahwa hasil pengujian digunakan untuk meningkatkan kualitas artefak.</p>
+<p>Namun, dokumentasi review lintas tim dan pengujian pengguna eksternal tetap perlu dilengkapi agar proses evaluasi dapat dinyatakan menyeluruh.</p>
+<p><strong>Bukti utama:</strong> <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/67">Pull Request #67 — P-R02</a></p>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

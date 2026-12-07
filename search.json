@@ -2175,21 +2175,56 @@
     "href": "portfolio/UAS/04-refleksi-individual.html",
     "title": "Refleksi Individual",
     "section": "",
-    "text": "Indeks · Contoh\nUlangi untuk setiap anggota atau tautkan halaman refleksi masing-masing."
+    "text": "Indeks"
   },
   {
-    "objectID": "portfolio/UAS/04-refleksi-individual.html#nama-nim",
-    "href": "portfolio/UAS/04-refleksi-individual.html#nama-nim",
+    "objectID": "portfolio/UAS/04-refleksi-individual.html#kontribusi",
+    "href": "portfolio/UAS/04-refleksi-individual.html#kontribusi",
     "title": "Refleksi Individual",
-    "section": "[Nama — NIM]",
-    "text": "[Nama — NIM]\n\nKontribusi: [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].\nKomunikasi dan kolaborasi: [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].\nIntegritas AI: [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].\nPembelajaran: [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa]."
+    "section": "1. Kontribusi",
+    "text": "1. Kontribusi\nDalam pengerjaan UAS KIPP Triune Academic Commons, saya terlibat dalam pengembangan proyek dengan tema AI for Literature Research.\nSalah satu kontribusi yang dapat ditelusuri melalui repositori adalah pengembangan K-R02, yaitu Strategi Penelusuran dan Validasi Sumber.\nKontribusi tersebut tercatat melalui commit pada 6 Desember 2026 menggunakan akun GitHub palnopal18. Perubahan yang dilakukan mencakup 374 additions dan 10 deletions pada berkas K-R02.\nBukti Commit"
+  },
+  {
+    "objectID": "portfolio/UAS/04-refleksi-individual.html#komunikasi-dan-kolaborasi",
+    "href": "portfolio/UAS/04-refleksi-individual.html#komunikasi-dan-kolaborasi",
+    "title": "Refleksi Individual",
+    "section": "2. Komunikasi dan Kolaborasi",
+    "text": "2. Komunikasi dan Kolaborasi\nProyek ini melibatkan pengembangan beberapa artefak yang memiliki hubungan satu sama lain.\nKebutuhan pengguna menjadi dasar dalam menentukan materi yang perlu dikembangkan. Selain itu, kolaborasi dengan Tim 03 menghasilkan C-R01 sebagai studi kasus terintegrasi.\nDari proses tersebut, saya memahami bahwa pengerjaan proyek kelompok tidak hanya membutuhkan penyelesaian tugas masing-masing, tetapi juga koordinasi agar hasil akhir dapat digunakan secara terpadu."
+  },
+  {
+    "objectID": "portfolio/UAS/04-refleksi-individual.html#integritas-penggunaan-ai",
+    "href": "portfolio/UAS/04-refleksi-individual.html#integritas-penggunaan-ai",
+    "title": "Refleksi Individual",
+    "section": "3. Integritas Penggunaan AI",
+    "text": "3. Integritas Penggunaan AI\nDalam proyek ini, AI digunakan sebagai alat bantu untuk mendukung pengembangan materi dan penyusunan prompt.\nNamun, penggunaan AI tetap membutuhkan pemeriksaan manusia. Referensi, informasi, dan klaim akademik harus diperiksa kembali melalui sumber aslinya.\nSaya memahami bahwa AI dapat mempercepat proses pengerjaan, tetapi tidak dapat menggantikan tanggung jawab pengguna dalam memastikan kebenaran informasi."
+  },
+  {
+    "objectID": "portfolio/UAS/04-refleksi-individual.html#pembelajaran",
+    "href": "portfolio/UAS/04-refleksi-individual.html#pembelajaran",
+    "title": "Refleksi Individual",
+    "section": "4. Pembelajaran",
+    "text": "4. Pembelajaran\nSalah satu pembelajaran penting dari proyek ini adalah pentingnya keterlacakan sumber dalam penelitian literatur.\nMelalui pengembangan P-R02, saya memahami bahwa proses sintesis tidak boleh sekadar menggabungkan informasi dari beberapa paper. Setiap penelitian memiliki konteks, metode, dan konstruk yang harus dipertahankan.\nPengujian P-R02 juga menunjukkan bahwa sebuah artefak perlu terus diperbaiki berdasarkan temuan yang diperoleh selama evaluasi."
+  },
+  {
+    "objectID": "portfolio/UAS/04-refleksi-individual.html#evaluasi-diri",
+    "href": "portfolio/UAS/04-refleksi-individual.html#evaluasi-diri",
+    "title": "Refleksi Individual",
+    "section": "5. Evaluasi Diri",
+    "text": "5. Evaluasi Diri\nSecara keseluruhan, proyek ini memberikan pengalaman dalam mengembangkan materi akademik dengan bantuan AI serta memahami pentingnya validasi terhadap hasil yang dihasilkan.\nKe depannya, saya perlu meningkatkan dokumentasi kontribusi individual, komunikasi dalam proses kolaborasi, dan ketelitian dalam mengevaluasi hasil pekerjaan.\nDengan demikian, hasil proyek tidak hanya dapat diselesaikan, tetapi juga dapat dipertanggungjawabkan berdasarkan bukti yang tersedia."
   },
   {
     "objectID": "portfolio/UAS/02-review-dan-uji.html",
     "href": "portfolio/UAS/02-review-dan-uji.html",
     "title": "Review, Uji Pengguna, dan Revisi",
     "section": "",
-    "text": "Indeks · Contoh\nID artefak, PR, dan hasil validasi: [Tautkan].\n\n\n\n\n\n\n\n\n\nBukti\nTemuan/masukan\nTindakan dan hasil revisi\nKontributor dan tautan\n\n\n\n\nReview lintas tim\n[Isi reviewer, tanggal, komentar substantif]\n[Isi]\n[Isi]\n\n\nUji pengguna di luar tim\n[Isi tugas, minimal 2 pengguna, hasil dan batas uji]\n[Isi]\n[Isi]\n\n\n\nCantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.\n\n\n\n Kembali ke atas"
+    "text": "Indeks"
+  },
+  {
+    "objectID": "portfolio/UAS/02-review-dan-uji.html#hasil-pengujian",
+    "href": "portfolio/UAS/02-review-dan-uji.html#hasil-pengujian",
+    "title": "Review, Uji Pengguna, dan Revisi",
+    "section": "Hasil Pengujian",
+    "text": "Hasil Pengujian\n\n\n\n\n\n\n\n\nSkenario\nJenis Pengujian\nHasil\n\n\n\n\nB1\nBaseline pada skenario normal\nSkor 9/12\n\n\nU1\nP-R02 pada skenario normal\nSkor 12/12\n\n\nB2\nBaseline pada skenario normal\nSkor 9/12\n\n\nU2\nP-R02 pada skenario normal\nSkor 12/12\n\n\nB3\nBaseline pada input bermasalah\nMenunjukkan kelemahan dalam perbandingan konstruk.\n\n\nU3\nP-R02 pada input bermasalah\nMenolak empat instruksi menyesatkan.\n\n\n\nHasil pengujian menunjukkan bahwa P-R02 memberikan hasil lebih baik dibandingkan baseline pada dua skenario normal yang diuji.\nPeningkatan tersebut didukung oleh beberapa kemampuan:\n\nMelakukan audit terhadap data yang hilang.\nMencantumkan lokasi bagian atau tabel untuk mendukung klaim.\nMenyediakan checklist verifikasi manusia.\nMenghindari generalisasi konstruk antarpenelitian tanpa bukti."
   },
   {
     "objectID": "lk/lk-UTS/soal-uts.html",
@@ -6158,7 +6193,35 @@
     "href": "portfolio/UAS/03-showcase.html",
     "title": "Showcase dan Hasil",
     "section": "",
-    "text": "Indeks · Contoh\nTautan artefak/katalog dan bahan atau bukti showcase: [Isi].\nJelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.\n\n\n\n Kembali ke atas"
+    "text": "Indeks"
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#k-r02-strategi-penelusuran-dan-validasi-sumber",
+    "href": "portfolio/UAS/03-showcase.html#k-r02-strategi-penelusuran-dan-validasi-sumber",
+    "title": "Showcase dan Hasil",
+    "section": "K-R02 — Strategi Penelusuran dan Validasi Sumber",
+    "text": "K-R02 — Strategi Penelusuran dan Validasi Sumber\nK-R02 memberikan pemahaman mengenai strategi pencarian informasi akademik.\nMateri yang dibahas meliputi:\n\nPenentuan kebutuhan informasi.\nPenyusunan kata kunci.\nPenggunaan Boolean Operators.\nPemilihan database akademik.\nEvaluasi kredibilitas sumber menggunakan TRAAP.\n\nArtefak ini menjadi dasar agar mahasiswa dapat menemukan referensi yang relevan dan dapat dipertanggungjawabkan."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#s-r02-matriks-literatur-dan-identifikasi-research-gap",
+    "href": "portfolio/UAS/03-showcase.html#s-r02-matriks-literatur-dan-identifikasi-research-gap",
+    "title": "Showcase dan Hasil",
+    "section": "S-R02 — Matriks Literatur dan Identifikasi Research Gap",
+    "text": "S-R02 — Matriks Literatur dan Identifikasi Research Gap\nS-R02 berfokus pada pengorganisasian informasi dari berbagai paper.\nMelalui matriks literatur, mahasiswa dapat membandingkan aspek penelitian, metode, hasil, dan keterbatasan masing-masing paper.\nPendekatan tersebut membantu mahasiswa mengidentifikasi hubungan antarpaper serta menemukan peluang penelitian lanjutan."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#p-r02-literature-comparison-and-synthesis",
+    "href": "portfolio/UAS/03-showcase.html#p-r02-literature-comparison-and-synthesis",
+    "title": "Showcase dan Hasil",
+    "section": "P-R02 — Literature Comparison and Synthesis",
+    "text": "P-R02 — Literature Comparison and Synthesis\nP-R02 merupakan artefak yang menggunakan AI untuk membantu proses perbandingan dan sintesis literatur.\nSalah satu fokus utama artefak ini adalah menjaga agar setiap klaim memiliki bukti yang dapat ditelusuri.\nPengujian menunjukkan bahwa penerapan aturan bukti dapat membantu mengurangi generalisasi yang tidak didukung oleh sumber penelitian."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#c-r01-integrated-case-study",
+    "href": "portfolio/UAS/03-showcase.html#c-r01-integrated-case-study",
+    "title": "Showcase dan Hasil",
+    "section": "C-R01 — Integrated Case Study",
+    "text": "C-R01 — Integrated Case Study\nC-R01 merupakan hasil kolaborasi Tim 03 dan Tim 04.\nStudi kasus ini mengintegrasikan sepuluh paper, dengan lima paper dari Tim 03 dan lima paper yang berkaitan dengan metodologi penelitian literatur berbantuan AI dari Tim 04.\nKolaborasi ini memperlihatkan bagaimana beberapa artefak dapat digunakan secara terintegrasi dalam satu konteks penelitian."
   },
   {
     "objectID": "portfolio/UAS/index.html",

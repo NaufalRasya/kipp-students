@@ -2,12 +2,12 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="id" xml:lang="id"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.9">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Portfolio UAS — KIPP Triune Academic Commons – Portfolio KIPP-2</title>
+<title>Indeks Portfolio – Portfolio KIPP-2</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -38,17 +38,18 @@ ul.task-list li input[type="checkbox"] {
 <meta name="quarto:offset" content="../">
 <link href="../portfolio/week-01.html" rel="next">
 <link href="../assets/logo.png" rel="icon" type="image/png">
+<script src="../site_libs/quarto-listing/list.min.js"></script>
+<script src="../site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-8417ab08df2eb038244ed910aa160236.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-e068420ea456326da06e1a0f8a236e46.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -76,16 +77,74 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Mencari"
   }
 }</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-week','listing-title','listing-status','listing-self_score','listing-assessor_score',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-title-sort'] }],
+      
+      searchColumns: ["listing-title","listing-author"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  </script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
-<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-sidebar docked nav-fixed fullcontent quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Situs web">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="../index.html" class="navbar-brand navbar-brand-logo">
@@ -96,7 +155,8 @@ ul.task-list li input[type="checkbox"] {
     <span class="navbar-title">Portfolio KIPP-2</span>
     </a>
   </div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Alihkan navigasi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+            <div id="quarto-search" class="" title="Mencari"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Alihkan navigasi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -143,16 +203,15 @@ ul.task-list li input[type="checkbox"] {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
-            <div id="quarto-search" class="" title="Mencari"></div>
       </div> <!-- /container-fluid -->
     </nav>
-  <nav class="quarto-secondary-nav" aria-label="Bilah alat">
+  <nav class="quarto-secondary-nav">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alihkan bilah sisi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Jalur"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../portfolio/index.html">Portfolio UAS — KIPP Triune Academic Commons</a></li></ol></nav>
-        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../portfolio/index.html">Indeks Portfolio</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alihkan bilah sisi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
   </nav>
@@ -160,13 +219,13 @@ ul.task-list li input[type="checkbox"] {
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Seksi">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
     <div class="sidebar-menu-container"> 
     <ul class="list-unstyled mt-1">
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../portfolio/index.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Portfolio UAS — KIPP Triune Academic Commons</span></a>
+ <span class="menu-text">Indeks Portfolio</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -264,21 +323,13 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">Di halaman ini</h2>
-   
-  <ul>
-  <li><a href="#pemeriksaan-submisi" id="toc-pemeriksaan-submisi" class="nav-link active" data-scroll-target="#pemeriksaan-submisi">Pemeriksaan submisi</a></li>
-  </ul>
-</nav>
-    </div>
+    
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
+<main class="content" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Portfolio UAS — KIPP Triune Academic Commons</h1>
+<h1 class="title">Indeks Portfolio</h1>
 </div>
 
 
@@ -295,29 +346,362 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.</p>
-<p><strong>Tim, anggota/NIM, tema, repo resmi, periode dan status:</strong> [Isi].</p>
-<ul>
-<li><a href="01-penugasan-kontribusi.qmd">Penugasan dan Kontribusi</a></li>
-<li><a href="02-review-dan-uji.qmd">Review, Uji Pengguna, dan Revisi</a></li>
-<li><a href="03-showcase.qmd">Showcase dan Hasil</a></li>
-<li><a href="04-refleksi-individual.qmd">Refleksi Individual</a></li>
-</ul>
-<section id="pemeriksaan-submisi" class="level2">
-<h2 class="anchored" data-anchor-id="pemeriksaan-submisi">Pemeriksaan submisi</h2>
-<ul class="task-list">
-<li><label><input type="checkbox">ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.</label></li>
-<li><label><input type="checkbox">Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.</label></li>
-<li><label><input type="checkbox">Bukti showcase dan refleksi seluruh anggota tersedia.</label></li>
-<li><label><input type="checkbox">Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.</label></li>
-<li><label><input type="checkbox">Ubah metadata status menjadi <strong>Siap dinilai</strong> dan kirim indeks melalui kanal kelas.</label></li>
-</ul>
-<p><a href="../../lk/lk-UAS/index.qmd">Panduan UAS</a> · <a href="../../assessment/uas.qmd">Penilaian</a></p>
+<p>Perbarui metadata di bagian atas setiap file <code>week-XX.qmd</code>. Nilai <code>status</code> yang disarankan: <code>Belum dimulai</code>, <code>Draft</code>, <code>Siap dinilai</code>, <code>Perlu revisi</code>, atau <code>Tercapai</code>.</p>
+<div class="callout callout-style-default callout-tip callout-titled" title="Butuh contoh?">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Butuh contoh?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Lihat <a href="../examples/index.html">contoh portfolio lengkap untuk Minggu 1–15</a>. Semua contoh menggunakan mahasiswa, person, percakapan, dan artefak fiktif. Gunakan sebagai acuan mutu dan struktur, bukan sebagai jawaban untuk disalin.</p>
+</div>
+</div>
+<section id="template-uts" class="level2">
+<h2 class="anchored" data-anchor-id="template-uts">Template UTS</h2>
+<p><a href="../portfolio/week-08.html">Buka portfolio Minggu 8</a> untuk mengisi makalah pra-UTS dan lima laporan sesi 1, 2a, 2b, 3a, 3b. Template di <code>portfolio/UTS</code> belum berisi jawaban; nama laporan akhir mengikuti PENUGASAN.md dalam ZIP masing-masing.</p>
+
 
 
 </section>
 
-<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
+<div class="quarto-listing quarto-listing-container-table" id="listing-listing">
+<div class="listing-actions-group">
+   <div class="input-group input-group-sm quarto-listing-sort">
+    <span class="input-group-text"><i class="bi bi-sort-down"></i></span>
+    <select id="listing-listing-sort" class="form-select" aria-label="Urut berdasar" onchange="window['quarto-listings']['listing-listing'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
+      <option value="" disabled="" selected="" hidden="">Urut berdasar</option>
+      <option value="index" data-direction="asc">Default</option>
+      <option value="listing-title-sort" data-direction="asc">
+        Evidence
+      </option>
+    </select>
+  </div>
+    <div class="input-group input-group-sm quarto-listing-filter">
+      <span class="input-group-text"><i class="bi bi-search"></i></span>
+      <input type="text" class="search form-control" placeholder="Filter">
+    </div>
+</div>
+<table class="quarto-listing-table table">
+<thead>
+<tr>
+
+<th>
+Minggu
+</th>
+
+<th>
+<a class="sort" data-sort="listing-title-sort" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">Evidence</a>
+</th>
+
+<th>
+Status
+</th>
+
+<th>
+Self
+</th>
+
+<th>
+Assessor
+</th>
+
+</tr>
+</thead>
+<tbody class="list">
+
+<tr data-index="0" data-categories="Rm9uZGFzaSUyQ1BlcnNvbg==" data-listing-file-modified-sort="1790617576799" data-listing-reading-time-sort="5" data-listing-word-count-sort="905" data-listing-title-sort="Character Map" data-listing-filename-sort="week-01.qmd">
+<td>
+<span class="listing-week">1</span>
+</td>
+<td>
+<a href="../portfolio/week-01.html" class="title listing-title">Character Map</a>
+</td>
+<td>
+<span class="listing-status">Siap dinilai</span>
+</td>
+<td>
+<span class="listing-self_score">—</span>
+</td>
+<td>
+<span class="listing-assessor_score">—</span>
+</td>
+
+</tr>
+
+<tr data-index="1" data-categories="Rm9uZGFzaSUyQ0ludHJhLVNlbGY=" data-listing-file-modified-sort="1790618092895" data-listing-reading-time-sort="6" data-listing-word-count-sort="1103" data-listing-title-sort="Intra-Self Communication Journal" data-listing-filename-sort="week-02.qmd">
+<td>
+<span class="listing-week">2</span>
+</td>
+<td>
+<a href="../portfolio/week-02.html" class="title listing-title">Intra-Self Communication Journal</a>
+</td>
+<td>
+<span class="listing-status">Siap dinilai</span>
+</td>
+<td>
+<span class="listing-self_score">—</span>
+</td>
+<td>
+<span class="listing-assessor_score">—</span>
+</td>
+
+</tr>
+
+<tr data-index="2" data-categories="Rm9uZGFzaSUyQ1JlbGF0aW9uc2hpcA==" data-listing-file-modified-sort="1790618769041" data-listing-reading-time-sort="7" data-listing-word-count-sort="1365" data-listing-title-sort="Relationship Conversation" data-listing-filename-sort="week-03.qmd">
+<td>
+<span class="listing-week">3</span>
+</td>
+<td>
+<a href="../portfolio/week-03.html" class="title listing-title">Relationship Conversation</a>
+</td>
+<td>
+<span class="listing-status">Siap dinilai</span>
+</td>
+<td>
+<span class="listing-self_score">—</span>
+</td>
+<td>
+<span class="listing-assessor_score">—</span>
+</td>
+
+</tr>
+
+<tr data-index="3" data-categories="Rm9uZGFzaSUyQ0xhbmd1YWdl" data-listing-file-modified-sort="1790619022593" data-listing-reading-time-sort="7" data-listing-word-count-sort="1377" data-listing-title-sort="Five-Language Translation Portfolio" data-listing-filename-sort="week-04.qmd">
+<td>
+<span class="listing-week">4</span>
+</td>
+<td>
+<a href="../portfolio/week-04.html" class="title listing-title">Five-Language Translation Portfolio</a>
+</td>
+<td>
+<span class="listing-status">Siap dinilai</span>
+</td>
+<td>
+<span class="listing-self_score">—</span>
+</td>
+<td>
+<span class="listing-assessor_score">—</span>
+</td>
+
+</tr>
+
+<tr data-index="4" data-categories="UHJvZmVzc2lvbmFsJTJDRGlzY292ZXJ5" data-listing-file-modified-sort="1790619319022" data-listing-reading-time-sort="7" data-listing-word-count-sort="1250" data-listing-title-sort="Professional Discovery Interview" data-listing-filename-sort="week-05.qmd">
+<td>
+<span class="listing-week">5</span>
+</td>
+<td>
+<a href="../portfolio/week-05.html" class="title listing-title">Professional Discovery Interview</a>
+</td>
+<td>
+<span class="listing-status">Siap dinilai</span>
+</td>
+<td>
+<span class="listing-self_score">—</span>
+</td>
+<td>
+<span class="listing-assessor_score">—</span>
+</td>
+
+</tr>
+
+<tr data-index="5" data-categories="VEFJREElMkNBdHRlbnRpb24=" data-listing-file-modified-sort="1790616983453" data-listing-reading-time-sort="1" data-listing-word-count-sort="55" data-listing-title-sort="Target–Attention Challenge" data-listing-filename-sort="week-06.qmd">
+<td>
+<span class="listing-week">6</span>
+</td>
+<td>
+<a href="../portfolio/week-06.html" class="title listing-title">Target–Attention Challenge</a>
+</td>
+<td>
+<span class="listing-status">Belum dimulai</span>
+</td>
+<td>
+<span class="listing-self_score">—</span>
+</td>
+<td>
+<span class="listing-assessor_score">—</span>
+</td>
+
+</tr>
+
+<tr data-index="6" data-categories="VEFJREElMkNJbnRlcmVzdA==" data-listing-file-modified-sort="1790616983454" data-listing-reading-time-sort="1" data-listing-word-count-sort="54" data-listing-title-sort="Problem–Solution Interest Pitch" data-listing-filename-sort="week-07.qmd">
+<td>
+<span class="listing-week">7</span>
+</td>
+<td>
+<a href="../portfolio/week-07.html" class="title listing-title">Problem–Solution Interest Pitch</a>
+</td>
+<td>
+<span class="listing-status">Belum dimulai</span>
+</td>
+<td>
+<span class="listing-self_score">—</span>
+</td>
+<td>
+<span class="listing-assessor_score">—</span>
+</td>
+
+</tr>
+
+<tr data-index="7" data-categories="QXNzZXNzbWVudCUyQ1VUUw==" data-listing-file-modified-sort="1792034029916" data-listing-reading-time-sort="2" data-listing-word-count-sort="346" data-listing-title-sort="Portfolio Minggu 8 — UTS KIPP" data-listing-filename-sort="week-08.qmd">
+<td>
+<span class="listing-week">8</span>
+</td>
+<td>
+<a href="../portfolio/week-08.html" class="title listing-title">Portfolio Minggu 8 — UTS KIPP</a>
+</td>
+<td>
+<span class="listing-status">Belum dimulai</span>
+</td>
+<td>
+<span class="listing-self_score">—</span>
+</td>
+<td>
+<span class="listing-assessor_score">—</span>
+</td>
+
+</tr>
+
+<tr data-index="8" data-categories="VEFJREElMkNEZXNpcmU=" data-listing-file-modified-sort="1790616983455" data-listing-reading-time-sort="1" data-listing-word-count-sort="51" data-listing-title-sort="Desire-State Communication" data-listing-filename-sort="week-09.qmd">
+<td>
+<span class="listing-week">9</span>
+</td>
+<td>
+<a href="../portfolio/week-09.html" class="title listing-title">Desire-State Communication</a>
+</td>
+<td>
+<span class="listing-status">Belum dimulai</span>
+</td>
+<td>
+<span class="listing-self_score">—</span>
+</td>
+<td>
+<span class="listing-assessor_score">—</span>
+</td>
+
+</tr>
+
+<tr data-index="9" data-categories="VEFJREElMkNBY3Rpb24=" data-listing-file-modified-sort="1790616983456" data-listing-reading-time-sort="1" data-listing-word-count-sort="53" data-listing-title-sort="Action &amp; Agreement Challenge" data-listing-filename-sort="week-10.qmd">
+<td>
+<span class="listing-week">10</span>
+</td>
+<td>
+<a href="../portfolio/week-10.html" class="title listing-title">Action &amp; Agreement Challenge</a>
+</td>
+<td>
+<span class="listing-status">Belum dimulai</span>
+</td>
+<td>
+<span class="listing-self_score">—</span>
+</td>
+<td>
+<span class="listing-assessor_score">—</span>
+</td>
+
+</tr>
+
+<tr data-index="10" data-categories="TmVnb3RpYXRpb24lMkNTdGFrZWhvbGRlcg==" data-listing-file-modified-sort="1790616983457" data-listing-reading-time-sort="1" data-listing-word-count-sort="54" data-listing-title-sort="Multi-Person Negotiation Challenge" data-listing-filename-sort="week-11.qmd">
+<td>
+<span class="listing-week">11</span>
+</td>
+<td>
+<a href="../portfolio/week-11.html" class="title listing-title">Multi-Person Negotiation Challenge</a>
+</td>
+<td>
+<span class="listing-status">Belum dimulai</span>
+</td>
+<td>
+<span class="listing-self_score">—</span>
+</td>
+<td>
+<span class="listing-assessor_score">—</span>
+</td>
+
+</tr>
+
+<tr data-index="11" data-categories="Q29tbXVuaXR5JTJDRGVsaWJlcmF0aW9u" data-listing-file-modified-sort="1790616983457" data-listing-reading-time-sort="1" data-listing-word-count-sort="55" data-listing-title-sort="Community Communication Challenge" data-listing-filename-sort="week-12.qmd">
+<td>
+<span class="listing-week">12</span>
+</td>
+<td>
+<a href="../portfolio/week-12.html" class="title listing-title">Community Communication Challenge</a>
+</td>
+<td>
+<span class="listing-status">Belum dimulai</span>
+</td>
+<td>
+<span class="listing-self_score">—</span>
+</td>
+<td>
+<span class="listing-assessor_score">—</span>
+</td>
+
+</tr>
+
+<tr data-index="12" data-categories="UHVibGljJTJDQ29udHJpYnV0aW9u" data-listing-file-modified-sort="1790616983458" data-listing-reading-time-sort="1" data-listing-word-count-sort="56" data-listing-title-sort="Public Contribution Challenge" data-listing-filename-sort="week-13.qmd">
+<td>
+<span class="listing-week">13</span>
+</td>
+<td>
+<a href="../portfolio/week-13.html" class="title listing-title">Public Contribution Challenge</a>
+</td>
+<td>
+<span class="listing-status">Belum dimulai</span>
+</td>
+<td>
+<span class="listing-self_score">—</span>
+</td>
+<td>
+<span class="listing-assessor_score">—</span>
+</td>
+
+</tr>
+
+<tr data-index="13" data-categories="QUklMkNFdGhpY3M=" data-listing-file-modified-sort="1790616983459" data-listing-reading-time-sort="1" data-listing-word-count-sort="58" data-listing-title-sort="AI-Mediated Communication Design" data-listing-filename-sort="week-14.qmd">
+<td>
+<span class="listing-week">14</span>
+</td>
+<td>
+<a href="../portfolio/week-14.html" class="title listing-title">AI-Mediated Communication Design</a>
+</td>
+<td>
+<span class="listing-status">Belum dimulai</span>
+</td>
+<td>
+<span class="listing-self_score">—</span>
+</td>
+<td>
+<span class="listing-assessor_score">—</span>
+</td>
+
+</tr>
+
+<tr data-index="14" data-categories="QXNzZXNzbWVudCUyQ0NhcHN0b25l" data-listing-file-modified-sort="1790616983460" data-listing-reading-time-sort="1" data-listing-word-count-sort="61" data-listing-title-sort="Capstone Performance Portfolio" data-listing-filename-sort="week-15.qmd">
+<td>
+<span class="listing-week">15</span>
+</td>
+<td>
+<a href="../portfolio/week-15.html" class="title listing-title">Capstone Performance Portfolio</a>
+</td>
+<td>
+<span class="listing-status">Belum dimulai</span>
+</td>
+<td>
+<span class="listing-self_score">—</span>
+</td>
+<td>
+<span class="listing-assessor_score">—</span>
+</td>
+
+</tr>
+
+</tbody>
+</table>
+<div class="listing-no-matching d-none">Tidak ada yang cocok</div>
+</div><a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -391,13 +775,12 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/NaufalRasya\.github\.io\/kipp-students\/");
+        var filterRegex = new RegExp('/' + window.location.host + '/');
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-      window.quartoDecorateExternalLinks = function (root) {
-     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -406,69 +789,8 @@ ul.task-list li input[type="checkbox"] {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
-          if (!link.classList.contains('no-external-icon')) {
-          }
         }
       }
-      };
-      window.quartoDecorateExternalLinks(window.document);
-    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
-    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
-    const hideOnEscAndFocusOut = {
-      name: 'hideOnEscAndFocusOut',
-      defaultValue: true,
-      fn(instance) {
-        const dismiss = () => {
-          // A show scheduled by the trigger delay would otherwise reopen it
-          instance.clearDelayTimeouts();
-          instance.hide();
-        };
-        const onKeyDown = (event) => {
-          if (event.key !== 'Escape') {
-            return;
-          }
-          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
-          // except an open reveal.js slide menu, which Esc should close too.
-          // The menu handles keys only when its keyboard option is on.
-          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
-            window.Reveal.getConfig().menu?.keyboard !== false;
-          if (!menuHandlesEsc) {
-            event.stopPropagation();
-          }
-          if (instance.popper.contains(window.document.activeElement)) {
-            // Disabled while refocusing so the focus trigger does not reopen it
-            instance.disable();
-            instance.reference.focus();
-            instance.enable();
-          }
-          dismiss();
-        };
-        const onFocusOut = (event) => {
-          const target = event.relatedTarget;
-          if (target && !instance.reference.contains(target) &&
-              !instance.popper.contains(target)) {
-            dismiss();
-          }
-        };
-        // On the trigger too: a click trigger (code-annotations: select) has no
-        // blur handling. Attached for the instance's lifetime so leaving the
-        // trigger also cancels a show still pending on the trigger delay.
-        instance.reference.addEventListener('focusout', onFocusOut);
-        return {
-          onShow() {
-            window.document.addEventListener('keydown', onKeyDown, true);
-            instance.popper.addEventListener('focusout', onFocusOut);
-          },
-          onHide() {
-            window.document.removeEventListener('keydown', onKeyDown, true);
-            instance.popper.removeEventListener('focusout', onFocusOut);
-          },
-          onDestroy() {
-            instance.reference.removeEventListener('focusout', onFocusOut);
-          },
-        };
-      },
-    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -482,7 +804,6 @@ ul.task-list li input[type="checkbox"] {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
-        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -645,54 +966,44 @@ ul.task-list li input[type="checkbox"] {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          // Each band is positioned against its own containing block, which is
-          // not the offsetParent of the lines, so place it from client rects.
-          const placeBand = (band, firstEl, lastEl, codeBlock) => {
-            const container = band.offsetParent;
-            if (container === null) {
-              return;
-            }
-            const containerRect = container.getBoundingClientRect();
-            // Reveal.js scales slides with a transform, so convert client
-            // pixels back to the CSS pixels of the container.
-            const scale = containerRect.height / container.offsetHeight || 1;
-            const firstRect = firstEl.getBoundingClientRect();
-            const lastRect = lastEl.getBoundingClientRect();
-            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
-            const height = (lastRect.bottom - firstRect.top) / scale;
-            band.style.top = top - 2 + "px";
-            band.style.height = height + 4 + "px";
-            if (codeBlock) {
-              // Without the copy button wrapper, the containing block is wider
-              // than the code block, so span the code block explicitly.
-              const blockRect = codeBlock.getBoundingClientRect();
-              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
-              band.style.width = blockRect.width / scale + "px";
-            }
-          };
+          let top = null;
+          let height = null;
+          let parent = null;
           if (lineIds.length > 0) {
-            const el = window.document.getElementById(lineIds[0]);
-            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-            const parent = el.parentElement.parentElement;
-            // cook up a div (if necessary) and position it
-            let div = window.document.getElementById("code-annotation-line-highlight");
-            if (div === null) {
-              div = window.document.createElement("div");
-              div.setAttribute("id", "code-annotation-line-highlight");
-              div.style.position = 'absolute';
-              parent.appendChild(div);
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
             }
-            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
-            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-            if (gutterDiv === null) {
-              gutterDiv = window.document.createElement("div");
-              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-              gutterDiv.style.position = 'absolute';
-              const codeCell = window.document.getElementById(targetCell);
-              const gutter = codeCell.querySelector('.code-annotation-gutter');
-              gutter.appendChild(gutterDiv);
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
             }
-            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -791,10 +1102,7 @@ ul.task-list li input[type="checkbox"] {
     }
   });
   </script>
-  <script type="application/javascript">
-  window.quartoScrollableRegionsLabels = {"code":"Kode yang dapat digulir","output":"Keluaran yang dapat digulir"};
-  </script>
-<nav class="page-navigation" aria-label="Halaman">
+<nav class="page-navigation">
   <div class="nav-page nav-page-previous">
   </div>
   <div class="nav-page nav-page-next">

@@ -1,24 +1,56 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Belum dimulai"
+status: "Selesai"
 ---
 
-Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
+# Portfolio UAS
+## Tim 04 — AI for Literature Research
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:** [Isi].
+Portofolio ini mendokumentasikan proses pengembangan, evaluasi, dan refleksi proyek UAS KIPP Triune Academic Commons oleh Tim 04 dengan tema **AI for Literature Research**.
 
+Proyek ini berfokus pada pemanfaatan AI untuk membantu mahasiswa melakukan penelusuran literatur, mengorganisasi informasi penelitian, membandingkan hasil penelitian, dan menyusun sintesis akademik dengan tetap mempertahankan integritas serta keterlacakan sumber.
 
-- [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
-- [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
-- [Showcase dan Hasil](03-showcase.qmd)
-- [Refleksi Individual](04-refleksi-individual.qmd)
+## Identitas Proyek
 
-## Pemeriksaan submisi
+| Informasi | Keterangan |
+|---|---|
+| Tim | Tim 04 |
+| Tema | AI for Literature Research |
+| Repositori | [KIPP Triune Academic Commons](https://github.com/azral1962/kipp-triune-academic-commons) |
+| Artefak utama | K-R02, S-R02, P-R02 |
+| Artefak kolaborasi | C-R01 |
 
-- [ ] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
-- [ ] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
-- [ ] Bukti showcase dan refleksi seluruh anggota tersedia.
-- [ ] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
-- [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
+## Dokumentasi Portofolio
 
-[Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)
+1. [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
+2. [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
+3. [Showcase dan Hasil](03-showcase.qmd)
+4. [Refleksi Individual](04-refleksi-individual.qmd)
+
+## Ringkasan Hasil Proyek
+
+Tim 04 mengembangkan tiga artefak utama yang saling melengkapi:
+
+- **K-R02:** Strategi Penelusuran dan Validasi Sumber.
+- **S-R02:** Matriks Literatur dan Identifikasi Research Gap.
+- **P-R02:** Literature Comparison and Synthesis.
+
+Selain itu, Tim 04 berkolaborasi dengan Tim 03 dalam pengembangan C-R01, yaitu studi kasus terintegrasi yang menggabungkan sepuluh paper penelitian.
+
+## Status Dokumentasi Portofolio
+
+- [✓] Identitas dan tema proyek telah didokumentasikan.
+- [✓] Artefak utama telah diidentifikasi.
+- [✓] Kontribusi dan bukti pengembangan telah dicantumkan.
+- [✓] Proses pengujian dan revisi telah dianalisis.
+- [✓] Hasil review terhadap artefak telah didokumentasikan.
+- [✓] Hasil dan keterbatasan proyek telah dijelaskan.
+- [✓] Refleksi individual telah disusun.
+
+## Referensi
+
+- [Repositori Utama](https://github.com/azral1962/kipp-triune-academic-commons)
+- [Pull Request P-R02](https://github.com/azral1962/kipp-triune-academic-commons/pull/67)
+- [Pull Request C-R01](https://github.com/azral1962/kipp-triune-academic-commons/pull/14)
+
+**Status dokumentasi portofolio: Selesai.**

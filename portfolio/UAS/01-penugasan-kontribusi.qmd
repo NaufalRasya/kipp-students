@@ -2,13 +2,76 @@
 title: "Penugasan dan Kontribusi"
 ---
 
-[Indeks](index.qmd) · [Contoh](../../examples/UAS/01-penugasan-kontribusi.qmd)
+[Indeks](index.qmd)
 
+# 1. Gambaran Penugasan
 
-**Tim, tema, periode dan tautan repo resmi:** [Isi].
+Tim 04 mendapatkan tema **AI for Literature Research**. Tema ini berangkat dari permasalahan yang dihadapi mahasiswa ketika melakukan penelitian literatur, khususnya dalam mencari sumber akademik, memahami isi paper, membandingkan hasil penelitian, dan memanfaatkan AI dalam proses akademik.
 
-| ID artefak / alur belajar | Kebutuhan pengguna dan bukti discovery | Penulis/peran tiap anggota | Issue dan PR | Status |
-|---|---|---|---|---|
-| [Isi] | [Ringkas temuan minimal 3 calon pengguna per tim] | [Isi] | [Tautkan] | [Isi status dan kendala] |
+Tujuan utama pengerjaan adalah mengembangkan materi dan perangkat bantu yang dapat meningkatkan kualitas proses penelitian literatur mahasiswa.
 
-Cantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.
+# 2. Identifikasi Kebutuhan Pengguna
+
+Berdasarkan dokumentasi proyek, Tim 04 melakukan wawancara terhadap tiga mahasiswa.
+
+Temuan utama dari proses discovery meliputi:
+
+1. Mahasiswa mengalami kesulitan memverifikasi referensi yang dihasilkan AI.
+2. Mahasiswa membutuhkan bantuan untuk memahami metode penelitian dalam paper teknis.
+3. Pencarian paper yang relevan masih menjadi kendala, terutama dalam menentukan kata kunci.
+4. Mahasiswa mengalami kesulitan membandingkan beberapa penelitian.
+5. Mahasiswa membutuhkan cara untuk memastikan bahwa klaim yang dibuat benar-benar didukung oleh sumber akademik.
+
+Temuan tersebut menjadi dasar pengembangan artefak yang berfokus pada pencarian, pengorganisasian, dan sintesis literatur.
+
+# 3. Artefak yang Dikembangkan
+
+| ID | Nama Artefak | Tujuan | Hasil Pengembangan |
+|---|---|---|---|
+| K-R02 | Strategi Penelusuran dan Validasi Sumber | Memberikan pemahaman mengenai pencarian dan evaluasi sumber akademik. | Materi strategi penelusuran, Boolean Operators, database akademik, dan TRAAP. |
+| S-R02 | Matriks Literatur dan Identifikasi Research Gap | Membantu mahasiswa mengorganisasi dan membandingkan penelitian. | Kerangka pengorganisasian informasi literatur dan identifikasi research gap. |
+| P-R02 | Literature Comparison and Synthesis | Membantu proses perbandingan dan sintesis literatur dengan AI. | Prompt dan aturan pembuktian klaim dalam proses sintesis penelitian. |
+| C-R01 | Integrated Case Study | Mengintegrasikan materi dan penelitian dari Tim 03 dan Tim 04. | Studi kasus yang menggabungkan sepuluh paper. |
+
+# 4. Bukti Kontribusi
+
+Salah satu kontribusi yang dapat ditelusuri secara langsung adalah pengembangan K-R02.
+
+Bukti commit:
+
+- Akun GitHub: `palnopal18`
+- Tanggal: 6 Desember 2026
+- Commit: `7251c39796bb72d5e03411e9a8b30a35271fcfd0`
+- Perubahan: 374 additions dan 10 deletions.
+
+[Dokumentasi Commit K-R02](https://github.com/azral1962/kipp-triune-academic-commons/commit/7251c39796bb72d5e03411e9a8b30a35271fcfd0)
+
+Selain itu, pengembangan P-R02 tercatat dalam Pull Request #67 yang telah di-merge pada 7 Desember 2026.
+
+[Pull Request #67 — P-R02](https://github.com/azral1962/kipp-triune-academic-commons/pull/67)
+
+# 5. Review Kontribusi oleh Reviewer
+
+Berdasarkan bukti yang tersedia, terdapat beberapa aspek positif dalam proses pengerjaan Tim 04.
+
+**Kelebihan:**
+
+- Artefak memiliki hubungan yang jelas dengan kebutuhan pengguna.
+- Pengembangan dilakukan melalui beberapa jenis artefak dengan fungsi berbeda.
+- Terdapat bukti perubahan kode dan materi melalui commit.
+- Pengembangan P-R02 disertai proses pengujian dan perbaikan.
+
+**Catatan perbaikan:**
+
+- Pembagian kontribusi masing-masing anggota perlu dijelaskan lebih terperinci.
+- Setiap artefak perlu memiliki bukti hasil akhir yang dapat diakses.
+- Status S-R02 perlu dipastikan sesuai dengan kondisi hasil pengerjaan terakhir.
+- Bukti kontribusi dalam C-R01 sebaiknya dihubungkan dengan perubahan yang dilakukan masing-masing anggota.
+
+# 6. Kesimpulan
+
+Secara keseluruhan, Tim 04 telah mengembangkan proyek dengan arah yang relevan terhadap kebutuhan mahasiswa dalam penelitian literatur.
+
+Kekuatan proyek terletak pada keterkaitan antara identifikasi masalah, pengembangan artefak, dan pengujian P-R02.
+
+Dokumentasi kontribusi akan menjadi lebih kuat apabila seluruh anggota memiliki bukti pekerjaan individual yang dapat ditelusuri.

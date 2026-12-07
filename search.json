@@ -1870,23 +1870,23 @@
   {
     "objectID": "portfolio/index.html",
     "href": "portfolio/index.html",
-    "title": "Indeks Portfolio",
+    "title": "Portfolio UAS — KIPP Triune Academic Commons",
     "section": "",
-    "text": "Perbarui metadata di bagian atas setiap file week-XX.qmd. Nilai status yang disarankan: Belum dimulai, Draft, Siap dinilai, Perlu revisi, atau Tercapai.",
+    "text": "Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.\nTim, anggota/NIM, tema, repo resmi, periode dan status: [Isi].",
     "crumbs": [
       "Beranda",
-      "Indeks Portfolio"
+      "Portfolio UAS — KIPP Triune Academic Commons"
     ]
   },
   {
-    "objectID": "portfolio/index.html#template-uts",
-    "href": "portfolio/index.html#template-uts",
-    "title": "Indeks Portfolio",
-    "section": "Template UTS",
-    "text": "Template UTS\nBuka portfolio Minggu 8 untuk mengisi makalah pra-UTS dan lima laporan sesi 1, 2a, 2b, 3a, 3b. Template di portfolio/UTS belum berisi jawaban; nama laporan akhir mengikuti PENUGASAN.md dalam ZIP masing-masing.",
+    "objectID": "portfolio/index.html#pemeriksaan-submisi",
+    "href": "portfolio/index.html#pemeriksaan-submisi",
+    "title": "Portfolio UAS — KIPP Triune Academic Commons",
+    "section": "Pemeriksaan submisi",
+    "text": "Pemeriksaan submisi\n\nID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.\nReview tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.\nBukti showcase dan refleksi seluruh anggota tersedia.\nAssessor dapat membuka tautan; data sensitif tidak dipublikasikan.\nUbah metadata status menjadi Siap dinilai dan kirim indeks melalui kanal kelas.\n\nPanduan UAS · Penilaian",
     "crumbs": [
       "Beranda",
-      "Indeks Portfolio"
+      "Portfolio UAS — KIPP Triune Academic Commons"
     ]
   },
   {
@@ -2161,6 +2161,27 @@
     "title": "Laporan UTS KIPP - Sesi 2a",
     "section": "Bobot dan nilai akhir UTS",
     "text": "Bobot dan nilai akhir UTS\n\n\n\nKomponen\nBobot\nNilai komponen\n\n\n\n\nMakalah pra-UTS (paper.qmd)\n10%\nNilai dosen pada skala 0–100\n\n\nSesi 1\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 2a\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 2b\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 3a\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 3b\n18%\nJumlah enam skor / 24 × 100\n\n\nTotal\n100%\n\n\n\n\nNilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b), dengan seluruh nilai komponen pada skala 0–100. Bobot ini berlaku di dalam nilai UTS.\nNilai sesi hanya dihitung jika keenam skor sah tersedia. BT berarti belum dapat ditetapkan, bukan nol; komponen yang belum tersedia atau belum dapat dinilai tidak dianggap nol dan bobotnya tidak dinormalisasi ulang. Nilai akhir ditulis Belum dihitung sampai nilai makalah dan kelima sesi tersedia.\nRata-rata sesi 2a/2b dan 3a/3b boleh ditampilkan sebagai ringkasan Kasus 2 dan 3. Kontribusi Kasus 1 adalah 18%, Kasus 2 adalah 36%, dan Kasus 3 adalah 36%; ringkasan kasus tidak dihitung lagi sebagai komponen tambahan.\nRubrik makalah belum ditetapkan dalam dokumen ini. Gunakan nilai makalah dari dosen atau rubrik makalah resmi bila tersedia; jangan menerapkan rubrik performance enam dimensi pada makalah atau mengarang skor. Semua usulan skor AI memerlukan moderasi dosen.\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai"
+  },
+  {
+    "objectID": "portfolio/04-refleksi-individual.html",
+    "href": "portfolio/04-refleksi-individual.html",
+    "title": "Refleksi Individual",
+    "section": "",
+    "text": "Indeks · Contoh\nUlangi untuk setiap anggota atau tautkan halaman refleksi masing-masing."
+  },
+  {
+    "objectID": "portfolio/04-refleksi-individual.html#nama-nim",
+    "href": "portfolio/04-refleksi-individual.html#nama-nim",
+    "title": "Refleksi Individual",
+    "section": "[Nama — NIM]",
+    "text": "[Nama — NIM]\n\nKontribusi: [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].\nKomunikasi dan kolaborasi: [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].\nIntegritas AI: [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].\nPembelajaran: [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa]."
+  },
+  {
+    "objectID": "portfolio/02-review-dan-uji.html",
+    "href": "portfolio/02-review-dan-uji.html",
+    "title": "Review, Uji Pengguna, dan Revisi",
+    "section": "",
+    "text": "Indeks · Contoh\nID artefak, PR, dan hasil validasi: [Tautkan].\n\n\n\n\n\n\n\n\n\nBukti\nTemuan/masukan\nTindakan dan hasil revisi\nKontributor dan tautan\n\n\n\n\nReview lintas tim\n[Isi reviewer, tanggal, komentar substantif]\n[Isi]\n[Isi]\n\n\nUji pengguna di luar tim\n[Isi tugas, minimal 2 pengguna, hasil dan batas uji]\n[Isi]\n[Isi]\n\n\n\nCantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.\n\n\n\n Kembali ke atas"
   },
   {
     "objectID": "lk/lk-UTS/soal-uts.html",
@@ -6039,6 +6060,20 @@
     "title": "Komunikasi sebagai Edukasi ASK",
     "section": "9.1 Bobot dan nilai akhir UTS",
     "text": "9.1 Bobot dan nilai akhir UTS\n\n\n\nKomponen\nBobot\nNilai komponen\n\n\n\n\nMakalah pra-UTS (paper.qmd)\n10%\nNilai dosen pada skala 0–100\n\n\nSesi 1\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 2a\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 2b\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 3a\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 3b\n18%\nJumlah enam skor / 24 × 100\n\n\nTotal\n100%\n\n\n\n\nNilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b), dengan seluruh nilai komponen pada skala 0–100. Bobot ini berlaku di dalam nilai UTS.\nNilai sesi hanya dihitung jika keenam skor sah tersedia. BT berarti belum dapat ditetapkan, bukan nol; komponen yang belum tersedia atau belum dapat dinilai tidak dianggap nol dan bobotnya tidak dinormalisasi ulang. Nilai akhir ditulis Belum dihitung sampai nilai makalah dan kelima sesi tersedia.\nRata-rata sesi 2a/2b dan 3a/3b boleh ditampilkan sebagai ringkasan Kasus 2 dan 3. Kontribusi Kasus 1 adalah 18%, Kasus 2 adalah 36%, dan Kasus 3 adalah 36%; ringkasan kasus tidak dihitung lagi sebagai komponen tambahan.\nRubrik makalah belum ditetapkan dalam dokumen ini. Gunakan nilai makalah dari dosen atau rubrik makalah resmi bila tersedia; jangan menerapkan rubrik performance enam dimensi pada makalah atau mengarang skor. Semua usulan skor AI memerlukan moderasi dosen."
+  },
+  {
+    "objectID": "portfolio/01-penugasan-kontribusi.html",
+    "href": "portfolio/01-penugasan-kontribusi.html",
+    "title": "Penugasan dan Kontribusi",
+    "section": "",
+    "text": "Indeks · Contoh\nTim, tema, periode dan tautan repo resmi: [Isi].\n\n\n\n\n\n\n\n\n\n\nID artefak / alur belajar\nKebutuhan pengguna dan bukti discovery\nPenulis/peran tiap anggota\nIssue dan PR\nStatus\n\n\n\n\n[Isi]\n[Ringkas temuan minimal 3 calon pengguna per tim]\n[Isi]\n[Tautkan]\n[Isi status dan kendala]\n\n\n\nCantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.\n\n\n\n Kembali ke atas"
+  },
+  {
+    "objectID": "portfolio/03-showcase.html",
+    "href": "portfolio/03-showcase.html",
+    "title": "Showcase dan Hasil",
+    "section": "",
+    "text": "Indeks · Contoh\nTautan artefak/katalog dan bahan atau bukti showcase: [Isi].\nJelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.\n\n\n\n Kembali ke atas"
   },
   {
     "objectID": "portfolio/UTS/hasil_1.html",

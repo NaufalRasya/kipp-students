@@ -2,14 +2,48 @@
 title: "Refleksi Individual"
 ---
 
-[Indeks](index.qmd) · [Contoh](../../examples/UAS/04-refleksi-individual.qmd)
+[Indeks](index.qmd)
 
+# Refleksi Individual — Naufal Rasya
 
-Ulangi untuk setiap anggota atau tautkan halaman refleksi masing-masing.
+## 1. Kontribusi
 
-## [Nama — NIM]
+Dalam pengerjaan UAS KIPP Triune Academic Commons, saya terlibat dalam pengembangan proyek dengan tema AI for Literature Research.
 
-- **Kontribusi:** [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].
-- **Komunikasi dan kolaborasi:** [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].
-- **Integritas AI:** [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].
-- **Pembelajaran:** [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa].
+Salah satu kontribusi yang dapat ditelusuri melalui repositori adalah pengembangan K-R02, yaitu Strategi Penelusuran dan Validasi Sumber.
+
+Kontribusi tersebut tercatat melalui commit pada 6 Desember 2026 menggunakan akun GitHub `palnopal18`. Perubahan yang dilakukan mencakup 374 additions dan 10 deletions pada berkas K-R02.
+
+[Bukti Commit](https://github.com/azral1962/kipp-triune-academic-commons/commit/7251c39796bb72d5e03411e9a8b30a35271fcfd0)
+
+## 2. Komunikasi dan Kolaborasi
+
+Proyek ini melibatkan pengembangan beberapa artefak yang memiliki hubungan satu sama lain.
+
+Kebutuhan pengguna menjadi dasar dalam menentukan materi yang perlu dikembangkan. Selain itu, kolaborasi dengan Tim 03 menghasilkan C-R01 sebagai studi kasus terintegrasi.
+
+Dari proses tersebut, saya memahami bahwa pengerjaan proyek kelompok tidak hanya membutuhkan penyelesaian tugas masing-masing, tetapi juga koordinasi agar hasil akhir dapat digunakan secara terpadu.
+
+## 3. Integritas Penggunaan AI
+
+Dalam proyek ini, AI digunakan sebagai alat bantu untuk mendukung pengembangan materi dan penyusunan prompt.
+
+Namun, penggunaan AI tetap membutuhkan pemeriksaan manusia. Referensi, informasi, dan klaim akademik harus diperiksa kembali melalui sumber aslinya.
+
+Saya memahami bahwa AI dapat mempercepat proses pengerjaan, tetapi tidak dapat menggantikan tanggung jawab pengguna dalam memastikan kebenaran informasi.
+
+## 4. Pembelajaran
+
+Salah satu pembelajaran penting dari proyek ini adalah pentingnya keterlacakan sumber dalam penelitian literatur.
+
+Melalui pengembangan P-R02, saya memahami bahwa proses sintesis tidak boleh sekadar menggabungkan informasi dari beberapa paper. Setiap penelitian memiliki konteks, metode, dan konstruk yang harus dipertahankan.
+
+Pengujian P-R02 juga menunjukkan bahwa sebuah artefak perlu terus diperbaiki berdasarkan temuan yang diperoleh selama evaluasi.
+
+## 5. Evaluasi Diri
+
+Secara keseluruhan, proyek ini memberikan pengalaman dalam mengembangkan materi akademik dengan bantuan AI serta memahami pentingnya validasi terhadap hasil yang dihasilkan.
+
+Ke depannya, saya perlu meningkatkan dokumentasi kontribusi individual, komunikasi dalam proses kolaborasi, dan ketelitian dalam mengevaluasi hasil pekerjaan.
+
+Dengan demikian, hasil proyek tidak hanya dapat diselesaikan, tetapi juga dapat dipertanggungjawabkan berdasarkan bukti yang tersedia.

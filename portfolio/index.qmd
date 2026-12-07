@@ -1,27 +1,24 @@
 ---
-title: "Indeks Portfolio"
-sidebar: portfolio
-toc: false
-listing:
-  contents: "week-*.qmd"
-  type: table
-  sort: "week asc"
-  fields: [week, title, status, self_score, assessor_score]
-  field-display-names:
-    week: "Minggu"
-    title: "Evidence"
-    status: "Status"
-    self_score: "Self"
-    assessor_score: "Assessor"
-  page-size: 20
+title: "Portfolio UAS — KIPP Triune Academic Commons"
+status: "Belum dimulai"
 ---
 
-Perbarui metadata di bagian atas setiap file `week-XX.qmd`. Nilai `status` yang disarankan: `Belum dimulai`, `Draft`, `Siap dinilai`, `Perlu revisi`, atau `Tercapai`.
+Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
 
-::: {.callout-tip title="Butuh contoh?"}
-Lihat [contoh portfolio lengkap untuk Minggu 1–15](../examples/index.qmd). Semua contoh menggunakan mahasiswa, person, percakapan, dan artefak fiktif. Gunakan sebagai acuan mutu dan struktur, bukan sebagai jawaban untuk disalin.
-:::
+**Tim, anggota/NIM, tema, repo resmi, periode dan status:** [Isi].
 
-## Template UTS
 
-[Buka portfolio Minggu 8](week-08.qmd) untuk mengisi makalah pra-UTS dan lima laporan sesi 1, 2a, 2b, 3a, 3b. Template di `portfolio/UTS` belum berisi jawaban; nama laporan akhir mengikuti PENUGASAN.md dalam ZIP masing-masing.
+- [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
+- [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
+- [Showcase dan Hasil](03-showcase.qmd)
+- [Refleksi Individual](04-refleksi-individual.qmd)
+
+## Pemeriksaan submisi
+
+- [ ] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
+- [ ] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
+- [ ] Bukti showcase dan refleksi seluruh anggota tersedia.
+- [ ] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
+- [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
+
+[Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)

@@ -1124,7 +1124,17 @@
     "href": "portfolio/week-14.html",
     "title": "AI-Mediated Communication Design",
     "section": "",
-    "text": "CatatanBatas evidence\n\n\n\nDraf ini merujuk pada caption Week 13 yang dibuat AI di percakapan ini. Belum ada bukti bahwa caption sudah disetujui kelompok, direvisi setelah review mereka, atau dipublikasikan.",
+    "text": "CatatanBatas evidence\n\n\n\nDokumen ini membahas penggunaan AI untuk membantu penyusunan caption Week 13. Belum terdapat bukti bahwa caption sudah disetujui kelompok, direvisi setelah review mereka, atau dipublikasikan.",
+    "crumbs": [
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#kompetensi-target",
+    "href": "portfolio/week-14.html#kompetensi-target",
+    "title": "AI-Mediated Communication Design",
+    "section": "1. Kompetensi Target",
+    "text": "1. Kompetensi Target\nMerancang komunikasi yang melibatkan AI dengan menentukan peran AI, menjelaskan instruksi yang diberikan, memeriksa output, dan mempertahankan tanggung jawab manusia terhadap keputusan komunikasi.\nFokus utama tugas ini adalah menggunakan AI sebagai alat bantu tanpa menyerahkan kewenangan pengambilan keputusan kepada AI.",
     "crumbs": [
       "AI-Mediated Communication Design"
     ]
@@ -1133,8 +1143,8 @@
     "objectID": "portfolio/week-14.html#communication-design",
     "href": "portfolio/week-14.html#communication-design",
     "title": "AI-Mediated Communication Design",
-    "section": "Communication design",
-    "text": "Communication design\nPersons: Saya sebagai mahasiswa dan anggota penulis cerita; anggota kelompok yang ikut menentukan isi visual novel; serta pembaca publik yang mungkin melihat caption.\nObjective: Menyusun draf penjelasan singkat tentang konsep cerita tanpa menyebut proyek sudah selesai, tanpa mengubah konsep ending, dan tanpa berbicara sebagai juru bicara resmi kelompok.\n\n\n\n\n\n\n\n\nTugas\nPeran AI\nTanggung jawab manusia\n\n\n\n\nMenyusun draf caption Week 13\nCopilot / language assistant\nMemeriksa apakah isi sesuai konsep yang tercatat di Week 3–4\n\n\nMenilai apakah draf boleh dipublikasikan\nTidak digunakan\nMeminta persetujuan kelompok dan menentukan waktu publikasi\n\n\nMenjawab komentar pembaca\nTidak digunakan\nSaya atau anggota kelompok menjawab sesuai peran dan pengetahuan\n\n\nMemutuskan isi cerita\nTidak digunakan\nStory writer dan kelompok menentukan konsep akhir\n\n\n\nAI membantu menyiapkan bahasa; keputusan mengenai isi cerita dan hubungan dengan kelompok tetap menjadi tanggung jawab manusia.",
+    "section": "2. Communication Design",
+    "text": "2. Communication Design\nPersons yang terlibat:\n\nSaya sebagai mahasiswa dan anggota penulis cerita.\nAnggota kelompok yang ikut menentukan isi visual novel.\nPembaca publik yang mungkin melihat caption.\n\nObjective: Menyusun penjelasan singkat mengenai konsep visual novel dengan tetap menjaga akurasi cerita, batas informasi, dan kewenangan kelompok.\n\n\n\n\n\n\n\n\nTugas\nPeran AI\nTanggung Jawab Manusia\n\n\n\n\nMenyusun draf caption Week 13\nCopilot / language assistant\nMemeriksa kesesuaian isi dengan konsep cerita\n\n\nMemeriksa kejelasan bahasa\nMemberikan alternatif redaksi\nMemilih redaksi yang sesuai dengan target\n\n\nMenentukan apakah draf boleh dipublikasikan\nTidak memiliki kewenangan\nMeminta persetujuan kelompok\n\n\nMenjawab komentar publik\nTidak digunakan sebagai wakil kelompok\nMenjawab sesuai pengetahuan dan tanggung jawab\n\n\nMenentukan isi cerita\nTidak memiliki kewenangan\nStory writer dan kelompok menentukan konsep\n\n\n\nAI membantu menyiapkan bahasa dan struktur. Keputusan mengenai isi cerita, persetujuan, dan publikasi tetap menjadi tanggung jawab manusia.",
     "crumbs": [
       "AI-Mediated Communication Design"
     ]
@@ -1143,8 +1153,8 @@
     "objectID": "portfolio/week-14.html#prompt-dan-output",
     "href": "portfolio/week-14.html#prompt-dan-output",
     "title": "AI-Mediated Communication Design",
-    "section": "Prompt dan output",
-    "text": "Prompt dan output\nRingkasan instruksi yang diberikan: Saya meminta bantuan melanjutkan Week 13 dengan konteks visual novel yang telah dibahas pada Week 3–4. Ini ringkasan konteks, bukan kutipan prompt lengkap.\nContoh output AI dari draf Week 13:\n\n“Dalam visual novel yang sedang kami kembangkan, pilihan pemain dirancang untuk memengaruhi akhir cerita.”\n\nAI juga menyusun penjelasan bahwa satu karakter dapat selamat pada good ending karena pilihan sebelumnya. Pernyataan tersebut harus dicocokkan dengan konsep cerita dan disetujui kelompok sebelum digunakan untuk publik.",
+    "section": "3. Prompt dan Output",
+    "text": "3. Prompt dan Output\n\nRingkasan Instruksi\nSaya meminta bantuan AI untuk menyusun caption publik berdasarkan konsep visual novel yang sudah dibahas pada Week 3–4.\nInstruksi utamanya adalah:\n\nMenjelaskan bahwa pilihan pemain memengaruhi ending.\nMenjelaskan perbedaan good ending dan bad ending.\nMenggunakan bahasa yang mudah dipahami pembaca umum.\nTidak menyatakan bahwa game sudah selesai atau diuji.\nMenghindari klaim yang belum didukung evidence.\n\nBagian tersebut merupakan ringkasan instruksi, bukan kutipan prompt lengkap.\n\n\nContoh Output AI\n\n“Dalam visual novel yang sedang kami kembangkan, pilihan pemain dirancang untuk memengaruhi akhir cerita.”\n\nOutput tersebut menjadi pembuka caption yang menjelaskan hubungan antara pilihan pemain dan ending.\nAI juga membantu menyusun penjelasan bahwa satu karakter dapat selamat pada good ending karena pilihan sebelumnya.\nNamun, setiap informasi tetap perlu dicocokkan dengan konsep cerita yang telah dibahas oleh story writer.",
     "crumbs": [
       "AI-Mediated Communication Design"
     ]
@@ -1153,8 +1163,8 @@
     "objectID": "portfolio/week-14.html#human-review-dan-revision",
     "href": "portfolio/week-14.html#human-review-dan-revision",
     "title": "AI-Mediated Communication Design",
-    "section": "Human review dan revision",
-    "text": "Human review dan revision\n\n\n\n\n\n\n\n\nBagian draf AI\nPemeriksaan atau revisi manusia\nStatus\n\n\n\n\nPilihan pemain memengaruhi ending\nCocokkan dengan konsep yang tercatat di Week 3–4\nPerlu diperiksa kembali dengan kelompok\n\n\nSatu karakter dapat selamat pada good ending\nPastikan syarat pilihan sebelumnya sesuai keputusan story writer\nBelum dikonfirmasi untuk publikasi\n\n\nProyek sedang dikembangkan\nJangan menyatakan game sudah selesai atau diuji\nDraf menyebut proyek masih dikembangkan\n\n\nAjakan meminta masukan\nPastikan kelompok setuju untuk menerima feedback publik\nBelum disetujui atau dipublikasikan\n\n\n\nSaya belum memiliki bukti bahwa anggota kelompok telah memeriksa atau menyetujui draf tersebut. Karena itu, saya tidak mencatatnya sebagai revisi manusia yang sudah selesai.",
+    "section": "4. Human Review dan Revision",
+    "text": "4. Human Review dan Revision\nSaya menggunakan beberapa kriteria untuk memeriksa output AI.\n\n\n\n\n\n\n\n\nBagian Output AI\nKriteria Pemeriksaan\nStatus\n\n\n\n\nPilihan pemain memengaruhi ending\nHarus sesuai dengan konsep Week 3–4\nPerlu dikonfirmasi kembali dengan kelompok\n\n\nSatu karakter dapat selamat pada good ending\nKondisi keselamatan harus sesuai dengan konsep pilihan sebelumnya\nBelum dikonfirmasi untuk publikasi\n\n\nProyek sedang dikembangkan\nTidak boleh menyatakan bahwa game sudah selesai atau diuji\nDraf sudah menggunakan konteks pengembangan\n\n\nAjakan meminta masukan\nKelompok harus menyetujui pengumpulan feedback publik\nBelum disetujui\n\n\n\nSaya belum memiliki bukti bahwa anggota kelompok sudah memeriksa atau menyetujui caption tersebut.\nKarena itu, saya tidak mengklaim bahwa proses human review telah selesai.",
     "crumbs": [
       "AI-Mediated Communication Design"
     ]
@@ -1163,8 +1173,8 @@
     "objectID": "portfolio/week-14.html#privacy-authority-dan-risk",
     "href": "portfolio/week-14.html#privacy-authority-dan-risk",
     "title": "AI-Mediated Communication Design",
-    "section": "Privacy, authority, dan risk",
-    "text": "Privacy, authority, dan risk\n\nBahan yang digunakan berasal dari konsep cerita pada portfolio Week 3–4; saya tidak memasukkan percakapan pribadi anggota kelompok.\nNama anggota kelompok atau informasi yang tidak diperlukan tidak perlu dicantumkan pada materi publik.\nAI tidak memiliki authority untuk menentukan ending, menyetujui publikasi, atau menjawab sebagai wakil kelompok.\nRisiko utama adalah membocorkan spoiler, mengubah maksud cerita, atau membuat pembaca mengira proyek sudah selesai.\nSebelum publikasi, anggota kelompok perlu memeriksa isi dan menyetujui cara penyampaiannya.\nSaya tidak menggunakan AI untuk membuat statistik, testimoni pemain, atau klaim bahwa mekanisme telah berhasil.",
+    "section": "5. Privacy, Authority, dan Risk",
+    "text": "5. Privacy, Authority, dan Risk\n\nPrivacy\nBahan yang digunakan berasal dari konsep cerita pada portfolio Week 3–4.\nSaya tidak perlu memasukkan percakapan pribadi anggota kelompok, informasi pribadi, atau data yang tidak berhubungan dengan penyusunan caption.\n\n\nAuthority\nAI tidak memiliki kewenangan untuk:\n\nMenentukan ending.\nMenyatakan bahwa seluruh kelompok menyetujui konsep.\nMenyetujui publikasi.\nBerbicara sebagai wakil kelompok.\n\n\n\nRisk\nTerdapat beberapa risiko dalam penggunaan AI untuk komunikasi publik.\n\n\n\n\n\n\n\n\nRisk\nDampak\nMitigasi\n\n\n\n\nAI mengubah maksud cerita\nPembaca menerima informasi yang tidak sesuai\nMembandingkan output dengan konsep sumber\n\n\nAI membuat klaim berlebihan\nProyek terlihat sudah selesai atau berhasil\nMemeriksa setiap klaim\n\n\nSpoiler berlebihan\nMengurangi pengalaman pembaca atau pemain\nMemeriksa detail yang dibagikan\n\n\nPublikasi tanpa izin\nMenimbulkan masalah dengan kelompok\nMeminta persetujuan sebelum publikasi\n\n\nKetergantungan pada AI\nManusia tidak lagi memeriksa isi\nMempertahankan human review",
     "crumbs": [
       "AI-Mediated Communication Design"
     ]
@@ -1173,18 +1183,28 @@
     "objectID": "portfolio/week-14.html#evidence-dan-relationship-review",
     "href": "portfolio/week-14.html#evidence-dan-relationship-review",
     "title": "AI-Mediated Communication Design",
-    "section": "Evidence dan relationship review",
-    "text": "Evidence dan relationship review\n\nDraf caption Week 13 yang dihasilkan AI tersedia pada percakapan ini.\nKonsep cerita yang menjadi sumber pemeriksaan dicatat pada portfolio Week 3 dan portfolio Week 4.\nBelum ada screenshot publikasi, komentar pembaca, atau feedback kelompok yang dapat dilaporkan.\nHubungan dengan anggota kelompok tetap perlu dijaga dengan meminta persetujuan sebelum membagikan konsep proyek.",
+    "section": "6. Evidence dan Relationship Review",
+    "text": "6. Evidence dan Relationship Review\nEvidence yang tersedia:\n\nDraf caption Week 13 yang dibantu AI.\nKonsep cerita pada Week 3.\nAdaptasi penjelasan berdasarkan target pada Week 4.\nCatatan batas penggunaan AI pada dokumen ini.\n\nEvidence yang belum tersedia:\n\nScreenshot persetujuan kelompok.\nRevisi berdasarkan feedback anggota.\nBukti publikasi.\nKomentar pembaca.\nEvaluasi setelah publikasi.\n\nHubungan dengan anggota kelompok perlu dijaga dengan meminta persetujuan sebelum membagikan konsep proyek kepada publik.",
     "crumbs": [
       "AI-Mediated Communication Design"
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#penggunaan-ai-dan-refleksi",
-    "href": "portfolio/week-14.html#penggunaan-ai-dan-refleksi",
+    "objectID": "portfolio/week-14.html#penggunaan-ai",
+    "href": "portfolio/week-14.html#penggunaan-ai",
     "title": "AI-Mediated Communication Design",
-    "section": "Penggunaan AI dan refleksi",
-    "text": "Penggunaan AI dan refleksi\nAI digunakan sebagai Copilot untuk menyusun bahasa dan struktur caption. Saya perlu membandingkan output dengan konsep sumber dan meminta review kelompok sebelum menggunakannya.\nSaya belajar bahwa draf yang terdengar jelas belum tentu sudah akurat atau berwenang untuk dipublikasikan. Tanggung jawab untuk memahami cerita, meminta persetujuan, dan memperbaiki kesalahan tetap ada pada saya dan kelompok.\nNext practice: Sebelum memakai output AI untuk komunikasi publik, saya akan memeriksa klaim terhadap sumber, menandai bagian yang belum pasti, lalu meminta review dari orang yang berwenang.",
+    "section": "7. Penggunaan AI",
+    "text": "7. Penggunaan AI\nAI digunakan sebagai copilot untuk membantu penyusunan bahasa, struktur, dan kejelasan pesan.\nSaya tetap bertanggung jawab untuk:\n\nMemeriksa kesesuaian informasi dengan sumber.\nMengidentifikasi klaim yang belum terbukti.\nMempertimbangkan risiko privasi.\nMeminta persetujuan pihak yang berwenang.\nMemutuskan apakah hasil AI layak digunakan.\n\nAI dapat membantu menghasilkan alternatif kalimat, tetapi tidak dapat menggantikan penilaian manusia terhadap konteks, hubungan, dan tanggung jawab komunikasi.",
+    "crumbs": [
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#reflection-dan-next-practice",
+    "href": "portfolio/week-14.html#reflection-dan-next-practice",
+    "title": "AI-Mediated Communication Design",
+    "section": "8. Reflection dan Next Practice",
+    "text": "8. Reflection dan Next Practice\nSaya belajar bahwa output AI yang terlihat jelas dan profesional belum tentu benar atau layak digunakan.\nSebuah caption dapat terdengar meyakinkan, tetapi tetap berpotensi mengubah maksud cerita atau memberikan kesan bahwa proyek sudah selesai.\nKarena itu, proses komunikasi yang melibatkan AI harus tetap memiliki human review.\nNext practice:\nSebelum menggunakan output AI untuk komunikasi publik, saya akan:\n\nMemeriksa setiap klaim terhadap sumber.\nMenandai bagian yang belum pasti.\nMemeriksa informasi yang berpotensi sensitif.\nMeminta review dari pihak yang berwenang.\nMemastikan keputusan publikasi dilakukan oleh manusia.",
     "crumbs": [
       "AI-Mediated Communication Design"
     ]
@@ -1193,8 +1213,8 @@
     "objectID": "portfolio/week-14.html#self-assessment",
     "href": "portfolio/week-14.html#self-assessment",
     "title": "AI-Mediated Communication Design",
-    "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\nPeran AI dan manusia sudah dibedakan; review kelompok belum dilakukan\n\n\nObjective & State\n—\nObjective draf jelas; belum ada respons publik untuk dinilai\n\n\nRepertoire, Language & AI\n—\nDraf dan penggunaan AI tercatat; pemeriksaan manusia masih perlu dilengkapi\n\n\nResponse & Adaptation\n—\nBelum ada feedback atau revisi setelah review\n\n\nAgreement, Action & Relationship\n—\nPersetujuan kelompok dan publikasi belum terjadi\n\n\n\nTotal: — / 20. Lengkapi setelah draf ditinjau dan batas penggunaan AI dikonfirmasi.\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "section": "9. Self-Assessment",
+    "text": "9. Self-Assessment\n\n\n\n\n\n\n\n\nDimensi\nEvidence\nStatus\n\n\n\n\nPerson & Character\nPeran AI dan manusia dibedakan\nAda evidence perencanaan\n\n\nObjective & State\nTujuan komunikasi dijelaskan\nAda evidence perencanaan\n\n\nRepertoire, Language & AI\nPenggunaan AI dan proses pemeriksaan dirumuskan\nAda evidence draf\n\n\nResponse & Adaptation\nBelum terdapat feedback atau revisi setelah review kelompok\nPerlu evidence tambahan\n\n\nAgreement, Action & Relationship\nPersetujuan dan publikasi belum dilakukan\nPerlu evidence tambahan\n\n\n\nSelf-assessment: Belum ditetapkan sebagai skor numerik karena belum ada evidence human review dan respons setelah penggunaan output AI.\n\nAssessment Dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "AI-Mediated Communication Design"
     ]
@@ -7390,7 +7410,7 @@
     "href": "portfolio/week-15.html",
     "title": "Capstone Performance Portfolio",
     "section": "",
-    "text": "CatatanStatus evidence\n\n\n\nHalaman ini merangkum episode yang sudah tercatat di Week 3–4 dan penggunaan AI untuk draf Week 13–14. Belum ada rekaman atau transkrip performance capstone terpadu, feedback observer, maupun hasil playtest. Tambahkan jika sudah dilakukan; jangan menganggap rencana sebagai hasil.",
+    "text": "CatatanStatus evidence\n\n\n\nHalaman ini mengintegrasikan pengalaman komunikasi yang telah dicatat pada Week 3–4 dan penggunaan AI untuk draf Week 13–14. Belum terdapat rekaman performance capstone terpadu, feedback observer, atau hasil playtest. Rencana yang belum dilaksanakan tidak dianggap sebagai hasil.",
     "crumbs": [
       "Capstone Performance Portfolio"
     ]
@@ -7399,18 +7419,28 @@
     "objectID": "portfolio/week-15.html#kompetensi-target",
     "href": "portfolio/week-15.html#kompetensi-target",
     "title": "Capstone Performance Portfolio",
-    "section": "Kompetensi target",
-    "text": "Kompetensi target\nMengintegrasikan pemetaan person, tujuan komunikasi, pembacaan respons, adaptasi, kesepakatan atau dissent, dampak relasi, dan penilaian penggunaan AI.",
+    "section": "1. Kompetensi Target",
+    "text": "1. Kompetensi Target\nMengintegrasikan kemampuan komunikasi yang telah dipelajari selama perkuliahan, meliputi:\n\nMemahami person dan character.\nMenentukan objective komunikasi.\nMembaca respons dan kepentingan orang lain.\nMenyesuaikan repertoire dan language.\nMengelola perbedaan pendapat.\nMenyusun agreement dan action.\nMenilai penggunaan AI secara bertanggung jawab.",
     "crumbs": [
       "Capstone Performance Portfolio"
     ]
   },
   {
-    "objectID": "portfolio/week-15.html#person-character-dan-performance-plan",
-    "href": "portfolio/week-15.html#person-character-dan-performance-plan",
+    "objectID": "portfolio/week-15.html#konteks-capstone",
+    "href": "portfolio/week-15.html#konteks-capstone",
     "title": "Capstone Performance Portfolio",
-    "section": "Person, character, dan performance plan",
-    "text": "Person, character, dan performance plan\nKonteks capstone: keputusan tentang ending visual novel dan cara menjelaskan konsepnya kepada pembaca publik.\n\n\n\n\n\n\n\n\nPerson\nCharacter/interest\nAuthority dan batas evidence\n\n\n\n\nSaya\nStory writer yang ingin konsekuensi cerita tetap terasa; dalam catatan Week 1–2 saya juga mengidentifikasi diri sebagai reflective learner yang perlu mengurangi overthinking\nDapat menyampaikan dan menyesuaikan usulan cerita; tidak dapat menyetujui keputusan atas nama seluruh kelompok\n\n\nRendy\nStory writer yang mengusulkan agar pilihan pemain dapat menyelamatkan satu karakter pada good ending\nDapat menyampaikan usulan sebagai co-writer; kesepakatan berdua tidak membuktikan persetujuan kelompok\n\n\nAnggota teknis dan koordinator\nKepentingan dan batas mereka belum tercatat dalam diskusi tentang ending\nPerlu ditanya langsung sebelum menyimpulkan kelayakan implementasi atau keputusan kelompok\n\n\nPembaca publik\nMungkin memahami caption sebagai pengumuman proyek atau sebagai konsep yang masih dikembangkan\nBelum ada respons publik; draf perlu disetujui kelompok sebelum dipublikasikan\n\n\n\nObjective performance yang direncanakan: memeriksa apakah konsep ending dipahami dan dapat diterapkan, mencatat persetujuan serta keberatan, dan tidak memublikasikan klaim yang belum disetujui kelompok.\nInitial state yang tercatat: saya dan Rendy memiliki posisi berbeda tentang siapa yang selamat pada ending. Masukan anggota lain belum diketahui.",
+    "section": "2. Konteks Capstone",
+    "text": "2. Konteks Capstone\nCapstone ini menggunakan konteks pengerjaan Tugas Besar KWN berupa game visual novel.\nFokus utamanya adalah proses pengambilan keputusan mengenai good ending dan bad ending serta cara menjelaskan konsep tersebut kepada target yang berbeda.\n\nPerson, Character, dan Performance Plan\n\n\n\n\n\n\n\n\nPerson\nCharacter / Interest\nAuthority dan Batas Evidence\n\n\n\n\nSaya\nStory writer yang ingin konsekuensi cerita tetap terasa\nDapat menyampaikan dan menyesuaikan usulan cerita, tetapi tidak dapat mengambil keputusan atas nama kelompok\n\n\nRendy\nStory writer yang mengusulkan agar pilihan pemain dapat menyelamatkan satu karakter pada good ending\nDapat menyampaikan usulan sebagai co-writer\n\n\nAnggota teknis\nKepentingan dan batas teknis belum tercatat\nPerlu dimintai masukan langsung\n\n\nKoordinator\nKepentingan terhadap scope dan koordinasi belum tercatat\nPerlu dikonfirmasi mengenai keputusan dan pembagian tugas\n\n\nPembaca publik\nDapat memahami caption sebagai konsep atau pengumuman proyek\nBelum terdapat respons publik",
+    "crumbs": [
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#objective-dan-initial-state",
+    "href": "portfolio/week-15.html#objective-dan-initial-state",
+    "title": "Capstone Performance Portfolio",
+    "section": "3. Objective dan Initial State",
+    "text": "3. Objective dan Initial State\nObjective: Memastikan konsep ending dapat dipahami, mempertahankan konsekuensi cerita, dan dapat dipertimbangkan untuk diterapkan oleh kelompok.\nInitial State: Saya dan Rendy memiliki pandangan berbeda mengenai nasib karakter selain MC pada good ending.\nSaya ingin seluruh karakter selain MC tetap mati pada kedua ending agar konsekuensi cerita terasa konsisten.\nRendy mengusulkan agar satu karakter lain dapat selamat pada good ending jika pilihan pemain sebelumnya memenuhi kondisi tertentu.\nPada tahap tersebut, masukan anggota teknis dan koordinator belum tercatat.",
     "crumbs": [
       "Capstone Performance Portfolio"
     ]
@@ -7419,8 +7449,8 @@
     "objectID": "portfolio/week-15.html#evidence-dan-decisive-adaptation",
     "href": "portfolio/week-15.html#evidence-dan-decisive-adaptation",
     "title": "Capstone Performance Portfolio",
-    "section": "Evidence dan decisive adaptation",
-    "text": "Evidence dan decisive adaptation\nDalam diskusi yang dicatat pada portfolio Week 3, saya mengkhawatirkan bahwa karakter yang selamat tanpa dasar akan melemahkan konsekuensi cerita. Rendy menjelaskan bahwa satu karakter dapat selamat karena pilihan pemain sebelumnya.\nPenjelasan itu mengubah posisi saya: saya menerima kemungkinan satu karakter selamat pada good ending jika hal itu berasal dari pilihan pemain. Pada Week 4, konsep tersebut dijelaskan dengan bentuk bahasa berbeda untuk teman, technical peer, koordinator, player, dan public.\nBatas evidence: catatan Week 3 menunjukkan diskusi dua story writer, bukan rapat seluruh kelompok. Transkripnya merupakan rekonstruksi dan tidak membuktikan implementasi game atau hasil playtest.",
+    "section": "4. Evidence dan Decisive Adaptation",
+    "text": "4. Evidence dan Decisive Adaptation\nDalam diskusi yang dicatat pada Week 3, saya menjelaskan kekhawatiran bahwa karakter yang selamat tanpa alasan yang jelas dapat melemahkan konsekuensi cerita.\nRendy kemudian menjelaskan bahwa karakter tersebut dapat diselamatkan karena pilihan pemain sebelumnya.\nPenjelasan tersebut mengubah pemahaman saya.\nSaya menerima kemungkinan satu karakter selamat pada good ending karena keselamatan tersebut memiliki hubungan dengan keputusan pemain.\n\nPerubahan Posisi\n\n\n\n\n\n\n\nTahap\nPosisi\n\n\n\n\nInitial Position\nSeluruh karakter selain MC tetap mati pada kedua ending\n\n\nNew Information\nRendy menjelaskan bahwa satu karakter dapat selamat karena pilihan pemain sebelumnya\n\n\nAdaptation\nSaya memahami bahwa keselamatan karakter tidak terjadi secara otomatis\n\n\nRevised Position\nSatu karakter dapat selamat pada good ending jika pilihan pemain sebelumnya memenuhi kondisi tertentu\n\n\n\nPada Week 4, konsep yang sama kemudian dijelaskan dengan bahasa berbeda untuk teman, technical peer, koordinator, player, dan public.\nHal ini menunjukkan bahwa saya tidak hanya perlu memahami isi pesan, tetapi juga menyesuaikan cara menyampaikannya berdasarkan target.\nBatas evidence: Diskusi Week 3 merupakan diskusi antara dua story writer. Catatan tersebut tidak membuktikan persetujuan seluruh kelompok, implementasi game, atau hasil playtest.",
     "crumbs": [
       "Capstone Performance Portfolio"
     ]
@@ -7429,8 +7459,8 @@
     "objectID": "portfolio/week-15.html#agreement-action-dan-dissent",
     "href": "portfolio/week-15.html#agreement-action-dan-dissent",
     "title": "Capstone Performance Portfolio",
-    "section": "Agreement, action, dan dissent",
-    "text": "Agreement, action, dan dissent\nKesepakatan yang tercatat antara saya dan Rendy: pilihan pemain sebelumnya dapat memungkinkan satu karakter selain MC tetap hidup pada good ending; pada bad ending hanya MC yang bertahan.\nBelum terverifikasi: persetujuan anggota teknis atau koordinator, implementasi cabang cerita, hasil playtest, dan keputusan publikasi. Belum ada dissent dari pihak-pihak tersebut yang dapat saya laporkan.\nLangkah capstone berikutnya: meminta anggota teknis memeriksa kondisi cabang, meminta koordinator mengonfirmasi scope, lalu meminta pembaca yang belum terlibat menjelaskan apa yang mereka pahami dari ending. Catat persetujuan dan keberatan secara terpisah.",
+    "section": "5. Agreement, Action, dan Dissent",
+    "text": "5. Agreement, Action, dan Dissent\n\nAgreement yang Tercatat\nKesepakatan antara saya dan Rendy adalah:\n\nPada good ending, satu karakter selain MC dapat tetap hidup.\nKeselamatan karakter bergantung pada pilihan pemain sebelumnya.\nPada bad ending, hanya MC yang bertahan hidup.\n\nKesepakatan tersebut berlaku sebagai hasil diskusi dua story writer.\n\n\nHal yang Belum Terverifikasi\n\nPersetujuan anggota teknis.\nPersetujuan koordinator.\nImplementasi cabang cerita.\nHasil pengujian kepada pemain.\nPersetujuan publikasi caption.\nFeedback dari pembaca publik.\n\nBelum ada dissent dari pihak-pihak tersebut yang dapat saya laporkan karena belum terdapat evidence diskusi langsung.\n\n\nLangkah Capstone Berikutnya\n\nMeminta anggota teknis memeriksa kondisi cabang cerita.\nMeminta koordinator mengonfirmasi scope dan pembagian tugas.\nMenyusun prototype ending jika kelompok menyetujui.\nMeminta pembaca yang belum terlibat menjelaskan apa yang mereka pahami.\nMencatat feedback dan bagian yang perlu direvisi.\nMemastikan persetujuan sebelum materi dipublikasikan.",
     "crumbs": [
       "Capstone Performance Portfolio"
     ]
@@ -7439,8 +7469,8 @@
     "objectID": "portfolio/week-15.html#observer-feedback-dan-replay",
     "href": "portfolio/week-15.html#observer-feedback-dan-replay",
     "title": "Capstone Performance Portfolio",
-    "section": "Observer feedback dan replay",
-    "text": "Observer feedback dan replay\nBelum ada feedback observer untuk satu performance terpadu. Replay yang dapat dilakukan setelah diskusi kelompok adalah memeriksa apakah saya sudah:\n\nmerangkum kepentingan setiap orang sebelum menawarkan keputusan;\nmeminta koreksi atas rangkuman saya;\nmemberi ruang untuk dissent tanpa menyebut diam sebagai persetujuan;\nmembatasi kesimpulan sesuai bukti yang tersedia.",
+    "section": "6. Observer Feedback dan Replay",
+    "text": "6. Observer Feedback dan Replay\nBelum terdapat feedback observer untuk satu performance capstone terpadu.\nNamun, berdasarkan pengalaman komunikasi yang sudah tercatat, terdapat beberapa hal yang perlu saya pertahankan dan tingkatkan.\n\n\n\n\n\n\n\n\nAspek\nEvaluasi\nNext Practice\n\n\n\n\nListening\nSaya dapat memahami alasan Rendy sebelum menerima alternatif\nMelakukan clarification sebelum memberikan counter-argument\n\n\nAdaptation\nSaya dapat mengubah posisi setelah memperoleh informasi baru\nMempertimbangkan kepentingan anggota lain\n\n\nLanguage\nSaya dapat mengubah bahasa berdasarkan target\nMemeriksa pemahaman target setelah pesan disampaikan\n\n\nAgreement\nSaya dapat menemukan kompromi dengan Rendy\nMemastikan batas kesepakatan sebelum menyebut keputusan sebagai keputusan kelompok\n\n\nPublic Communication\nDraf caption sudah disusun dengan batas klaim\nMeminta persetujuan dan menguji pemahaman pembaca sebelum publikasi",
     "crumbs": [
       "Capstone Performance Portfolio"
     ]
@@ -7449,18 +7479,28 @@
     "objectID": "portfolio/week-15.html#ai-critique-dan-tanggung-jawab-manusia",
     "href": "portfolio/week-15.html#ai-critique-dan-tanggung-jawab-manusia",
     "title": "Capstone Performance Portfolio",
-    "section": "AI critique dan tanggung jawab manusia",
-    "text": "AI critique dan tanggung jawab manusia\nAI membantu menyusun draf caption publik pada Week 13. Draf itu menyebut bahwa pilihan pemain dirancang memengaruhi ending dan menandai proyek masih dikembangkan. Catatan penggunaan AI dan batasnya ada pada portfolio Week 14.\nAI tidak dapat memverifikasi apakah mekanisme sudah diterapkan, apakah kelompok menyetujui caption, atau bagaimana pembaca akan menafsirkannya. Manusia tetap perlu memeriksa konsep terhadap catatan cerita, meminta persetujuan kelompok, dan menentukan apakah materi layak dipublikasikan. Belum ada publikasi atau respons pembaca yang tercatat.",
+    "section": "7. AI Critique dan Tanggung Jawab Manusia",
+    "text": "7. AI Critique dan Tanggung Jawab Manusia\nAI digunakan untuk membantu menyusun draf caption publik pada Week 13 dan menganalisis batas penggunaannya pada Week 14.\nPeran AI adalah membantu:\n\nMenyusun struktur pesan.\nMemberikan alternatif redaksi.\nMemeriksa kejelasan bahasa.\nMengidentifikasi kemungkinan risiko komunikasi.\n\nNamun, AI tidak memiliki kewenangan untuk:\n\nMenentukan ending cerita.\nMenggantikan persetujuan anggota kelompok.\nMemastikan bahwa fitur telah diterapkan.\nMembuat klaim bahwa game telah diuji.\nBerbicara sebagai wakil kelompok.\n\nManusia tetap bertanggung jawab memeriksa isi, meminta persetujuan, dan menentukan apakah materi layak dipublikasikan.\nBelum terdapat bukti publikasi atau respons pembaca yang dapat digunakan untuk menilai dampak komunikasi tersebut.",
     "crumbs": [
       "Capstone Performance Portfolio"
     ]
   },
   {
-    "objectID": "portfolio/week-15.html#refleksi-pribadi",
-    "href": "portfolio/week-15.html#refleksi-pribadi",
+    "objectID": "portfolio/week-15.html#integrated-reflection",
+    "href": "portfolio/week-15.html#integrated-reflection",
     "title": "Capstone Performance Portfolio",
-    "section": "Refleksi pribadi",
-    "text": "Refleksi pribadi\nDari episode yang tercatat, saya belajar bahwa respons orang lain dapat mengubah cara saya memahami masalah. Saya awalnya fokus pada menjaga konsekuensi cerita; penjelasan Rendy menunjukkan bahwa pilihan pemain dapat menjaga konsekuensi sekaligus memberi hasil berbeda pada good ending.\nSaya juga perlu membedakan kesepakatan dua orang dari keputusan kelompok, serta membedakan draf AI dari materi yang sudah diverifikasi dan disetujui. Pada performance berikutnya, saya akan mendengar tiap stakeholder, merangkum kepentingannya, lalu menetapkan langkah yang dapat diperiksa.",
+    "section": "8. Integrated Reflection",
+    "text": "8. Integrated Reflection\nDari pengalaman komunikasi selama perkuliahan, saya belajar bahwa komunikasi bukan hanya tentang menyampaikan pendapat, tetapi juga memahami bagaimana orang lain memandang suatu masalah.\nPada diskusi Week 3, saya awalnya mempertahankan konsep bahwa seluruh karakter selain MC harus mati pada kedua ending. Setelah mendengar penjelasan Rendy, saya menyadari bahwa pilihan pemain dapat tetap memiliki konsekuensi sekaligus menghasilkan perbedaan antara good ending dan bad ending.\nSaya juga memahami bahwa kesepakatan dua orang tidak otomatis menjadi keputusan seluruh kelompok.\nDalam komunikasi publik, saya perlu memperhatikan bahwa pembaca tidak selalu mengetahui konteks proyek. Karena itu, pesan harus memiliki konteks yang cukup dan tidak boleh memberikan klaim yang belum terbukti.\nPenggunaan AI juga membutuhkan tanggung jawab. AI dapat membantu menyusun pesan, tetapi manusia tetap harus memeriksa informasi, menjaga privasi, dan menentukan apakah pesan layak digunakan.",
+    "crumbs": [
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#next-development-plan",
+    "href": "portfolio/week-15.html#next-development-plan",
+    "title": "Capstone Performance Portfolio",
+    "section": "9. Next Development Plan",
+    "text": "9. Next Development Plan\nUntuk meningkatkan kemampuan komunikasi, saya akan melakukan beberapa hal berikut:\n\nMembiasakan diri melakukan clarification sebelum memberikan respons terhadap pendapat orang lain.\nMengidentifikasi kepentingan setiap stakeholder sebelum menyimpulkan suatu keputusan.\nMemastikan agreement mencakup tindakan, tanggung jawab, dan batas masing-masing pihak.\nMenguji pemahaman target setelah menyampaikan pesan.\nMemeriksa kembali setiap output AI sebelum digunakan.\nMeminta feedback setelah melakukan performance komunikasi.",
     "crumbs": [
       "Capstone Performance Portfolio"
     ]
@@ -7469,8 +7509,8 @@
     "objectID": "portfolio/week-15.html#self-assessment",
     "href": "portfolio/week-15.html#self-assessment",
     "title": "Capstone Performance Portfolio",
-    "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n3\nSaya dan Rendy serta perbedaan kepentingan kami tercatat\n\n\nObjective & State\n3\nTujuan menjaga konsekuensi cerita dan perubahan posisi saya tercatat\n\n\nRepertoire, Language & AI\n3\nAda adaptasi bahasa dan draf AI dengan batas yang dijelaskan\n\n\nResponse & Adaptation\n3\nPenjelasan Rendy mengubah pemahaman dan posisi saya\n\n\nAgreement, Action & Relationship\n3\nAda kesepakatan dua story writer, tetapi belum ada keputusan seluruh kelompok\n\n\n\nTotal: 15 / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "section": "10. Self-Assessment",
+    "text": "10. Self-Assessment\n\n\n\n\n\n\n\n\nDimensi\nEvidence\nSkor\n\n\n\n\nPerson & Character\nPerbedaan kepentingan saya dan Rendy teridentifikasi\n3\n\n\nObjective & State\nTujuan dan perubahan posisi saya dapat dijelaskan\n3\n\n\nRepertoire, Language & AI\nAdaptasi bahasa dan penggunaan AI tercatat\n3\n\n\nResponse & Adaptation\nPenjelasan Rendy mengubah pemahaman dan posisi saya\n3\n\n\nAgreement, Action & Relationship\nKesepakatan dua story writer tercatat, tetapi belum ada keputusan seluruh kelompok\n3\n\n\n\nTotal: 15/20\nCatatan: Penilaian ini mengacu pada evidence komunikasi yang sudah tercatat, bukan klaim bahwa seluruh rangkaian capstone telah dilaksanakan.\n\nAssessment Dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Capstone Performance Portfolio"
     ]

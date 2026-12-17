@@ -2357,35 +2357,35 @@
     "href": "portfolio/UAS/04-refleksi-individual.html#kontribusi",
     "title": "Refleksi Individual",
     "section": "1. Kontribusi",
-    "text": "1. Kontribusi\nDalam pengerjaan UAS KIPP Triune Academic Commons, saya terlibat dalam pengembangan proyek dengan tema AI for Literature Research.\nSalah satu kontribusi yang dapat ditelusuri melalui repositori adalah pengembangan K-R02, yaitu Strategi Penelusuran dan Validasi Sumber.\nKontribusi tersebut tercatat melalui commit pada 6 Desember 2026 menggunakan akun GitHub palnopal18. Perubahan yang dilakukan mencakup 374 additions dan 10 deletions pada berkas K-R02.\nBukti Commit"
+    "text": "1. Kontribusi\nDalam pengerjaan UAS KIPP Triune Academic Commons, saya terlibat dalam proyek Tim 04 dengan tema AI for Literature Research. Kontribusi individual saya berfokus pada pengembangan K-R02, yaitu Strategi Penelusuran dan Validasi Sumber. Saya mengerjakan artefak tersebut sendiri.\nRiwayat commit pada 6 Desember 2026 menunjukkan proses penyusunan awal materi, penulisan ulang agar lebih sesuai dengan konteks studi kasus video pendek dan fungsi perhatian, serta satu perubahan format kecil. Bukti tersebut membantu saya memahami bahwa kontribusi tidak cukup dijelaskan melalui klaim umum; perubahan dan ruang lingkup pekerjaan perlu dapat ditelusuri.\nBukti commit awal K-R02\nBukti commit penulisan ulang K-R02"
   },
   {
-    "objectID": "portfolio/UAS/04-refleksi-individual.html#komunikasi-dan-kolaborasi",
-    "href": "portfolio/UAS/04-refleksi-individual.html#komunikasi-dan-kolaborasi",
+    "objectID": "portfolio/UAS/04-refleksi-individual.html#komunikasi-review-dan-kolaborasi",
+    "href": "portfolio/UAS/04-refleksi-individual.html#komunikasi-review-dan-kolaborasi",
     "title": "Refleksi Individual",
-    "section": "2. Komunikasi dan Kolaborasi",
-    "text": "2. Komunikasi dan Kolaborasi\nProyek ini melibatkan pengembangan beberapa artefak yang memiliki hubungan satu sama lain.\nKebutuhan pengguna menjadi dasar dalam menentukan materi yang perlu dikembangkan. Selain itu, kolaborasi dengan Tim 03 menghasilkan C-R01 sebagai studi kasus terintegrasi.\nDari proses tersebut, saya memahami bahwa pengerjaan proyek kelompok tidak hanya membutuhkan penyelesaian tugas masing-masing, tetapi juga koordinasi agar hasil akhir dapat digunakan secara terpadu."
+    "section": "2. Komunikasi, Review, dan Kolaborasi",
+    "text": "2. Komunikasi, Review, dan Kolaborasi\nK-R02 memperoleh peer review eksternal dari Agastya Tristan dengan keputusan Request Changes. Reviewer menilai struktur materi sudah runtut, tetapi menunjukkan kekurangan pada contoh Boolean, dukungan referensi untuk sintaks pencarian, pembahasan kebutuhan informasi, target pembaca, prasyarat, sitasi, verifikasi referensi AI, dan latihan praktik.\nMasukan tersebut mengajarkan saya bahwa materi yang terlihat rapi belum tentu cukup operasional atau memiliki dukungan referensi yang memadai. Review eksternal membantu menunjukkan bagian yang mungkin terlewat ketika saya menyusun materi sendiri.\nSaya juga memahami pentingnya membedakan kontribusi individual dan hasil kerja tim. Artefak lain seperti S-R02, P-R02, dan C-R01 merupakan bagian dari proyek tim, tetapi tidak saya klaim sebagai pekerjaan individual saya."
   },
   {
     "objectID": "portfolio/UAS/04-refleksi-individual.html#integritas-penggunaan-ai",
     "href": "portfolio/UAS/04-refleksi-individual.html#integritas-penggunaan-ai",
     "title": "Refleksi Individual",
     "section": "3. Integritas Penggunaan AI",
-    "text": "3. Integritas Penggunaan AI\nDalam proyek ini, AI digunakan sebagai alat bantu untuk mendukung pengembangan materi dan penyusunan prompt.\nNamun, penggunaan AI tetap membutuhkan pemeriksaan manusia. Referensi, informasi, dan klaim akademik harus diperiksa kembali melalui sumber aslinya.\nSaya memahami bahwa AI dapat mempercepat proses pengerjaan, tetapi tidak dapat menggantikan tanggung jawab pengguna dalam memastikan kebenaran informasi."
+    "text": "3. Integritas Penggunaan AI\nDalam proyek ini, AI digunakan sebagai alat bantu untuk mendukung pengembangan materi dan penyusunan konten. Namun, penggunaan AI tetap membutuhkan pemeriksaan manusia. Referensi, informasi, dan klaim akademik harus diperiksa kembali melalui sumber aslinya.\nMasukan reviewer tentang verifikasi referensi AI memperjelas bahwa pemeriksaan tidak cukup hanya dengan melihat apakah judul tampak meyakinkan. Identitas artikel, DOI, metadata, halaman penerbit, dan isi sumber harus dicocokkan sebelum referensi digunakan.\nSaya memahami bahwa AI dapat mempercepat proses pengerjaan, tetapi tidak dapat menggantikan tanggung jawab penulis dalam memastikan kebenaran informasi."
   },
   {
     "objectID": "portfolio/UAS/04-refleksi-individual.html#pembelajaran",
     "href": "portfolio/UAS/04-refleksi-individual.html#pembelajaran",
     "title": "Refleksi Individual",
     "section": "4. Pembelajaran",
-    "text": "4. Pembelajaran\nSalah satu pembelajaran penting dari proyek ini adalah pentingnya keterlacakan sumber dalam penelitian literatur.\nMelalui pengembangan P-R02, saya memahami bahwa proses sintesis tidak boleh sekadar menggabungkan informasi dari beberapa paper. Setiap penelitian memiliki konteks, metode, dan konstruk yang harus dipertahankan.\nPengujian P-R02 juga menunjukkan bahwa sebuah artefak perlu terus diperbaiki berdasarkan temuan yang diperoleh selama evaluasi."
+    "text": "4. Pembelajaran\nSalah satu pembelajaran penting dari proyek ini adalah pentingnya keterlacakan sumber dalam penelitian literatur. Strategi pencarian perlu dimulai dari kebutuhan informasi yang jelas, dilanjutkan dengan pemilihan kata kunci dan sinonim yang tepat, lalu evaluasi sumber.\nReview Agastya juga menunjukkan bahwa contoh penggunaan operator pencarian harus sesuai dengan perilaku platform yang dirujuk. Saya belajar untuk tidak menyamaratakan kemampuan setiap mesin pencari atau database.\nSelain itu, TRAAP merupakan alat bantu evaluasi, bukan jaminan bahwa suatu sumber pasti benar. Penilaian tetap harus mempertimbangkan bukti, metode, konteks, dan keterbatasan artikel."
   },
   {
-    "objectID": "portfolio/UAS/04-refleksi-individual.html#evaluasi-diri",
-    "href": "portfolio/UAS/04-refleksi-individual.html#evaluasi-diri",
+    "objectID": "portfolio/UAS/04-refleksi-individual.html#evaluasi-diri-dan-perbaikan-ke-depan",
+    "href": "portfolio/UAS/04-refleksi-individual.html#evaluasi-diri-dan-perbaikan-ke-depan",
     "title": "Refleksi Individual",
-    "section": "5. Evaluasi Diri",
-    "text": "5. Evaluasi Diri\nSecara keseluruhan, proyek ini memberikan pengalaman dalam mengembangkan materi akademik dengan bantuan AI serta memahami pentingnya validasi terhadap hasil yang dihasilkan.\nKe depannya, saya perlu meningkatkan dokumentasi kontribusi individual, komunikasi dalam proses kolaborasi, dan ketelitian dalam mengevaluasi hasil pekerjaan.\nDengan demikian, hasil proyek tidak hanya dapat diselesaikan, tetapi juga dapat dipertanggungjawabkan berdasarkan bukti yang tersedia."
+    "section": "5. Evaluasi Diri dan Perbaikan ke Depan",
+    "text": "5. Evaluasi Diri dan Perbaikan ke Depan\nSaya perlu meningkatkan ketelitian dalam memeriksa referensi sejak tahap penyusunan, bukan menunggu sampai materi selesai. Saya juga perlu memastikan setiap sasaran pembelajaran benar-benar dibahas dalam konsep inti dan didukung latihan yang memungkinkan pembaca mempraktikkannya.\nEvaluasi UAS menunjukkan bahwa bukti penulisan artefak saja belum cukup. Saya perlu memperlihatkan proses interaksi adaptif secara konkret: kebutuhan informasi awal, strategi pencarian yang dipilih, perubahan strategi berdasarkan hasil, alasan perubahan, dan hasil yang diperoleh. Saya juga perlu melengkapi bukti uji pengguna serta quality gate yang menunjukkan pemeriksaan kualitas artefak.\nKe depan, saya akan memisahkan dengan lebih jelas antara bukti penyusunan materi, hasil peer review, dan hasil uji pengguna. Ketiganya memiliki fungsi berbeda dan tidak boleh saling menggantikan. Jika uji pengguna belum dilakukan, status tersebut harus dinyatakan secara terbuka, bukan diisi dengan asumsi.\nPengalaman ini membuat saya memahami bahwa kualitas artefak akademik tidak hanya ditentukan oleh kelengkapan konten, tetapi juga oleh ketepatan sumber, keterlacakan bukti, respons terhadap kritik, interaksi adaptif, dan kejujuran dalam melaporkan proses evaluasi."
   },
   {
     "objectID": "portfolio/UAS/02-review-dan-uji.html",

@@ -6389,28 +6389,28 @@
     "href": "portfolio/UAS/03-showcase.html#k-r02-strategi-penelusuran-dan-validasi-sumber",
     "title": "Showcase dan Hasil",
     "section": "K-R02 — Strategi Penelusuran dan Validasi Sumber",
-    "text": "K-R02 — Strategi Penelusuran dan Validasi Sumber\nK-R02 memberikan pemahaman mengenai strategi pencarian informasi akademik.\nMateri yang dibahas meliputi:\n\nPenentuan kebutuhan informasi.\nPenyusunan kata kunci.\nPenggunaan Boolean Operators.\nPemilihan database akademik.\nEvaluasi kredibilitas sumber menggunakan TRAAP.\n\nArtefak ini menjadi dasar agar mahasiswa dapat menemukan referensi yang relevan dan dapat dipertanggungjawabkan."
+    "text": "K-R02 — Strategi Penelusuran dan Validasi Sumber\nK-R02 membahas strategi pencarian informasi akademik, mulai dari penentuan kebutuhan informasi, penyusunan kata kunci, Boolean Operators, pemilihan platform akademik, hingga evaluasi sumber menggunakan TRAAP.\nDalam konteks studi kasus, materi diarahkan pada pencarian sumber terkait video pendek dan fungsi perhatian. Materi ini menjadi dasar agar mahasiswa dapat menemukan referensi yang relevan dan memeriksa sumber sebelum menggunakannya.\nK-R02 merupakan kontribusi individual saya. Riwayat commit menunjukkan penyusunan awal materi, penulisan ulang yang memfokuskan konteks dan kueri pencarian, serta satu perubahan format kecil.\nK-R02 memperoleh peer review eksternal dari Agastya Tristan dengan keputusan Request Changes. Catatan reviewer mencakup perbaikan contoh Boolean, verifikasi referensi AI, penambahan kebutuhan informasi dan prasyarat, sitasi dalam teks, serta latihan praktik."
   },
   {
     "objectID": "portfolio/UAS/03-showcase.html#s-r02-matriks-literatur-dan-identifikasi-research-gap",
     "href": "portfolio/UAS/03-showcase.html#s-r02-matriks-literatur-dan-identifikasi-research-gap",
     "title": "Showcase dan Hasil",
     "section": "S-R02 — Matriks Literatur dan Identifikasi Research Gap",
-    "text": "S-R02 — Matriks Literatur dan Identifikasi Research Gap\nS-R02 berfokus pada pengorganisasian informasi dari berbagai paper.\nMelalui matriks literatur, mahasiswa dapat membandingkan aspek penelitian, metode, hasil, dan keterbatasan masing-masing paper.\nPendekatan tersebut membantu mahasiswa mengidentifikasi hubungan antarpaper serta menemukan peluang penelitian lanjutan."
+    "text": "S-R02 — Matriks Literatur dan Identifikasi Research Gap\nS-R02 berfokus pada pengorganisasian informasi dari berbagai paper. Melalui matriks literatur, mahasiswa dapat membandingkan aspek penelitian, metode, hasil, dan keterbatasan masing-masing paper. Artefak ini merupakan bagian dari hasil kerja tim, bukan kontribusi individual yang saya klaim sebagai pekerjaan sendiri."
   },
   {
     "objectID": "portfolio/UAS/03-showcase.html#p-r02-literature-comparison-and-synthesis",
     "href": "portfolio/UAS/03-showcase.html#p-r02-literature-comparison-and-synthesis",
     "title": "Showcase dan Hasil",
     "section": "P-R02 — Literature Comparison and Synthesis",
-    "text": "P-R02 — Literature Comparison and Synthesis\nP-R02 merupakan artefak yang menggunakan AI untuk membantu proses perbandingan dan sintesis literatur.\nSalah satu fokus utama artefak ini adalah menjaga agar setiap klaim memiliki bukti yang dapat ditelusuri.\nPengujian menunjukkan bahwa penerapan aturan bukti dapat membantu mengurangi generalisasi yang tidak didukung oleh sumber penelitian."
+    "text": "P-R02 — Literature Comparison and Synthesis\nP-R02 menggunakan AI untuk membantu proses perbandingan dan sintesis literatur. Salah satu fokus utamanya adalah menjaga agar setiap klaim memiliki bukti yang dapat ditelusuri.\nDokumentasi proyek mencatat enam skenario pengujian, temuan pada perbandingan konstruk, dan perbaikan aturan bukti. Hasil pengujian ini merupakan bukti P-R02 pada tingkat proyek tim, bukan hasil pengujian K-R02."
   },
   {
     "objectID": "portfolio/UAS/03-showcase.html#c-r01-integrated-case-study",
     "href": "portfolio/UAS/03-showcase.html#c-r01-integrated-case-study",
     "title": "Showcase dan Hasil",
     "section": "C-R01 — Integrated Case Study",
-    "text": "C-R01 — Integrated Case Study\nC-R01 merupakan hasil kolaborasi Tim 03 dan Tim 04.\nStudi kasus ini mengintegrasikan sepuluh paper, dengan lima paper dari Tim 03 dan lima paper yang berkaitan dengan metodologi penelitian literatur berbantuan AI dari Tim 04.\nKolaborasi ini memperlihatkan bagaimana beberapa artefak dapat digunakan secara terintegrasi dalam satu konteks penelitian."
+    "text": "C-R01 — Integrated Case Study\nC-R01 merupakan hasil kolaborasi Tim 03 dan Tim 04. Studi kasus ini mengintegrasikan sepuluh paper, dengan lima paper dari Tim 03 dan lima paper yang berkaitan dengan metodologi penelitian literatur berbantuan AI dari Tim 04."
   },
   {
     "objectID": "portfolio/UAS/index.html",

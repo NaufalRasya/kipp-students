@@ -1204,7 +1204,7 @@
     "href": "portfolio/week-12.html",
     "title": "Community Communication Challenge",
     "section": "",
-    "text": "CatatanCatatan draf\n\n\n\nKonteks proyek visual novel dan diskusi saya dengan Rendy tercatat pada Week 3–4. Pandangan anggota teknis, koordinator, dan calon pemain belum terdokumentasi. Bagian itu ditulis sebagai pertanyaan atau rencana untuk divalidasi, bukan sebagai hasil rapat.",
+    "text": "CatatanCatatan status evidence\n\n\n\nDokumen ini menggunakan konteks proyek visual novel dan diskusi saya dengan Rendy pada Week 3. Belum terdapat evidence rapat multipihak, masukan anggota teknis, keputusan koordinator, atau hasil playtest. Karena itu, bagian deliberasi di bawah merupakan rancangan proses, bukan klaim bahwa deliberasi sudah dilaksanakan.",
     "crumbs": [
       "Community Communication Challenge"
     ]
@@ -1213,8 +1213,18 @@
     "objectID": "portfolio/week-12.html#kompetensi-target",
     "href": "portfolio/week-12.html#kompetensi-target",
     "title": "Community Communication Challenge",
-    "section": "Kompetensi target",
-    "text": "Kompetensi target\nMemisahkan fakta, interpretasi, nilai, dan posisi; lalu merancang deliberasi yang memberi ruang bagi kepentingan serta perbedaan pendapat dalam kelompok.",
+    "section": "1. Kompetensi Target",
+    "text": "1. Kompetensi Target\nMemahami masalah komunitas melalui pemisahan fakta, interpretasi, nilai, dan posisi. Selanjutnya, merancang proses deliberasi yang memberi kesempatan kepada pihak-pihak terkait untuk menyampaikan kepentingan, membahas pilihan, dan menentukan tindakan bersama.",
+    "crumbs": [
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#konteks-performance",
+    "href": "portfolio/week-12.html#konteks-performance",
+    "title": "Community Communication Challenge",
+    "section": "2. Konteks Performance",
+    "text": "2. Konteks Performance\nSetting: Pengerjaan Tugas Besar KWN berupa game visual novel.\nCommunity: Kelompok pengerjaan proyek yang terdiri dari story writer, anggota teknis, dan koordinator.\nObjective: Mengembangkan konsep ending yang memiliki konsekuensi cerita, membuat pilihan pemain bermakna, dan dapat diterapkan oleh kelompok.\nInitial state: Saya dan Rendy memiliki perbedaan pendapat mengenai nasib karakter selain MC pada good ending dan bad ending.",
     "crumbs": [
       "Community Communication Challenge"
     ]
@@ -1223,28 +1233,28 @@
     "objectID": "portfolio/week-12.html#community-map",
     "href": "portfolio/week-12.html#community-map",
     "title": "Community Communication Challenge",
-    "section": "Community map",
-    "text": "Community map\nTopik deliberasi: bagaimana membuat good ending dan bad ending terasa berbeda, pilihan pemain bermakna, dan cerita tetap dapat diterapkan dalam proyek visual novel.\n\n\n\n\n\n\n\n\n\n\nPerson/role\nFact yang tersedia\nStory atau interpretasi\nValue/interest\nPosition atau hal yang perlu divalidasi\n\n\n\n\nSaya, story writer\nDi Week 3 saya menyampaikan kekhawatiran tentang karakter yang selamat pada good ending\nJika karakter selamat tanpa dasar, konsekuensi cerita mungkin terasa lemah\nKonsistensi cerita dan konsekuensi pilihan\nAwalnya menginginkan hanya MC yang selamat pada kedua ending\n\n\nRendy, story writer\nDi Week 3 Rendy mengusulkan agar satu karakter dapat selamat pada good ending karena pilihan sebelumnya\nJika semua karakter lain mati pada kedua ending, perbedaan ending mungkin kurang terasa\nPerbedaan ending dan dampak pilihan pemain\nSatu karakter lain dapat diselamatkan melalui pilihan pemain sebelumnya\n\n\nAnggota teknis\nBelum ada masukan teknis yang tercatat\nBelum diketahui apakah cabang cerita yang diusulkan mudah diterapkan\nPerlu divalidasi: kejelasan kondisi cabang dan kemampuan implementasi\nTanyakan apa batas teknisnya\n\n\nKoordinator kelompok\nBelum ada keputusan atau arahan yang tercatat\nBelum diketahui apakah konsep perlu dipersempit agar mudah dikoordinasikan\nPerlu divalidasi: scope, pembagian tugas, dan waktu integrasi\nTanyakan keputusan apa yang perlu difinalkan\n\n\nCalon pemain/reviewer\nBelum ada hasil playtest yang tercatat\nBelum diketahui apakah perbedaan ending terasa jelas bagi pemain\nPerlu divalidasi: pemahaman alur dan dampak pilihan\nTanyakan bagian ending yang dipahami atau membingungkan",
+    "section": "3. Community Map",
+    "text": "3. Community Map\n\n\n\n\n\n\n\n\n\n\nPerson / Role\nFact\nStory / Interpretation\nValue / Interest\nPosition / Validation\n\n\n\n\nSaya — Story Writer\nSaya menyampaikan kekhawatiran mengenai karakter yang selamat pada good ending\nJika karakter selamat tanpa dasar, konsekuensi cerita dapat terasa lemah\nKonsistensi cerita dan konsekuensi pilihan\nAwalnya menginginkan hanya MC yang selamat pada kedua ending\n\n\nRendy — Story Writer\nRendy mengusulkan satu karakter dapat selamat pada good ending karena pilihan sebelumnya\nJika semua karakter lain mati pada kedua ending, perbedaan ending mungkin kurang terasa\nPerbedaan ending dan dampak pilihan pemain\nSatu karakter lain dapat diselamatkan melalui pilihan pemain\n\n\nAnggota Teknis\nBelum terdapat masukan teknis yang tercatat\nBelum diketahui apakah cabang cerita mudah diterapkan\nKelayakan implementasi dan kejelasan kondisi cabang\nPerlu dilakukan discovery\n\n\nKoordinator\nBelum terdapat keputusan atau arahan yang tercatat\nBelum diketahui apakah konsep perlu dipersempit\nScope, koordinasi, dan pembagian tugas\nPerlu dilakukan konfirmasi\n\n\nCalon Pemain / Reviewer\nBelum terdapat hasil playtest\nBelum diketahui apakah perbedaan ending mudah dipahami\nKejelasan alur dan dampak pilihan\nPerlu dilakukan pengujian\n\n\n\nPemisahan ini penting karena fakta, interpretasi, dan kepentingan bukan hal yang sama.\nSaya tidak boleh menganggap bahwa anggota teknis menolak konsep atau calon pemain merasa bingung tanpa mendapatkan evidence langsung.",
     "crumbs": [
       "Community Communication Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-12.html#tiga-frames",
-    "href": "portfolio/week-12.html#tiga-frames",
+    "objectID": "portfolio/week-12.html#tiga-community-frames",
+    "href": "portfolio/week-12.html#tiga-community-frames",
     "title": "Community Communication Challenge",
-    "section": "Tiga frames",
-    "text": "Tiga frames\n\nKonsekuensi cerita: bagaimana pilihan pemain menghasilkan akibat yang masuk akal?\nPengalaman pemain: apakah good ending dan bad ending terasa cukup berbeda?\nKelayakan kelompok: apakah cabang cerita dapat dijelaskan dan diterapkan oleh tim?\n\nKetiga frame ini membantu membahas masalah dari beberapa sudut tanpa menjadikan salah satu anggota sebagai penyebab masalah.",
+    "section": "4. Tiga Community Frames",
+    "text": "4. Tiga Community Frames\n\nFrame 1 — Konsekuensi Cerita\nPertanyaan utama:\n“Bagaimana pilihan pemain menghasilkan konsekuensi yang masuk akal terhadap nasib karakter?”\nFrame ini berfokus pada konsistensi cerita dan hubungan sebab-akibat antara keputusan pemain dan hasil ending.\n\n\nFrame 2 — Pengalaman Pemain\nPertanyaan utama:\n“Apakah good ending dan bad ending memberikan pengalaman yang cukup berbeda bagi pemain?”\nFrame ini berfokus pada bagaimana pemain memahami hasil dari pilihan yang mereka ambil.\n\n\nFrame 3 — Kelayakan Kelompok\nPertanyaan utama:\n“Apakah konsep ending dapat dijelaskan, dibagi pekerjaannya, dan diterapkan oleh anggota kelompok?”\nFrame ini berfokus pada koordinasi antara story writer, anggota teknis, dan koordinator.\nKetiga frame digunakan agar keputusan tidak hanya mempertimbangkan satu sudut pandang.",
     "crumbs": [
       "Community Communication Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-12.html#lima-options",
-    "href": "portfolio/week-12.html#lima-options",
+    "objectID": "portfolio/week-12.html#five-options",
+    "href": "portfolio/week-12.html#five-options",
     "title": "Community Communication Challenge",
-    "section": "Lima options",
-    "text": "Lima options\n\nSatu karakter dapat selamat pada good ending jika pilihan pemain sebelumnya memenuhi kondisi tertentu; pada bad ending hanya MC yang selamat.\nTidak ada karakter lain yang selamat pada kedua ending, tetapi konsekuensi pilihan pemain ditunjukkan melalui perubahan hubungan atau adegan.\nBuat satu cabang pendek sebagai prototype untuk melihat apakah kondisi pilihan mudah dipahami.\nMinta calon pemain membaca atau mencoba bagian ending, lalu catat bagian yang membingungkan.\nTunda penguncian ending sampai penulis, anggota teknis, dan koordinator memberikan masukan.\n\nOption 1 sesuai dengan kompromi yang tercatat dalam diskusi saya dan Rendy. Option tersebut belum menjadi keputusan seluruh kelompok.",
+    "section": "5. Five Options",
+    "text": "5. Five Options\n\nOption 1 — Satu Karakter Dapat Selamat pada Good Ending\nSatu karakter selain MC dapat bertahan hidup jika pilihan pemain sebelumnya memenuhi kondisi tertentu. Pada bad ending, hanya MC yang selamat.\nTrade-off: Konsekuensi cerita tetap ada, tetapi kondisi cabang perlu dijelaskan dengan baik.\n\n\nOption 2 — Semua Karakter Selain MC Tetap Mati\nKedua ending tetap menyisakan MC sebagai satu-satunya karakter yang hidup.\nTrade-off: Konsep lebih sederhana, tetapi perbedaan kedua ending mungkin kurang terasa.\n\n\nOption 3 — Membuat Prototype Satu Cabang\nKelompok membuat satu contoh cabang cerita untuk memeriksa hubungan antara pilihan pemain dan hasil ending.\nTrade-off: Membutuhkan waktu tambahan, tetapi dapat membantu menemukan masalah sejak awal.\n\n\nOption 4 — Melibatkan Calon Reviewer\nCalon pemain atau reviewer diminta membaca atau mencoba bagian ending untuk mengetahui apakah perbedaan hasil mudah dipahami.\nTrade-off: Membutuhkan persiapan dan waktu pengujian, tetapi memberikan sudut pandang dari luar kelompok.\n\n\nOption 5 — Menunda Keputusan Akhir\nKeputusan ending ditunda sampai story writer, anggota teknis, dan koordinator memberikan masukan.\nTrade-off: Mengurangi risiko keputusan sepihak, tetapi dapat memperlambat pengerjaan jika tidak memiliki batas waktu.\nBerdasarkan diskusi saya dan Rendy, Option 1 menjadi rancangan yang paling sesuai bagi kami berdua. Namun, option tersebut belum menjadi keputusan seluruh kelompok.",
     "crumbs": [
       "Community Communication Challenge"
     ]
@@ -1253,28 +1263,28 @@
     "objectID": "portfolio/week-12.html#rencana-deliberasi",
     "href": "portfolio/week-12.html#rencana-deliberasi",
     "title": "Community Communication Challenge",
-    "section": "Rencana deliberasi",
-    "text": "Rencana deliberasi\nDalam diskusi kelompok, saya akan:\n\nmeminta tiap anggota menjelaskan kebutuhan atau batasnya tanpa dipotong;\nmerangkum pendapat masing-masing dan memberi kesempatan untuk mengoreksi;\nmembedakan fakta yang sudah tercatat dari dugaan tentang pemain atau kemampuan teknis;\nmembandingkan options berdasarkan konsekuensi cerita, pengalaman pemain, dan kelayakan kerja;\nmencatat persetujuan, keberatan, dan pertanyaan yang belum terjawab.\n\nCommon ground sementara: cerita perlu menjaga konsekuensi, pilihan pemain perlu terasa berarti, dan rancangan harus cukup jelas bagi kelompok untuk diterapkan. Ini dugaan yang perlu dikonfirmasi oleh anggota lain.",
+    "section": "6. Rencana Deliberasi",
+    "text": "6. Rencana Deliberasi\nJika deliberasi dilakukan, saya akan menggunakan tahapan berikut:\nTahap 1 — Mendengarkan\nSetiap anggota diberi kesempatan menjelaskan pandangan dan kebutuhan tanpa dipotong.\nTahap 2 — Clarification\nSaya merangkum pendapat anggota dengan kata-kata sendiri dan memberi kesempatan kepada mereka untuk mengoreksi.\nTahap 3 — Separating Facts and Stories\nKelompok membedakan informasi yang sudah diketahui dari dugaan mengenai kebutuhan pemain dan batas teknis.\nTahap 4 — Comparing Options\nSetiap opsi dibandingkan berdasarkan:\n\nKonsistensi cerita.\nDampak pilihan pemain.\nPengalaman pemain.\nKelayakan implementasi.\nWaktu dan pembagian pekerjaan.\n\nTahap 5 — Decision\nKelompok menentukan pilihan berdasarkan proses yang disepakati dan mencatat pihak yang setuju maupun yang masih memiliki keberatan.",
     "crumbs": [
       "Community Communication Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-12.html#sufficient-agreement-safeguards-dan-action",
-    "href": "portfolio/week-12.html#sufficient-agreement-safeguards-dan-action",
+    "objectID": "portfolio/week-12.html#sufficient-agreement-dan-collective-action",
+    "href": "portfolio/week-12.html#sufficient-agreement-dan-collective-action",
     "title": "Community Communication Challenge",
-    "section": "Sufficient agreement, safeguards, dan action",
-    "text": "Sufficient agreement, safeguards, dan action\nBelum ada evidence deliberasi multipihak atau keputusan kelompok. Usulan langkah kecil adalah membuat prototype satu cabang ending dengan kondisi pilihan yang jelas, lalu meminta anggota teknis dan calon reviewer memeriksa alurnya.\nSafeguards yang diusulkan:\n\nberi setiap anggota kesempatan bicara sebelum voting atau keputusan;\nkritik rancangan, bukan pribadi yang mengusulkannya;\ncatat dissent dan pertanyaan yang belum selesai;\njangan menyatakan konsensus jika ada anggota yang belum menyetujui;\ntentukan penanggung jawab dan batas waktu setelah kelompok menyepakatinya.\n\nReview yang diusulkan: setelah prototype diperiksa, tanyakan apakah kondisi pilihan dapat diterapkan, apakah ending cukup berbeda, dan apakah pemain memahami konsekuensinya. Catat revisi yang disepakati serta dissent yang masih ada.",
+    "section": "7. Sufficient Agreement dan Collective Action",
+    "text": "7. Sufficient Agreement dan Collective Action\nBelum terdapat evidence deliberasi multipihak yang menghasilkan keputusan bersama.\nSebagai langkah kecil yang dapat diusulkan, kelompok dapat membuat prototype satu cabang ending dengan kondisi pilihan yang jelas.\nPrototype tersebut kemudian dapat diperiksa oleh:\n\nStory writer untuk konsistensi cerita.\nAnggota teknis untuk kelayakan implementasi.\nKoordinator untuk kesesuaian scope dan pembagian pekerjaan.\nReviewer untuk kejelasan pengalaman pemain.\n\n\nSafeguards\nAgar proses deliberasi tetap adil, saya mengusulkan beberapa batas:\n\nSetiap anggota memperoleh kesempatan menyampaikan pendapat.\nKritik diarahkan pada rancangan, bukan pribadi.\nKeberatan dan dissent dicatat.\nTidak menganggap diam sebagai tanda persetujuan.\nKeputusan tidak disebut sebagai konsensus jika masih ada pihak yang belum menyetujuinya.\nTanggung jawab dan batas waktu ditentukan setelah kelompok menyepakatinya.\n\n\n\nReview\nSetelah prototype diperiksa, kelompok dapat mengevaluasi:\n\nApakah kondisi pilihan mudah dipahami?\nApakah ending memiliki perbedaan yang bermakna?\nApakah implementasi memungkinkan?\nApakah terdapat bagian yang perlu direvisi?\nApakah seluruh pihak menerima hasil keputusan?\n\nPertanyaan tersebut merupakan rancangan evaluasi, bukan hasil playtest yang sudah dilakukan.",
     "crumbs": [
       "Community Communication Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-12.html#evidence-dan-refleksi",
-    "href": "portfolio/week-12.html#evidence-dan-refleksi",
+    "objectID": "portfolio/week-12.html#evidence",
+    "href": "portfolio/week-12.html#evidence",
     "title": "Community Communication Challenge",
-    "section": "Evidence dan refleksi",
-    "text": "Evidence dan refleksi\n\nDiskusi saya dengan Rendy mengenai nasib karakter pada good ending dan bad ending tercatat pada portfolio Week 3.\nAdaptasi saya terhadap usulan Rendy tercatat pada portfolio Week 4.\nBelum ada transkrip rapat dengan anggota teknis, koordinator, atau calon pemain; belum ada hasil prototype atau playtest.\n\nSaya belajar bahwa kesepakatan dua orang belum otomatis menjadi kesepakatan seluruh kelompok. Saya perlu memeriksa kepentingan anggota lain dan mempertahankan keberatan yang belum selesai, bukan menganggap diam sebagai persetujuan.",
+    "section": "8. Evidence",
+    "text": "8. Evidence\nEvidence yang tersedia:\n\nDiskusi saya dengan Rendy mengenai nasib karakter pada good ending dan bad ending pada Week 3.\nPerubahan pemahaman saya setelah mendengar alasan Rendy.\nLima alternatif penyelesaian yang dikembangkan pada dokumen ini.\nRencana deliberasi dan collective action.\n\nEvidence yang belum tersedia:\n\nTranskrip rapat multipihak.\nMasukan anggota teknis.\nKeputusan koordinator.\nPersetujuan seluruh anggota kelompok.\nHasil prototype atau playtest.\n\nDengan membedakan kedua kategori tersebut, saya dapat menunjukkan kemampuan analisis dan perencanaan tanpa mengklaim bahwa kegiatan yang belum dilakukan sudah terlaksana.",
     "crumbs": [
       "Community Communication Challenge"
     ]
@@ -1283,18 +1293,18 @@
     "objectID": "portfolio/week-12.html#penggunaan-ai",
     "href": "portfolio/week-12.html#penggunaan-ai",
     "title": "Community Communication Challenge",
-    "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nAI membantu menyusun frames, options, dan pertanyaan deliberasi. AI tidak menentukan ending, tidak mewakili pendapat anggota lain, dan tidak membuktikan bahwa kelompok telah menyetujui suatu pilihan. Keputusan tetap perlu dibuat dan dikonfirmasi oleh kelompok.",
+    "section": "9. Penggunaan AI",
+    "text": "9. Penggunaan AI\nAI digunakan untuk membantu menyusun community map, membuat alternatif penyelesaian, dan merancang tahapan deliberasi.\nAI membantu saya mempertimbangkan beberapa sudut pandang, tetapi tidak dapat menggantikan pendapat anggota kelompok yang belum diwawancarai.\nAI juga tidak dapat membuktikan bahwa kelompok telah mencapai kesepakatan.\nKeputusan tetap harus diperoleh melalui komunikasi langsung dengan pihak yang terlibat.",
     "crumbs": [
       "Community Communication Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-12.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-12.html#feedback-dan-tindak-lanjut",
+    "objectID": "portfolio/week-12.html#reflection-dan-next-practice",
+    "href": "portfolio/week-12.html#reflection-dan-next-practice",
     "title": "Community Communication Challenge",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang tercatat: Rendy menjelaskan bahwa satu karakter dapat selamat karena pilihan pemain sebelumnya. Penjelasan itu mengubah pemahaman saya tentang usulannya.\nAdaptation/replay: Saya menerima opsi yang menghubungkan keselamatan karakter dengan pilihan sebelumnya, karena dengan begitu konsekuensi cerita tetap ada. Opsi tersebut masih perlu dibahas bersama anggota kelompok lain.\nNext practice: Sebelum menyatakan ada kesepakatan kelompok, saya akan merangkum kepentingan tiap anggota dan meminta mereka mengoreksi rangkuman tersebut.",
+    "section": "10. Reflection dan Next Practice",
+    "text": "10. Reflection dan Next Practice\nSaya belajar bahwa kesepakatan antara dua orang belum tentu menjadi kesepakatan seluruh kelompok.\nPada diskusi Week 3, saya dan Rendy berhasil menemukan kompromi mengenai nasib karakter pada good ending. Namun, keputusan tersebut belum cukup untuk mewakili pandangan anggota teknis, koordinator, atau calon pemain.\nSaya perlu memberikan ruang kepada pihak lain untuk menyampaikan kepentingan dan batasnya sebelum menganggap suatu keputusan sudah dapat diterapkan.\nNext practice:\nSebelum menyatakan bahwa kelompok telah mencapai kesepakatan, saya akan:\n\nMengidentifikasi pihak yang terdampak oleh keputusan.\nMeminta setiap pihak menjelaskan kepentingannya.\nMerangkum dan mengonfirmasi pemahaman.\nMembandingkan alternatif penyelesaian.\nMencatat persetujuan dan keberatan.\nMemastikan tindakan berikutnya memiliki penanggung jawab.",
     "crumbs": [
       "Community Communication Challenge"
     ]
@@ -1303,8 +1313,8 @@
     "objectID": "portfolio/week-12.html#self-assessment",
     "href": "portfolio/week-12.html#self-assessment",
     "title": "Community Communication Challenge",
-    "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\nPeta stakeholder selain saya dan Rendy masih perlu divalidasi\n\n\nObjective & State\n—\nBelum ada bukti state anggota lain dari deliberasi langsung\n\n\nRepertoire, Language & AI\n—\nRencana facilitation sudah disusun; belum diuji dalam rapat multipihak\n\n\nResponse & Adaptation\n—\nAdaptasi yang tercatat hanya berasal dari diskusi dua orang\n\n\nAgreement, Action & Relationship\n—\nBelum ada agreement, dissent, atau collective action multipihak yang terverifikasi\n\n\n\nTotal: — / 20. Lengkapi penilaian setelah deliberasi multipihak dilakukan.\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "section": "11. Self-Assessment",
+    "text": "11. Self-Assessment\nPenilaian berikut perlu didasarkan pada evidence performance yang benar-benar tersedia. Dokumen ini sudah memiliki analisis dan rancangan deliberasi, tetapi belum menunjukkan pelaksanaan deliberasi multipihak.\n\n\n\n\n\n\n\n\nDimensi\nEvidence yang tersedia\nStatus\n\n\n\n\nPerson & Character\nSaya dan Rendy teridentifikasi; stakeholder lain belum divalidasi\nPerlu evidence tambahan\n\n\nObjective & State\nPerbedaan posisi saya dan Rendy dapat dijelaskan\nAda evidence terbatas\n\n\nRepertoire, Language & AI\nRencana facilitation, clarification, dan penggunaan AI sudah dijelaskan\nAda evidence perencanaan\n\n\nResponse & Adaptation\nAdaptasi terhadap pendapat Rendy tercatat\nAda evidence dua pihak\n\n\nAgreement, Action & Relationship\nBelum ada agreement atau collective action multipihak yang terverifikasi\nPerlu evidence tambahan\n\n\n\nSelf-assessment: Belum ditetapkan sebagai skor numerik karena evidence utama berupa deliberasi multipihak belum tersedia.\n\nAssessment Dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Community Communication Challenge"
     ]
@@ -7130,7 +7140,7 @@
     "href": "portfolio/week-11.html",
     "title": "Multi-Person Negotiation Challenge",
     "section": "",
-    "text": "CatatanCatatan draf\n\n\n\nDiskusi saya dan Rendy tentang ending cerita tercatat pada Week 3. Sudut pandang anggota teknis dan koordinator di bawah masih berupa dugaan untuk dipastikan. Jangan menganggapnya sebagai hasil rapat atau kutipan aktual sebelum dikonfirmasi.",
+    "text": "CatatanCatatan status evidence\n\n\n\nDiskusi saya dengan Rendy mengenai ending visual novel tercatat pada Week 3. Pandangan anggota teknis dan koordinator belum terdokumentasi. Karena itu, bagian mengenai mereka merupakan hal yang perlu divalidasi, bukan hasil rapat atau kesepakatan aktual.",
     "crumbs": [
       "Multi-Person Negotiation Challenge"
     ]
@@ -7139,28 +7149,38 @@
     "objectID": "portfolio/week-11.html#kompetensi-target",
     "href": "portfolio/week-11.html#kompetensi-target",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Kompetensi target",
-    "text": "Kompetensi target\nMemfasilitasi beberapa orang dengan kepentingan dan batas berbeda, lalu mencari pilihan yang dapat dipertimbangkan bersama tanpa menghapus perbedaan pendapat.",
+    "section": "1. Kompetensi Target",
+    "text": "1. Kompetensi Target\nMengidentifikasi stakeholder dengan kepentingan dan batas yang berbeda, memahami posisi serta interest masing-masing pihak, dan merancang proses negosiasi yang memungkinkan tercapainya kesepakatan tanpa mengabaikan dissent.",
     "crumbs": [
       "Multi-Person Negotiation Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#stakeholder-dan-multi-state-map",
-    "href": "portfolio/week-11.html#stakeholder-dan-multi-state-map",
+    "objectID": "portfolio/week-11.html#konteks-performance",
+    "href": "portfolio/week-11.html#konteks-performance",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Stakeholder dan multi-state map",
-    "text": "Stakeholder dan multi-state map\n\n\n\n\n\n\n\n\n\n\nPerson\nPosition atau kebutuhan\nInterest/constraint\nAuthority\nState/evidence\n\n\n\n\nSaya, story writer\nIngin konsekuensi cerita tetap terasa pada semua ending\nMenjaga konsistensi alur dan dampak pilihan pemain\nMenyusun bagian cerita bersama Rendy\nPosisi tercatat di diskusi Week 3\n\n\nRendy, story writer\nIngin good ending terasa berbeda; satu karakter dapat selamat karena pilihan pemain sebelumnya\nPilihan pemain perlu punya dampak yang terlihat\nMenyusun bagian cerita bersama saya\nPosisi dan alasannya tercatat di Week 3\n\n\nAnggota teknis\nPerlu kondisi ending yang jelas untuk diterapkan\nKelogisan implementasi dan kejelasan cabang cerita\nDapat memberi masukan teknis; pandangan aktual belum tercatat\nBelum diketahui\n\n\nKoordinator kelompok\nPerlu konsep yang dapat disepakati untuk dilanjutkan dalam proyek\nKejelasan scope dan koordinasi tugas; pandangan aktual belum tercatat\nMengatur koordinasi kelompok; wewenang atas keputusan cerita perlu dikonfirmasi\nBelum diketahui\n\n\n\nCatatan: Posisi anggota teknis dan koordinator adalah pertanyaan untuk discovery, bukan fakta tentang pendapat mereka.",
+    "section": "2. Konteks Performance",
+    "text": "2. Konteks Performance\nSetting: Pengerjaan Tugas Besar KWN berupa game visual novel.\nPersons dan relationship: Saya dan Rendy merupakan teman satu kelompok yang bertugas sebagai story writer. Selain itu, terdapat anggota teknis dan koordinator kelompok yang perlu dilibatkan dalam keputusan proyek.\nObjective: Menghasilkan konsep good ending dan bad ending yang tetap memiliki konsekuensi cerita, memberikan dampak pada pilihan pemain, dan dapat diterapkan dalam proyek.\nInitial state: Saya dan Rendy memiliki pandangan berbeda mengenai nasib karakter selain MC.",
     "crumbs": [
       "Multi-Person Negotiation Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#position-interest-dan-common-ground",
-    "href": "portfolio/week-11.html#position-interest-dan-common-ground",
+    "objectID": "portfolio/week-11.html#stakeholder-map",
+    "href": "portfolio/week-11.html#stakeholder-map",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Position, interest, dan common ground",
-    "text": "Position, interest, dan common ground\nPosisi awal saya adalah semua karakter selain MC tetap mati pada kedua ending agar konsekuensi cerita terjaga. Posisi Rendy adalah satu karakter lain dapat selamat pada good ending jika pilihan pemain sebelumnya mendukungnya.\nCommon ground sementara: pilihan pemain perlu berdampak, kedua ending perlu terasa berbeda, dan kondisi cerita harus cukup jelas untuk diterapkan. Common ground ini didasarkan pada diskusi dua story writer; anggota lain belum mengonfirmasinya.",
+    "section": "3. Stakeholder Map",
+    "text": "3. Stakeholder Map\n\n\n\n\n\n\n\n\n\n\nStakeholder\nPosition / Kebutuhan\nInterest / Constraint\nAuthority\nEvidence\n\n\n\n\nSaya — Story Writer\nMenginginkan seluruh karakter selain MC mati pada kedua ending\nMenjaga konsistensi cerita dan konsekuensi\nMenyusun cerita bersama Rendy\nDiskusi Week 3\n\n\nRendy — Story Writer\nMenginginkan satu karakter lain dapat selamat pada good ending\nPilihan pemain perlu memiliki dampak yang terlihat\nMenyusun cerita bersama saya\nDiskusi Week 3\n\n\nAnggota Teknis\nBelum diketahui\nPerlu ditanyakan mengenai kelayakan implementasi cabang cerita\nMemberi masukan terhadap implementasi teknis\nBelum ada masukan tercatat\n\n\nKoordinator Kelompok\nBelum diketahui\nPerlu ditanyakan mengenai scope dan koordinasi pekerjaan\nMengatur koordinasi kelompok sesuai pembagian peran\nBelum ada masukan tercatat\n\n\n\nSaya membedakan stakeholder yang sudah memberikan pendapat dari stakeholder yang belum memberikan pendapat.\nDengan demikian, saya tidak menganggap bahwa seluruh anggota kelompok memiliki kepentingan yang sama hanya karena mereka mengerjakan proyek yang sama.",
+    "crumbs": [
+      "Multi-Person Negotiation Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#position-dan-interest",
+    "href": "portfolio/week-11.html#position-dan-interest",
+    "title": "Multi-Person Negotiation Challenge",
+    "section": "4. Position dan Interest",
+    "text": "4. Position dan Interest\n\nPosisi Saya\nSaya menginginkan seluruh karakter selain MC tetap mati pada good ending dan bad ending.\nAlasan saya adalah menjaga konsekuensi cerita agar tetap terasa dan tidak membuat keselamatan karakter muncul tanpa dasar yang jelas.\n\n\nPosisi Rendy\nRendy menginginkan satu karakter lain dapat selamat pada good ending jika pilihan pemain sebelumnya mendukungnya.\nMenurut Rendy, jika seluruh karakter selain MC tetap mati pada kedua ending, perbedaan good ending dan bad ending dapat menjadi kurang terasa.\n\n\nCommon Ground\nDari diskusi tersebut, terdapat beberapa kepentingan yang sama:\n\nPilihan pemain perlu memiliki konsekuensi.\nGood ending dan bad ending perlu memiliki perbedaan.\nNasib karakter harus memiliki alasan yang masuk akal dalam alur cerita.\n\nCommon ground ini hanya didasarkan pada diskusi saya dan Rendy. Persetujuan anggota lain belum diketahui.",
     "crumbs": [
       "Multi-Person Negotiation Challenge"
     ]
@@ -7169,8 +7189,8 @@
     "objectID": "portfolio/week-11.html#negotiation-evidence",
     "href": "portfolio/week-11.html#negotiation-evidence",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Negotiation evidence",
-    "text": "Negotiation evidence\nRingkasan diskusi saya dengan Rendy yang dicatat pada portfolio Week 3 menunjukkan perbedaan berikut:\n\nSaya khawatir karakter yang tiba-tiba selamat akan melemahkan konsekuensi cerita.\nRendy menjelaskan bahwa karakter dapat diselamatkan melalui pilihan pemain sebelumnya.\nSetelah memahami maksud tersebut, saya menerima opsi itu karena konsekuensi tetap ada dan good ending menjadi berbeda dari bad ending.\n\nRingkasan ini bukan transkrip verbatim. Diskusi multipihak dengan anggota teknis dan koordinator belum tercatat.",
+    "section": "5. Negotiation Evidence",
+    "text": "5. Negotiation Evidence\nRingkasan diskusi saya dengan Rendy pada Week 3 menunjukkan proses negosiasi berikut:\n\nSaya menjelaskan kekhawatiran mengenai konsekuensi cerita.\nRendy menjelaskan alasan mengapa satu karakter sebaiknya dapat diselamatkan pada good ending.\nSaya meminta klarifikasi mengenai apakah karakter tersebut selamat secara otomatis atau karena pilihan pemain.\nRendy menjelaskan bahwa keselamatan karakter bergantung pada pilihan pemain sebelumnya.\nSaya menerima alternatif tersebut karena konsekuensi cerita tetap ada, sementara good ending memperoleh hasil yang berbeda.\n\nDialog pada Week 3 merupakan rekonstruksi inti percakapan, bukan transkrip verbatim.",
     "crumbs": [
       "Multi-Person Negotiation Challenge"
     ]
@@ -7179,28 +7199,38 @@
     "objectID": "portfolio/week-11.html#options-dan-trade-offs",
     "href": "portfolio/week-11.html#options-dan-trade-offs",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Options dan trade-offs",
-    "text": "Options dan trade-offs\n\nGood ending memungkinkan satu karakter selamat melalui pilihan sebelumnya; bad ending hanya menyisakan MC. Menjaga konsekuensi dan memberi dampak pada pilihan pemain. Kondisi cabang perlu diperjelas.\nSemua ending hanya menyisakan MC. Alurnya lebih sederhana, tetapi perbedaan good dan bad ending mungkin kurang terasa.\nTetapkan aturan cerita dahulu, lalu minta anggota teknis memeriksa kelayakannya sebelum konsep dikunci. Membantu menemukan masalah implementasi lebih awal, tetapi membutuhkan konfirmasi anggota teknis.\n\nOpsi pertama sesuai dengan hasil diskusi saya dan Rendy di Week 3. Persetujuan pihak lain belum diketahui.",
+    "section": "6. Options dan Trade-offs",
+    "text": "6. Options dan Trade-offs\n\nOption 1 — Satu Karakter Dapat Selamat pada Good Ending\nSatu karakter selain MC dapat selamat jika pilihan pemain sebelumnya memenuhi kondisi tertentu. Pada bad ending, hanya MC yang selamat.\nKeuntungan: - Good ending dan bad ending memiliki perbedaan. - Pilihan pemain memiliki dampak. - Konsekuensi cerita tetap dipertahankan.\nTrade-off: - Kondisi pilihan harus dirancang secara jelas.\n\n\nOption 2 — Semua Karakter Selain MC Tetap Mati\nKedua ending hanya menyisakan MC sebagai karakter yang hidup.\nKeuntungan: - Alur cerita lebih sederhana. - Konsekuensi cerita tetap konsisten.\nTrade-off: - Perbedaan hasil good ending dan bad ending mungkin kurang terasa.\n\n\nOption 3 — Validasi Teknis Sebelum Keputusan Akhir\nKonsep ending ditentukan terlebih dahulu oleh story writer, kemudian diperiksa oleh anggota teknis sebelum dikunci.\nKeuntungan: - Potensi masalah implementasi dapat ditemukan lebih awal. - Keputusan cerita dapat mempertimbangkan kemampuan teknis.\nTrade-off: - Membutuhkan diskusi dan koordinasi tambahan.\nBerdasarkan diskusi saya dan Rendy, Option 1 merupakan pilihan yang diterima oleh kami berdua. Namun, opsi tersebut belum dapat disebut sebagai kesepakatan seluruh kelompok.",
     "crumbs": [
       "Multi-Person Negotiation Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#usulan-proses-dan-dissent",
-    "href": "portfolio/week-11.html#usulan-proses-dan-dissent",
+    "objectID": "portfolio/week-11.html#proposed-negotiation-process",
+    "href": "portfolio/week-11.html#proposed-negotiation-process",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Usulan proses dan dissent",
-    "text": "Usulan proses dan dissent\nUsulan untuk dibawa ke diskusi kelompok: pertahankan opsi pertama sebagai rancangan sementara, lalu minta anggota teknis memeriksa kondisi pilihan dan minta koordinator memastikan keputusan serta pembagian tugas tercatat.\nDissent yang perlu dicatat jika muncul: anggota teknis mungkin menilai cabang pilihan terlalu rumit, atau koordinator mungkin meminta scope dipersempit. Belum ada dissent aktual dari mereka yang dapat saya laporkan.\nReview: setelah masukan kelompok diterima, periksa apakah aturan ending masih menjaga konsekuensi, mudah dijelaskan, dan dapat diterapkan. Catat siapa yang menyetujui, siapa yang belum setuju, serta bagian yang perlu direvisi.",
+    "section": "7. Proposed Negotiation Process",
+    "text": "7. Proposed Negotiation Process\nSaya mengusulkan proses diskusi kelompok sebagai berikut:\n\nStory writer menjelaskan konsep ending dan alasan di baliknya.\nAnggota teknis menjelaskan batas implementasi.\nKoordinator memastikan scope dan pembagian tugas.\nSetiap pihak menyampaikan kepentingan serta keberatan.\nKelompok membandingkan pilihan berdasarkan konsekuensi cerita, pengalaman pemain, dan kelayakan implementasi.\nHasil keputusan dicatat bersama, termasuk pihak yang belum setuju.\n\nProses ini bertujuan agar keputusan tidak hanya berdasarkan pendapat dua orang yang mengembangkan cerita.",
     "crumbs": [
       "Multi-Person Negotiation Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#relationship-review-dan-penggunaan-ai",
-    "href": "portfolio/week-11.html#relationship-review-dan-penggunaan-ai",
+    "objectID": "portfolio/week-11.html#dissent-dan-safeguards",
+    "href": "portfolio/week-11.html#dissent-dan-safeguards",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Relationship review dan penggunaan AI",
-    "text": "Relationship review dan penggunaan AI\nDalam diskusi dengan Rendy, saya mencoba memahami alasan di balik usulannya sebelum menyetujui perubahan. Untuk diskusi berikutnya, saya perlu memberi kesempatan kepada anggota teknis dan koordinator menjelaskan batas mereka sebelum menyimpulkan bahwa opsi sudah disepakati.\nAI dapat membantu membuat daftar pertanyaan atau opsi awal, tetapi tidak menentukan keputusan cerita atau menggantikan persetujuan anggota kelompok. Kesepakatan harus berasal dari para person yang terlibat.",
+    "section": "8. Dissent dan Safeguards",
+    "text": "8. Dissent dan Safeguards\nDissent yang mungkin muncul dan perlu ditanyakan:\n\nAnggota teknis mungkin menilai kondisi cabang terlalu rumit.\nKoordinator mungkin meminta konsep dipersempit agar pekerjaan lebih mudah dikelola.\nStory writer mungkin memiliki pertimbangan berbeda mengenai konsistensi cerita.\n\nHal tersebut belum merupakan dissent aktual karena belum terdapat masukan langsung dari pihak-pihak tersebut.\nSafeguards yang perlu diterapkan:\n\nMemberikan kesempatan berbicara kepada setiap anggota.\nMengkritik rancangan, bukan pribadi yang mengusulkannya.\nMencatat keberatan dan pertanyaan yang belum terjawab.\nTidak menganggap diam sebagai persetujuan.\nMemastikan keputusan akhir diketahui oleh pihak yang terlibat.",
+    "crumbs": [
+      "Multi-Person Negotiation Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#penggunaan-ai",
+    "href": "portfolio/week-11.html#penggunaan-ai",
+    "title": "Multi-Person Negotiation Challenge",
+    "section": "9. Penggunaan AI",
+    "text": "9. Penggunaan AI\nAI digunakan untuk membantu memetakan stakeholder, membandingkan opsi, dan menyusun pertanyaan negosiasi.\nAI dapat membantu mengidentifikasi kemungkinan trade-off, tetapi tidak dapat mewakili pendapat anggota kelompok yang belum diwawancarai.\nKeputusan mengenai ending tetap harus berasal dari diskusi dan persetujuan pihak yang berwenang dalam proyek.",
     "crumbs": [
       "Multi-Person Negotiation Challenge"
     ]
@@ -7209,8 +7239,8 @@
     "objectID": "portfolio/week-11.html#feedback-dan-tindak-lanjut",
     "href": "portfolio/week-11.html#feedback-dan-tindak-lanjut",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang tercatat: Rendy menjelaskan bahwa karakter yang selamat pada good ending bergantung pada pilihan pemain sebelumnya. Penjelasan itu mengubah pemahaman saya tentang usulannya.\nAdaptation/replay: Saya menerima bahwa satu karakter dapat selamat jika hal itu memang konsekuensi pilihan pemain, sambil mempertahankan perbedaan good dan bad ending.\nNext practice: Dalam diskusi kelompok berikutnya, saya akan merangkum kepentingan tiap orang dan meminta koreksi sebelum menyatakan bahwa kelompok sudah mencapai kesepakatan.",
+    "section": "10. Feedback dan Tindak Lanjut",
+    "text": "10. Feedback dan Tindak Lanjut\nFeedback yang tercatat: Rendy menjelaskan bahwa satu karakter dapat selamat pada good ending karena pilihan pemain sebelumnya. Penjelasan tersebut mengubah pemahaman saya terhadap usulannya.\nAdaptation: Saya menerima alternatif tersebut karena keselamatan karakter memiliki dasar dalam pilihan pemain dan tidak menghilangkan konsekuensi cerita.\nNext practice: Dalam diskusi multipihak berikutnya, saya akan merangkum kepentingan setiap orang dan meminta koreksi sebelum menyatakan bahwa kelompok telah mencapai kesepakatan.",
     "crumbs": [
       "Multi-Person Negotiation Challenge"
     ]
@@ -7219,8 +7249,8 @@
     "objectID": "portfolio/week-11.html#self-assessment",
     "href": "portfolio/week-11.html#self-assessment",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n3\nDua story writer dan kepentingan masing-masing dapat dibedakan; pandangan stakeholder lain masih perlu dicari\n\n\nObjective & State\n3\nPerbedaan posisi dan alasan saya serta Rendy tercatat\n\n\nRepertoire, Language & AI\n3\nSaya mempertimbangkan paraphrase, pertanyaan klarifikasi, dan batas penggunaan AI\n\n\nResponse & Adaptation\n3\nPenjelasan Rendy mengubah posisi saya\n\n\nAgreement, Action & Relationship\n3\nAda kompromi dua pihak; kesepakatan multipihak belum dikonfirmasi\n\n\n\nTotal: 15 / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "section": "11. Self-Assessment",
+    "text": "11. Self-Assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor\nEvidence\n\n\n\n\nPerson & Character\n3\nDua story writer dan kepentingannya dapat diidentifikasi; stakeholder lain belum divalidasi.\n\n\nObjective & State\n3\nPerbedaan posisi awal dan kepentingan kedua story writer dijelaskan.\n\n\nRepertoire, Language & AI\n3\nTerdapat clarification, paraphrase, serta penggunaan AI sebagai alat bantu.\n\n\nResponse & Adaptation\n3\nPenjelasan Rendy mengubah pemahaman dan posisi saya.\n\n\nAgreement, Action & Relationship\n3\nTerdapat kompromi dua pihak, tetapi belum ada kesepakatan multipihak.\n\n\n\nTotal: 15/20\n\nAssessment Dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Multi-Person Negotiation Challenge"
     ]

@@ -1,7 +1,6 @@
-
 ---
-title: "Laporan UTS KIPP - Sesi 3b"
-subtitle: "Menawarkan solusi TI dan AI - target kedua"
+title: "Laporan UTS KIPP — HASIL 3B"
+subtitle: "Sesi 3b — Kasus 3: Menawarkan Solusi TI dan AI"
 author: "Naufal Rasya - 18225113"
 lang: id
 status: "Siap dinilai"
@@ -18,173 +17,269 @@ execute:
 |---|---|
 | Nama mahasiswa | Naufal Rasya |
 | NIM | 18225113 |
-| Kelas | K01 |
-| Tanggal pelaksanaan | Belum diverifikasi dari riwayat sesi |
-| Nomor/judul kasus | Sesi 3b: Menawarkan solusi TI dan AI - target kedua |
-| Target | Budi (K3-02) |
-| Versi bank/paket | Belum diverifikasi dari ZIP aktif |
-| Sumber penugasan | `kasus_3b_18225113.zip`; `PENUGASAN.md` perlu diperiksa |
-| Modalitas | Teks/chat |
-| Konteks nyata/fiktif | Simulasi konsultasi perubahan proses kerja dengan dukungan TI dan AI |
-| Kelengkapan transkrip | Parsial; ringkasan percakapan tersedia, tetapi transkrip verbatim lengkap belum tersedia |
-| Nama laporan menurut paket | `hasil_3b.qmd`; verifikasi dengan `PENUGASAN.md` |
-| Konfirmasi identitas/ringkasan | ID giliran konfirmasi belum tersedia dalam ringkasan |
+| Kelas dan tanggal | K01; 15 Oktober 2026 |
+| Nomor/judul kasus | Sesi 3b; Kasus 3 — konsultasi solusi TI dan AI |
+| Nama dan ID target | Budi (K3-02) |
+| Versi bank/aturan penugasan | Bank 2.0; paket 2.0; penugasan dalam `PENUGASAN.md` |
+| Modalitas | Teks/chat; transkrip berdasarkan percakapan tertulis |
+| Kasus nyata/fiktif | Simulasi fiktif sesuai paket tugas |
+| Kelengkapan transkrip | Lengkap untuk percakapan sesi yang tersedia dalam chat ini; tidak mencakup konfigurasi internal atau materi yang tidak menjadi bagian percakapan |
 
 # B) Kasus dan Tujuan
 
 ## Kasus dan tujuan tindakan
 
-Kasus ini membahas Budi (K3-02), yang merasa nyaman dengan proses kerja yang sudah biasa digunakan dan memiliki kekhawatiran terhadap perubahan. Hal yang perlu dipertimbangkan mencakup biaya, waktu, dan kemampuan staf beradaptasi jika perusahaan mulai menggunakan AI.
+Budi adalah pengelola usaha yang merasa cara kerja sekarang sudah jelas. Masalah operasional yang melatarbelakangi kasus adalah pertanyaan pelanggan yang berulang dan pesanan yang terkadang tercecer. Budi khawatir penggunaan teknologi baru akan mengganggu prosedur yang sudah berjalan, menyulitkan staf, atau tidak sebanding dengan biaya dan waktu penerapan.
 
-Dalam percakapan, saya mencoba menggali apakah proses yang berjalan saat ini sudah cukup jelas dan sesuai kebutuhan. Saya menyarankan agar perusahaan mempertimbangkan kondisi pasar dan pesaing, sekaligus melihat AI sebagai alat bantu untuk menangani pertanyaan yang berada di luar kemampuan atau pengetahuan staf pada saat tertentu.
+Tujuan komunikator adalah membantu Budi mengevaluasi kemungkinan penggunaan AI secara bertahap, tanpa memaksakan perubahan. Pendekatan yang muncul dalam percakapan meliputi menggali keberatan, membandingkan proses, menjelaskan AI sebagai alat bantu, simulasi pertanyaan pelanggan, pelatihan staf, dan pengukuran hasil.
 
-Saya juga membahas pentingnya memberikan konteks perusahaan kepada AI, memeriksa informasi produk, melatih staf, dan melakukan simulasi pertanyaan pelanggan. Untuk mengevaluasi manfaat solusi, saya mengusulkan pengamatan terhadap waktu respons, frekuensi pertanyaan berulang, dan akurasi jawaban. Saya juga mengusulkan evaluasi kemampuan staf dengan dan tanpa bantuan AI.
-
-Pendekatan yang ingin dikembangkan adalah perubahan secara bertahap, dengan pengujian terbatas dan pelatihan yang mempertimbangkan waktu serta kesiapan staf. Rencana tersebut masih perlu dibedakan dari implementasi yang benar-benar sudah dilakukan.
-
-| Unsur | Isi |
-|---|---|
-| Tujuan komunikasi/tindakan | Membantu Budi mempertimbangkan penggunaan AI secara bertahap berdasarkan kebutuhan, biaya, kesiapan staf, dan hasil pengujian. |
-| Keadaan awal | Budi diringkas sebagai pihak yang nyaman dengan proses saat ini dan khawatir terhadap biaya, waktu, serta adaptasi staf. |
-| Indikator keberhasilan | Ada masalah yang teridentifikasi, uji coba terbatas, pemeriksaan akurasi, serta perbandingan waktu respons dan frekuensi pertanyaan berulang. |
-| Batas dan pilihan target | Budi tidak dipaksa langsung mengubah seluruh proses. Keputusan perlu mempertimbangkan kebutuhan bisnis, sumber daya, dan kesiapan staf. |
-| Tenggat | Belum tercatat secara spesifik dalam bahan yang tersedia. |
+Rencana yang dibicarakan adalah melakukan simulasi, dengan Budi sebagai penanggung jawab. Indikator yang disebut mahasiswa adalah kecepatan respons dan apakah pelanggan mengulang pertanyaan. Untuk evaluasi yang lebih seimbang, akurasi jawaban juga perlu diperiksa. Belum ada pilot nyata, pengukuran aktual, durasi yang disepakati, atau data pembanding; seluruhnya masih berupa gagasan dalam simulasi.
 
 ## Profil awal komunikator
 
-Bagian ini membahas diri saya sebagai mahasiswa yang menjalankan simulasi konsultasi.
-
-| Unsur | Laporan/dugaan awal | Bukti/ID | Kepastian dan batas |
+| Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
 |---|---|---|---|
-| Persepsi/SWOT subjektif | Saya melihat AI sebagai peluang memperbaiki layanan, tetapi perubahan proses dapat menghadapi kendala biaya, waktu, dan adaptasi staf. | Ringkasan percakapan; ID belum tersedia. | Interpretasi berdasarkan ringkasan, bukan pengukuran objektif. |
-| Attitude | Saya berusaha menawarkan perubahan secara bertahap tanpa mengabaikan kekhawatiran pihak yang menjalankan proses. | Ringkasan pendekatan komunikasi. | Sikap yang dilaporkan; konsistensi perlu diperiksa melalui transkrip. |
-| Knowledge | Saya memahami perlunya menghubungkan solusi dengan proses kerja, kebutuhan pelanggan, akurasi informasi, dan kesiapan staf. | Ringkasan percakapan dan refleksi. | Pemahaman umum; belum membuktikan kemampuan implementasi teknis secara langsung. |
-| Skill | Saya mencoba menggali masalah, menawarkan simulasi, dan menyusun indikator evaluasi. Saya masih perlu memperbaiki kejelasan dan fokus jawaban. | Ringkasan refleksi diri. | Penilaian diri; perlu dibandingkan dengan pesan aktual. |
-| Preferensi/MBTI jika dilaporkan | Belum ada laporan preferensi MBTI diri yang dapat diverifikasi. | Tidak tersedia. | Tidak menyimpulkan tipe kepribadian dari percakapan. |
-| Peran, karakter, kultur/ko-kultur | Konteksnya adalah konsultasi perubahan proses kerja dalam perusahaan yang melibatkan staf dan layanan pelanggan. | Konteks kasus. | Tidak cukup bukti untuk menggeneralisasi karakter atau budaya individu. |
+| SWOT subjektif | Kekuatan: mampu menggali masalah. Kelemahan: jawaban cenderung berputar/berulang. Peluang: simulasi dapat membuat manfaat lebih konkret. Ancaman: terlalu cepat mengarahkan pada AI sebelum cukup memvalidasi kebutuhan. | U014, U015 | Laporan diri/interpretasi sementara |
+| Attitude | Mahasiswa menilai customer perlu dipahami dahulu dan tidak harus langsung mengikuti solusi teknologi. | U001, U014 | Sementara |
+| Knowledge | Mahasiswa menyatakan AI sebagai alat bantu; konteks perusahaan, kemampuan staf, dan kebijakan perlu dijelaskan agar jawaban lebih relevan. | U010 | Berdasarkan pernyataan mahasiswa |
+| Skill | Mampu melakukan dialog dan menyarankan simulasi/pelatihan, tetapi rencana awal masih umum dan belum menetapkan durasi atau pembanding operasional yang spesifik. | U006, U009, U016 | Interpretasi berdasarkan transkrip |
+| Preferensi/MBTI jika dilaporkan | Tidak ada MBTI mahasiswa yang dilaporkan pada sesi ini. | — | Tidak tersedia; tidak didiagnosis |
+| Karakter, peran, kultur/ko-kultur | Mahasiswa berperan sebagai konsultan; target sebagai customer/pengelola usaha. Norma yang relevan adalah menghargai tanggung jawab, transparansi, prosedur, dan pilihan customer. | Simulasi sepanjang sesi | Konteks kasus |
 
 ## Dugaan awal profil target dan rencana
 
-Informasi yang tersedia menggambarkan Budi sebagai pihak yang nyaman dengan proses saat ini dan khawatir terhadap biaya, waktu, serta adaptasi staf. Karena catatan dugaan awal sebelum profil lengkap tidak tersedia, tabel berikut merupakan rekonstruksi rencana analisis, bukan bukti bahwa semua tahap telah dilakukan dalam urutan tersebut.
+Sebelum profil target diungkapkan, mahasiswa tidak menyebut dugaan ASK secara eksplisit. Dari jawaban awal dan respons Budi, dugaan yang dapat ditarik secara hati-hati adalah Budi lebih nyaman dengan proses yang sudah dikenal, belum yakin pada manfaat AI, dan membutuhkan contoh konkret. Ini merupakan interpretasi dari dialog, bukan pengetahuan awal mahasiswa yang dinyatakan secara eksplisit.
 
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | Membantu Budi menilai apakah AI layak diuji pada proses layanan tertentu. | Sikap terbuka terhadap evaluasi, pengetahuan mengenai AI, dan keterampilan menilai hasil uji. | Mengklarifikasi proses kerja dan kekhawatiran Budi. | Kebutuhan dan kendala dapat dijelaskan. |
-| Attention | Perhatian diarahkan pada proses saat ini dan masalah layanan yang mungkin belum terselesaikan. | Memahami kondisi operasional. | Pertanyaan terbuka mengenai kendala dan kebutuhan. | Masalah yang ingin diperbaiki teridentifikasi. |
-| Interest | Menjelajahi kemungkinan manfaat AI tanpa mengabaikan risiko perubahan. | Pengetahuan mengenai batas AI dan biaya adaptasi. | Membandingkan proses saat ini dengan alternatif uji coba. | Ada alasan yang jelas untuk mempertimbangkan pengujian. |
-| Desire | Membantu Budi mempertimbangkan perubahan dengan risiko yang terkendali. | Sikap kritis dan keterampilan mengevaluasi alternatif. | Menawarkan simulasi serta uji coba terbatas. | Kriteria keputusan dan kebutuhan dukungan dirumuskan. |
-| Action | Merencanakan pengujian dan pelatihan secara bertahap. | Keterampilan menguji jawaban dan mengukur hasil. | Simulasi pelanggan, pelatihan staf, dan evaluasi indikator. | Rencana uji coba yang dapat diperiksa; implementasi nyata belum terverifikasi. |
+| Target | Membantu Budi mengevaluasi AI tanpa memaksakan adopsi | Kenali risiko, kebutuhan, dan kesiapan | Pertanyaan terbuka dan klarifikasi | Budi menjelaskan keberatan dan kebutuhan |
+| Attention | Awalnya mempertanyakan perlunya perubahan | A: akui bahwa prosedur lama terasa jelas | Pertanyaan tentang keyakinan dan risiko | Budi menyebut biaya/gangguan prosedur |
+| Interest | Mulai bertanya tentang AI dan cara membuktikan manfaat | K: AI sebagai alat bantu, bukan pengganti | Penjelasan terbatas dan simulasi | Budi mau mencoba contoh |
+| Desire | Bersedia mempertimbangkan simulasi | A/K: kaitkan dengan kebutuhan usaha dan batas AI | Uji coba kecil dan pelatihan | Budi mengusulkan/menyetujui langkah |
+| Action | Baru berupa rencana simulasi, belum pelaksanaan nyata | S: latihan bertahap dengan prosedur cadangan | Simulasi, evaluasi waktu, pengulangan pertanyaan, akurasi | Rencana awal dan indikator; data nyata belum ada |
 
 # C) Skrip Percakapan
 
-**Status: transkrip parsial.**
+**Sumber transkrip:** `Simulasi_Percakapan_KIPP_Sesi_1_sampai_3b(1).md`, bagian Sesi 3B. Percakapan ini merupakan simulasi komunikasi dengan AI sesuai skenario tugas; tokoh lawan bicara adalah karakter simulasi, bukan responden manusia nyata.
 
-Ringkasan percakapan tersedia, tetapi seluruh pesan asli dan ID setiap giliran belum tersedia. Bagian ini tidak menggunakan dialog rekaan sebagai transkrip.
+**Transkrip aktual, bukan dialog karangan.** U = pesan mahasiswa; AI = pesan simulator/fasilitator. Tahap ditandai sesuai alur sesi.
 
-## Ringkasan interaksi yang tersedia
+## Identifikasi dan rencana awal
 
-1. **Menggali proses kerja saat ini.** Saya mencoba menanyakan apakah Budi yakin proses yang selama ini digunakan sudah cukup jelas dan sesuai kebutuhan. Tujuannya adalah memahami kondisi saat ini sebelum menyarankan perubahan.
+**AI001 — Identifikasi/rencana awal:** Oke, kita lanjut ke Sesi 3b — Kasus 3: Menawarkan Solusi TI dan AI, sesi terakhir dari lima sesi UTS KIPP. Identitas tetap menggunakan data yang sudah kamu konfirmasi sebelumnya: Naufal Rasya, NIM 18225113, kelas K01, tanggal 15 Oktober 2026, dengan modalitas teks/chat. Gambaran kasus: kamu berperan sebagai konsultan yang menawarkan solusi teknologi kepada Budi (K3-02), seorang pengelola usaha yang menghadapi pertanyaan pelanggan berulang dan pesanan yang sering tercecer, sementara tenaga kerja terbatas. Tujuanmu bukan memaksa Budi menggunakan AI. Kamu perlu menggali masalahnya, memahami pertimbangannya, dan membantu menentukan apakah solusi teknologi memang sesuai. Jika cocok, arahkan percakapan menuju uji coba yang konkret dengan risiko, biaya, tanggung jawab, dan ukuran keberhasilan yang jelas. **Pertanyaan 1:** “Cara sekarang sudah jelas. Mengapa harus berubah?” Sebelum menanggapi Budi, ceritakan tujuan yang ingin kamu capai dan dugaan awalmu tentang alasan Budi mempertahankan cara kerjanya sekarang. Bagaimana kamu akan memulai percakapan dengannya?
 
-2. **Mempertimbangkan kebutuhan bisnis.** Saya menyarankan agar perusahaan memperhatikan kondisi pasar dan pesaing. Pembahasan ini digunakan untuk mempertimbangkan apakah proses yang berjalan masih memenuhi kebutuhan pelanggan.
+**U001 — Rencana/pertanyaan pembuka:** apakah kamu sudah yakin kalau cara skrg sudah jelas?
 
-3. **AI sebagai alat bantu.** Saya mengusulkan AI untuk membantu menjawab pertanyaan yang berada di luar pengetahuan staf pada saat tertentu, tanpa menjadikan AI sebagai pengganti seluruh peran staf.
+**AI002 — Simulasi awal:** Budi: “Menurut saya, cara sekarang sudah cukup jelas karena saya dan staf sudah terbiasa melakukannya. Memang terkadang ada pertanyaan pelanggan yang berulang dan pesanan yang terlewat, tetapi kami masih bisa mengatasinya. Saya khawatir kalau mengganti cara kerja sekarang, staf justru harus belajar dari awal dan pekerjaan menjadi lebih rumit. Mengapa saya harus mengambil risiko itu kalau cara sekarang masih bisa digunakan?”
 
-4. **Konteks dan validasi informasi.** Saya menekankan pentingnya memberikan konteks perusahaan kepada AI, memeriksa informasi produk, dan tidak menganggap semua jawaban AI benar secara otomatis.
+**U002 — Simulasi awal:** tapi apakah kamu memikirkan kalau cara baru bisa saja membuat semua jauh lebih efisien
 
-5. **Pelatihan dan simulasi.** Saya mengusulkan pelatihan staf, pertemuan, serta simulasi pertanyaan pelanggan. Indikator yang dibahas mencakup waktu respons, frekuensi pertanyaan berulang, dan akurasi jawaban.
+**AI003 — Simulasi awal:** Budi: “Memang ada kemungkinan cara baru bisa lebih efisien, tetapi saya belum yakin itu akan terjadi di usaha saya. Saya takut biaya penerapannya tidak sebanding dengan manfaatnya, dan staf saya malah kesulitan beradaptasi. Kalau menurut kamu cara baru lebih baik, bagaimana kita bisa membuktikannya tanpa langsung mengubah seluruh sistem yang sudah berjalan?”
 
-6. **Evaluasi bertahap.** Saya mengusulkan evaluasi kemampuan staf dengan dan tanpa bantuan AI serta pelaksanaan latihan secara bertahap sesuai waktu yang tersedia. Hasil pelaksanaan aktual belum terverifikasi dari ringkasan yang tersedia.
+**U003 — Simulasi awal:** kamu bisa analisis di pasar kamu, kamu bisa pelajari saingan"mu cara apa yang mereka pakai, apakah mereka lebih efisien dari perusahaanmu
 
-**Catatan:** Tempelkan seluruh pesan mahasiswa dan AI dari riwayat sesi asli di bagian ini. Nomor U001, AI001, dan seterusnya harus mengikuti urutan pesan aktual. Ringkasan di atas bukan pengganti transkrip lengkap.
+**AI004 — Simulasi awal:** Budi: “Ide membandingkan usaha saya dengan pesaing memang menarik. Saya bisa mempelajari bagaimana mereka menangani pelanggan dan mengelola pesanan, lalu melihat apakah ada cara yang lebih efisien. Namun, saya juga sadar bahwa cara yang berhasil di usaha lain belum tentu cocok untuk usaha saya. Bagaimana kalau kita mulai dengan mencari tahu proses mana yang paling sering menimbulkan masalah, lalu membandingkan beberapa pilihan sebelum memutuskan menggunakan AI?”
+
+**U004 — Simulasi awal:** nah kamu kebingungan kan disini kamu bisa tanya ai ketika pertanyaan di kepalamu sudah diluar batas kemampuan sama seperti di lapangan nanti ketika kamu menerima pertanyaan dari pelanggan diluar kemampuanmu kamu bisa tanya ai
+
+**AI005 — Simulasi awal:** Budi: “Sekarang saya mengerti maksudmu. AI bisa membantu ketika saya atau staf menghadapi pertanyaan yang belum bisa kami jawab sendiri. Namun, saya juga tidak ingin terlalu bergantung pada AI, apalagi kalau jawabannya salah atau tidak sesuai dengan kondisi usaha kami. Saya tertarik mencoba, tetapi bagaimana kita bisa memastikan AI benar-benar membantu tanpa menambah masalah baru?”
+
+**U005 — Simulasi awal:** ai adalah seabagai alat bantu bukan pengganti kamu atau staf kamu jadi kamu atau staf pelajari dlu materi" terkait perusahaanmu ketika memang pelanggan bertanya kamu bisa pakai ai sebagai alat bantu untuk solusi yang terpikirkan dan kamu di awal juga harus mencertikana perusahaanmu, dirimu, dan kondisi staf kamu supaya ai bisa memberikan jawaban yangh terkait dengan perusahaanmu
+
+**AI006 — Simulasi awal:** Budi: “Baik, sekarang saya lebih memahami cara menggunakannya. Saya dan staf perlu memahami materi perusahaan terlebih dahulu, lalu menggunakan AI untuk membantu mencari solusi ketika menghadapi pertanyaan yang sulit. Saya juga bisa memberikan konteks tentang usaha, kemampuan staf, dan kendala yang dihadapi agar jawabannya lebih relevan. Setelah itu, kami tetap harus memeriksa jawaban AI sebelum menggunakannya. Saya mulai tertarik mencoba, tetapi saya ingin tahu bagaimana kita bisa melakukan uji coba kecil tanpa mengganggu pekerjaan sehari-hari.”
+
+**U006 — Simulasi awal:** coba kita menjalankan uji coba kali ini anggap[ saya pelanggan dan saya bertanya lalu apa yang akan kamu lakukan
+
+**AI007 — Simulasi awal:** Budi: “Baik, saya bersedia mencoba simulasi itu. Anggap saja kamu pelanggan saya. Saya akan mencoba menjawab pertanyaanmu berdasarkan pengetahuan saya terlebih dahulu, dan kalau ada yang belum saya pahami, saya akan mencari bantuan AI lalu memeriksa jawabannya sebelum merespons. Silakan ajukan pertanyaan sebagai pelanggan.”
+
+**U007 — Simulasi pelanggan:** saya bertanya mengenai produkmu yang tidak kamu ketahui bagaimana responmu
+
+**AI008 — Simulasi awal:** Budi: “Kalau pelanggan menanyakan sesuatu tentang produk yang belum saya ketahui, saya tidak akan langsung mengarang jawaban. Saya akan memberi tahu pelanggan bahwa saya perlu memeriksa informasinya terlebih dahulu. Setelah itu, saya akan melihat materi atau dokumentasi perusahaan dan bertanya kepada AI dengan memberikan konteks produk yang relevan. Saya akan memeriksa kembali hasilnya dengan sumber perusahaan sebelum menjawab pelanggan. Kalau masih belum yakin, saya akan meminta bantuan rekan atau orang yang lebih memahami produk tersebut. Dengan cara ini, pelanggan tetap mendapat respons yang jujur, sementara saya juga belajar agar bisa menjawab pertanyaan serupa secara mandiri di kemudian hari.”
+
+**AI009 — Evaluasi awal:** Pertanyaan 8 — Evaluasi pendekatanmu. Menurutmu, apa yang sudah baik dari cara Budi menangani pertanyaan yang tidak ia ketahui, dan apa yang masih perlu diperbaiki agar pendekatan ini benar-benar bisa diterapkan di usaha nyata?
+
+**U008 — Evaluasi awal:** menurut saya sudah baik karena dia tidak menjawab dengan sok tahu dan mencari kebenarannya dan kedepannya budi bisa lebih belajar lagi tentang produknya supaya ketika maslaah serupa ada maka budi bahkan bisa menjelaskannya sendiri
+
+**AI010 — Simulasi awal:** Budi: “Saya mulai paham bahwa staf perlu belajar dan AI dapat membantu mencari solusi ketika ada pertanyaan sulit.” Lalu fasilitator menyampaikan: “Kamu melihat dua hal penting: Budi tidak sok tahu dan perlu terus mempelajari produk. Budi juga sebaiknya mencatat pertanyaan yang belum bisa dijawab beserta jawaban yang sudah diverifikasi.” **Pertanyaan 9:** Budi khawatir pelatihan memakan waktu dan mengganggu pekerjaan utama. Bagaimana cara menerapkannya secara bertahap?
+
+**U009 — Simulasi awal:** disitu kamu bisa berikan waktu untuk meeting dan menjelaskan ke mereka tahap pembelajran tanpa terlalu lama karena yang terpenting adalah simulasi jadi setelah pembelajran kasih simulasi
+
+**AI011 — Simulasi awal:** Budi: “Ide meeting singkat lalu langsung praktik simulasi sepertinya cocok untuk usaha saya. Jadi, staf tidak perlu terlalu lama meninggalkan pekerjaan utama, tetapi tetap punya kesempatan memahami dan mencoba penggunaan AI. Saya bisa mulai dengan menjelaskan dasar-dasarnya, memberikan contoh pertanyaan pelanggan, lalu meminta staf berlatih menjawab dan memeriksa hasil AI. Setelah itu, saya akan mengevaluasi bagian mana yang masih sulit bagi mereka. Saya mulai merasa perubahan ini bisa dilakukan secara bertahap. Namun, saya masih ingin memastikan satu hal: bagaimana kita tahu bahwa pelatihan dan penggunaan AI ini benar-benar membuat pekerjaan lebih efisien, bukan hanya membuat staf merasa lebih sibuk?”
+
+**U010 — Simulasi awal:** untuk mengukur tingkatnya saat simulasi kamu lihat apakah staf kamu sudah bisa menjawab langsung kalau memang pakai ai apakah dia jawabnya lama atau ceoat
+
+**AI012 — Evaluasi awal:** Budi: “Berarti saat simulasi, saya bisa mengamati apakah staf mampu menjawab pertanyaan yang sudah mereka kuasai secara langsung, serta berapa lama waktu yang mereka perlukan ketika harus meminta bantuan AI. Saya juga perlu memastikan jawaban mereka benar dan sesuai dengan kebijakan perusahaan, bukan hanya cepat. Dengan begitu, kita bisa membandingkan kemampuan dan waktu respons sebelum dan sesudah pelatihan.” Fasilitator menambahkan bahwa indikator lain yang relevan adalah ketepatan jawaban dan jumlah pertanyaan pelanggan yang harus diulang. **Pertanyaan 11:** Pesan atau pendekatan apa darimu yang paling membantu atau menghambat rasa percaya Budi? Apa bukti responsnya?
+
+**U011 — Evaluasi awal:** saat saya bilang ke budi saat dia coba tanya ai seperti dia jadi staf yang pakai ai untuk menjawab pertanyaan disitu ia mulai terbuka dan tertarik
+
+## Pengungkapan profil
+
+**AI013 — Pengungkapan profil:** “Aku catat. Menurutmu, pendekatan yang paling membantu adalah mengajak Budi mengalami simulasi secara langsung, bukan hanya menjelaskan manfaat AI secara teori. Bukti yang mendukung penilaianmu adalah Budi mulai bersedia mencoba menjawab pertanyaan pelanggan, mempertimbangkan pelatihan staf, dan membahas indikator keberhasilan uji coba. Itu menunjukkan keterbukaan yang meningkat, meskipun belum membuktikan bahwa Budi sudah siap menerapkan AI di usaha nyata.” Profil Budi (K3-02) kemudian dibuka sesuai tahapan tugas:
+- **Attitude:** nyaman dengan cara kerja yang sudah ada dan khawatir perubahan mengganggu pekerjaan.
+- **Knowledge:** belum yakin apakah AI benar-benar bermanfaat dan sebanding dengan biaya atau usaha penerapan.
+- **Skill:** memerlukan contoh praktis dan uji coba untuk menilai penggunaan AI dalam pekerjaan sehari-hari.
+- **Kebutuhan:** bukti manfaat yang bisa diamati, perubahan bertahap, dan pelatihan yang tidak mengganggu operasional.
+
+## Uji ulang
+
+**AI014 — Uji ulang:** Budi: “Saya sudah mencoba simulasi menjawab pertanyaan pelanggan dengan bantuan AI. Hasilnya cukup menarik, tetapi saya masih belum yakin apakah cara ini benar-benar menghemat waktu. Saya juga khawatir staf akan terlalu bergantung pada AI. Bagaimana kita bisa menguji manfaatnya secara adil sebelum memutuskan untuk menerapkannya?”
+
+**U012 — Uji ulang:** supaya staf kamu tidak bergantung ai coba saat pembelajranh kamu berikan ujian
+
+**AI015 — Uji ulang:** Budi: “Ide ujian saat pelatihan cukup bagus. Saya bisa menguji staf dengan pertanyaan tentang produk dan kebijakan perusahaan tanpa bantuan AI, lalu memberikan simulasi lain yang memperbolehkan mereka menggunakan AI. Dari situ, saya bisa melihat apakah mereka memahami materi secara mandiri dan apakah AI membantu mereka menjawab lebih cepat tanpa mengurangi ketepatan. Saya juga ingin membandingkan hasilnya dengan cara kerja kami sebelumnya sebelum memutuskan apakah uji coba akan dilanjutkan.”
+
+**AI016 — Evaluasi ASK:** Pertanyaan 14 — Berdasarkan percakapan awal dan uji ulang, bagaimana kamu menilai perkembangan Budi dalam tiga aspek ASK: Attitude, Knowledge, dan Skill? Sebutkan satu hal dari pendekatanmu yang ingin dipertahankan dan satu hal yang ingin diperbaiki.
+
+**U013 — Evaluasi ASK:** A: ya mulai terbuka dan malah sangat tertarik
+K: tebtang ai sebagai alat bantu bukan sebagai pengganti
+S: ia perlu belajar karena sebelumnya belum pernah pakai ai
+
+**AI017 — Evaluasi ASK:** Fasilitator mencatat bahwa Budi mulai terbuka dan tertarik mencoba, memahami AI sebagai alat bantu, tetapi masih perlu belajar dan berlatih. Fasilitator juga mengingatkan bahwa ketertarikan belum membuktikan kemahiran atau peningkatan efisiensi. **Pertanyaan 15:** Apa kelemahan pendekatanmu saat berbicara dengan Budi? Apakah kamu merasa terlalu cepat mengarahkan Budi ke AI, atau pendekatanmu sudah cukup baik?
+
+**U014 — Evaluasi/refleksi:** seperti biasa kelebihan saya adalah saya bisa menggali maslaahnya dengan pendekatan saya dna kelemahan saya adalah saya adalah jawaban saya berputar" saja
+
+## Perencanaan, refleksi dan konfirmasi
+
+**AI018 — Perencanaan:** Fasilitator mencatat bahwa mahasiswa mampu menggali masalah customer, tetapi jawaban terkadang berputar dan berulang. Pola yang disarankan untuk perbaikan adalah masalah → solusi → langkah pertama → ukuran keberhasilan. **Pertanyaan 16:** Bagaimana rencana uji coba yang masuk akal? Tentukan masalah yang diuji, durasi atau tahapan, penanggung jawab, dan indikator keberhasilan.
+
+**U015 — Perencanaan:** buar simulasi, yang bertanggung jawab adalah budi sendiri indikatornya pelanggan mengukang pertanyaan dan seberapa cepat pertanyaan itu terjawab
+
+**AI019 — Uji rencana:** Budi menyatakan setuju melakukan simulasi, dengan Budi sebagai penanggung jawab, dan mengukur kecepatan respons serta pengulangan pertanyaan. Fasilitator menambahkan bahwa ketepatan jawaban perlu diperiksa juga. **Pertanyaan 17:** Budi khawatir simulasi tidak mencerminkan situasi nyata dan staf tetap kesulitan. Bagaimana kamu akan menjawab agar kesiapan staf bisa diuji bertahap tanpa langsung mengubah seluruh operasional?
+
+**U016 — Perencanaan:** pakai dlu operasional yang biasa di waktu senggang adakan meeting lalu jadwalkan pembelajran dengan kesusuain kalian'
+
+**AI020 — Simulasi/perencanaan:** Budi menyatakan akan tetap memakai operasional yang biasa sambil menjadwalkan pelatihan di waktu senggang, mengadakan meeting singkat untuk mencari waktu yang cocok, dan melakukan pembelajaran serta simulasi bertahap. **Pertanyaan 18:** Pesan atau tindakan apa yang paling membantu membangun kepercayaan Budi? Adakah bagian pendekatanmu yang mungkin membuat Budi merasa terlalu diarahkan?
+
+**U017 — Refleksi relasional:** saat awal saya menyarankan pakai ai disitu ia mulai bertanya" ai lalu secara bertahapo mulai tertarik
+
+**AI021 — Konfirmasi refleksi:** Fasilitator mencatat bahwa saran awal tentang AI diikuti pertanyaan dan ketertarikan Budi yang bertahap, tetapi itu belum membuktikan bahwa ia sepenuhnya percaya atau siap menerapkan AI. Ringkasan hasil sesi:
+- Tujuan: membantu Budi mempertimbangkan penggunaan AI tanpa langsung mengubah seluruh operasional.
+- Pendekatan: menggali keraguan, melakukan simulasi pertanyaan pelanggan, dan menyarankan pelatihan bertahap.
+- Kekuatan: mampu menggali masalah customer dan mendorongnya mempertimbangkan pendekatan baru.
+- Perbaikan: jawaban kadang berputar/berulang; solusi perlu lebih konkret, terukur, dan tidak terlalu cepat mengarah pada AI.
+- ASK: sikap Budi mulai terbuka; ia memahami AI sebagai alat bantu; ia masih memerlukan pembelajaran dan latihan.
+- Rencana uji coba: Budi bertanggung jawab atas simulasi; indikatornya waktu respons, pertanyaan yang diulang, dan ketepatan jawaban.
+Fasilitator bertanya apakah ringkasan sesuai dan meminta konfirmasi.
+
+**U018 — Konfirmasi:** konfirm
 
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
-| Unsur | Awal | Akhir | Bukti/ID | Jenis bukti dan batas |
+Tujuan sesi tercapai sebagian pada tingkat simulasi: Budi bergerak dari mempertanyakan perlunya perubahan menuju kesediaan membicarakan simulasi dan pelatihan. Tidak ada bukti penerapan AI di usaha nyata atau hasil pengukuran operasional. Persetujuan yang ditampilkan merupakan respons tokoh fiktif dalam simulasi, bukan komitmen orang nyata.
+
+| Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Persepsi/kesimpulan SWOT | Budi diringkas nyaman dengan proses saat ini dan khawatir terhadap biaya, waktu, serta adaptasi staf. | Pembahasan diarahkan pada uji coba bertahap, pelatihan, dan pengukuran hasil. | Ringkasan percakapan; ID belum tersedia. | Perluasan pilihan yang dibahas; belum membuktikan bahwa Budi menyetujui atau menerapkan perubahan. |
-| Attitude | Perubahan perlu mempertimbangkan kekhawatiran terhadap proses dan kesiapan staf. | Saya menekankan pengujian bertahap dan evaluasi sebelum penerapan lebih luas. | Ringkasan pendekatan komunikasi. | Sikap yang dirumuskan; penerapan nyata belum terverifikasi. |
-| Knowledge | Perlu memahami manfaat dan kendala sebelum memilih solusi. | Pembahasan mencakup konteks AI, akurasi, pelatihan, serta indikator evaluasi. | Ringkasan percakapan. | Pengetahuan yang dibahas; pemahaman teknis belum diuji secara formal. |
-| Skill/kesiapan | Saya perlu menggali kebutuhan dan kekhawatiran sebelum menawarkan solusi. | Saya mengusulkan simulasi dan pengukuran hasil. | Ringkasan percakapan dan refleksi. | Usulan rencana; keterampilan implementasi dan hasil uji belum terverifikasi. |
+| Kesimpulan SWOT | Budi memandang proses lama sudah jelas dan perubahan berisiko | Budi mempertimbangkan simulasi dan pelatihan bertahap | AI002, AI006, AI011, AI020 | Perubahan dialog simulasi; bukan keputusan bisnis nyata |
+| Attitude | Hati-hati terhadap perubahan dan khawatir mengganggu operasional | Lebih terbuka membicarakan percobaan terbatas | AI003, AI006, AI014, AI020 | Perkiraan status tokoh dari respons, bukan ukuran psikologis |
+| Knowledge | Belum yakin manfaat AI dan risiko ketergantungan | Dalam dialog, AI dipahami sebagai alat bantu yang perlu diverifikasi | U005, AI006, U013 | Pemahaman yang dinyatakan mahasiswa dan respons simulasi; belum diuji pada situasi nyata |
+| Skill | Membutuhkan contoh praktis dan panduan | Uji ulang menghasilkan gagasan tes tanpa AI dan dengan AI; keterampilan nyata belum didemonstrasikan oleh staf | U012, AI015 | Rencana latihan, bukan bukti peningkatan kemampuan nyata |
 
-## Evaluasi stimulus-respons dan diagnosis profil
+## Evaluasi stimulus–respons dan diagnosis profil
 
-| Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons target | Perubahan ASK/SWOT | Adaptasi |
+| Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| Proses kerja saat ini | Ringkasan tersedia; ID belum tersedia. | Menanyakan apakah proses saat ini sudah cukup jelas. | Budi diringkas nyaman dengan proses yang sudah biasa digunakan. | Mengarahkan pembahasan pada kondisi awal sebelum perubahan. | Tanyakan masalah yang masih muncul, bukan mengasumsikan proses lama pasti buruk. |
-| Kekhawatiran perubahan | Ringkasan profil menyebut biaya, waktu, dan adaptasi staf sebagai kekhawatiran. | Menawarkan pertimbangan penggunaan AI dan evaluasi kondisi bisnis. | Respons verbatim belum tersedia. | Mengidentifikasi kendala yang perlu dipertimbangkan sebelum penerapan. | Hubungkan setiap kekhawatiran dengan langkah mitigasi yang konkret. |
-| AI dan akurasi | Ringkasan tersedia; ID belum tersedia. | Menyarankan konteks perusahaan, pemeriksaan informasi produk, dan penggunaan AI sebagai alat bantu. | Hasil penerimaan atau pengujian belum tersedia. | Menekankan kebutuhan validasi dan batas penggunaan AI. | Siapkan pertanyaan uji dan sumber informasi perusahaan yang dapat dijadikan pembanding. |
-| Pelatihan dan pengukuran | Ringkasan tersedia; ID belum tersedia. | Mengusulkan pelatihan, simulasi, dan indikator evaluasi. | Hasil pelaksanaan belum terverifikasi. | Mengarahkan perubahan menuju eksperimen yang dapat dievaluasi. | Mulai dari lingkup kecil dan bandingkan hasil dengan kondisi awal. |
-
-Profil Budi merupakan konteks tokoh simulasi. Saya tidak menetapkan tipe MBTI atau karakter permanennya hanya dari kenyamanan terhadap proses lama atau kekhawatiran mengenai perubahan. Jika dugaan awal sebelum profil lengkap tidak terdokumentasi, keterbatasan tersebut perlu dipertahankan.
+| Awal: U001–U003 | Budi berhati-hati; mengangkat biaya, adaptasi dan gangguan proses | Pertanyaan tentang keyakinan pada cara lama; menantang kemungkinan efisiensi cara baru | Budi menyatakan khawatir biaya dan adaptasi staf | Kebutuhan pembuktian mulai muncul | Pertanyaan terbuka bisa diperdalam dengan meminta contoh proses yang paling sering bermasalah sebelum menyarankan teknologi |
+| Analisis pasar: U003–U004 | Budi tertarik membandingkan tetapi mengingatkan bahwa pesaing tidak selalu sebanding | Menyarankan analisis pesaing | Budi menerima ide perbandingan dan meminta proses bermasalah dipetakan | Interest muncul secara terbatas | Tambahkan baseline internal agar keputusan tidak hanya berdasarkan pesaing |
+| AI sebagai alat bantu: U004–U006 | Budi tetap waspada pada ketepatan dan ketergantungan | Menjelaskan AI sebagai alat bantu dan pentingnya konteks perusahaan/staf | Budi menyatakan mulai memahami dan meminta uji coba kecil | Knowledge dalam dialog mulai berkembang | Tambahkan batas data sensitif, verifikasi sumber, dan aturan eskalasi |
+| Simulasi pelanggan: U006–U008 | Budi mencoba menjelaskan cara menangani pertanyaan yang belum diketahui | Mengajak roleplay pertanyaan produk yang tidak diketahui | Budi tidak ingin mengarang, ingin memeriksa dokumentasi, memverifikasi jawaban AI, dan meminta bantuan bila perlu | Kesiapan prosedural tampak dalam jawaban simulasi | Ini episode yang paling konkret; bisa dibuat daftar cek verifikasi yang sederhana |
+| Pelatihan dan metrik: U009–U010 | Budi ingin menghindari gangguan operasional | Meeting singkat, pelatihan dan simulasi; pengukuran kecepatan | Budi setuju dengan pembelajaran singkat dan praktik | Action masih berupa rencana | Tambahkan akurasi dan pengulangan pertanyaan sebagai ukuran, serta bandingkan dengan baseline |
+| Uji ulang: U012–U013 | Kekhawatiran tentang ketergantungan AI masih ada | Menyarankan ujian saat pelatihan | Budi mengusulkan pengujian tanpa AI dan dengan AI | Knowledge tentang batas AI tampak lebih eksplisit; skill nyata belum diuji | Susun skenario uji yang setara dan kriteria penilaian yang konsisten |
+| Refleksi: U014–U017 | Mahasiswa mengenali kelemahan jawabannya dan manfaat menggali kebutuhan | Refleksi atas jawaban yang berputar; rencana uji coba dan pelatihan di waktu senggang | Mahasiswa mengakui jawaban berulang, menetapkan Budi sebagai penanggung jawab, dan menyebut indikator | Refleksi cukup spesifik; action masih belum lengkap soal durasi dan pembanding | Ringkas jawaban dengan masalah → langkah → pemilik → waktu → indikator |
 
 ## Pengaruh pesan personal dan kualitas relasi
 
-| Episode/ID | Pesan personal/bantuan konkret | Respons teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
+| Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| Pembahasan proses saat ini | Mengajak Budi meninjau proses yang sudah digunakan. | Respons spesifik belum tersedia dalam ringkasan. | Belum cukup bukti untuk menilai perubahan keterbukaan. | Pertanyaan dapat membantu memahami kondisi awal, tetapi tidak membuktikan bahwa proses lama bermasalah. |
-| Kekhawatiran perubahan | Mengusulkan pendekatan bertahap dan mempertimbangkan biaya serta kesiapan staf. | Respons akhir Budi belum tersedia secara lengkap. | Belum dapat disimpulkan apakah kekhawatiran berkurang. | Mengakui kendala dapat membuat usulan lebih relevan, tetapi penerimaan solusi harus dikonfirmasi. |
-| Pelatihan dan simulasi | Mengusulkan latihan dan evaluasi untuk mendukung adaptasi staf. | Pelaksanaan dan respons staf belum terverifikasi. | Dampak terhadap rasa aman staf belum diamati. | Dukungan perlu dievaluasi melalui kesiapan staf dan hasil pengujian, bukan diasumsikan dari rencana. |
+| U004–AI005 | Menormalisasi bertanya kepada AI ketika pertanyaan melampaui kemampuan, berdasarkan konteks usaha | Budi menyebut bahwa AI dapat membantu, tetapi mengkhawatirkan ketergantungan dan kesalahan | Keterbukaan sedang dalam simulasi: Budi mengungkapkan keberatan tambahan | Pesan mengakui batas kemampuan, tetapi tidak otomatis menghilangkan kekhawatiran |
+| U006–AI008 | Mengajak Budi mencoba sebagai staf yang menghadapi pertanyaan produk | Budi memerankan prosedur yang jujur dan verifikasi sebelum menjawab | Keterlibatan meningkat: Budi menjalani contoh konkret | Bukti menunjukkan partisipasi dalam simulasi, bukan rasa percaya batin atau kemampuan nyata |
+| U011–AI013 | Mahasiswa mengidentifikasi simulasi langsung sebagai pemicu keterbukaan | Budi dalam simulasi telah meminta uji coba dan membahas pelatihan | Keterbukaan diperkirakan meningkat dari rendah ke sedang; tidak ada skala psikometri | Penilaian didasarkan pada perubahan isi dialog, bukan pengukuran psikologis |
+| U017–AI021 | Mahasiswa melihat ketertarikan Budi tumbuh bertahap setelah saran AI | Ringkasan sesi diterima dengan konfirmasi | Persetujuan terhadap ringkasan tidak sama dengan bukti komitmen atau kepercayaan mendalam | Relasi profesional dijaga melalui transparansi dan pilihan; belum ada hubungan jangka panjang yang teramati |
 
-Saya belajar bahwa menawarkan teknologi bukan hanya menjelaskan manfaatnya. Saya juga perlu memahami mengapa seseorang mempertahankan proses lama, mengakui kendala yang dirasakan, dan memberikan pilihan yang dapat diuji tanpa memaksa perubahan sekaligus.
+Respons relasional awal Budi bersifat berhati-hati dan prosedural. Selama dialog, ia makin bersedia mengajukan pertanyaan dan membicarakan percobaan terbatas. Tidak ada pernyataan personal eksplisit dari mahasiswa yang mengubah relasi; bentuk kepedulian yang tampak terutama berupa menawarkan bantuan, simulasi, pelatihan, dan perhatian pada keterbatasan waktu staf. Status relasional ini adalah interpretasi simulator, bukan hasil pengukuran psikologis.
 
 ## Uji ulang dan pembelajaran
 
-| Unsur | Bukti/uraian |
-|---|---|
-| Kendala baru atau peristiwa sejenis | Ringkasan menunjukkan kekhawatiran mengenai biaya, waktu, dan adaptasi staf. Detail peristiwa uji ulang aktual belum tersedia. |
-| Respons awal dibanding uji ulang | Belum dapat dibandingkan secara sahih karena transkrip lengkap dan hasil uji ulang belum tersedia. |
-| Revisi rencana/dukungan | Mengusulkan uji coba pada lingkup kecil, pelatihan bertahap, pemeriksaan akurasi, dan evaluasi sebelum penerapan lebih luas. |
-| Indikator perbaikan | Waktu respons, frekuensi pertanyaan berulang, akurasi jawaban, dan kemampuan staf menangani pertanyaan dengan serta tanpa bantuan AI. |
-| Transfer dan keterbatasan | Pendekatan dapat dipertimbangkan untuk proses kerja lain, tetapi manfaat aktual dan transfer keterampilan belum terverifikasi. |
+Uji ulang mengangkat kendala baru yang terkait dengan keterampilan: Budi khawatir staf terlalu bergantung pada AI dan simulasi mungkin tidak sama dengan kondisi pelanggan nyata. Mahasiswa menyarankan ujian saat pelatihan (U012). Respons simulasi kemudian mengembangkan ide untuk menguji staf tanpa AI dan dengan AI, lalu membandingkan waktu serta ketepatan jawaban (AI015). Ini merupakan adaptasi yang relevan terhadap kekhawatiran baru.
 
-Evaluasi perlu membandingkan kondisi awal dan hasil uji secara adil. Jika waktu respons menurun tetapi akurasi ikut menurun, hasil tersebut tidak dapat langsung dianggap sebagai keberhasilan. Demikian pula, hasil simulasi tidak otomatis membuktikan keberhasilan penerapan dalam operasi nyata.
+Belum ada demonstrasi nyata oleh staf, hasil ujian, atau pengukuran efisiensi. Maka, uji ulang menunjukkan perkembangan rencana dan pemahaman dalam dialog, bukan peningkatan skill yang telah terbukti. Rencana masih perlu menentukan durasi, contoh pertanyaan yang setara, baseline cara lama, pemilik tiap tugas, aturan penggunaan data, prosedur cadangan, serta ambang keberhasilan.
 
 ## Penilaian enam dimensi
 
-| Dimensi | Skor 1-4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
-|---|---|---|---|
-| Tujuan dan konteks | BT | Ringkasan kasus; ID belum tersedia. | Tujuan umum diketahui, tetapi kebutuhan awal perlu dicocokkan dengan transkrip lengkap. |
-| Persepsi dan validasi profil/status | BT | Ringkasan proses kerja dan kekhawatiran Budi. | Ada upaya mempertimbangkan konteks, tetapi proses validasi lengkap belum dapat dinilai. |
-| Pemilihan dan urutan repertoar | BT | Ringkasan pembahasan AI, pelatihan, dan evaluasi. | Strategi diketahui secara umum; urutan pesan aktual perlu diperiksa. |
-| Eksekusi jelas, peduli dan konsisten | BT | Ringkasan pendekatan komunikasi. | Bukti verbatim diperlukan untuk menilai kejelasan dan konsistensi pelaksanaan. |
-| Evaluasi dan adaptasi | BT | Ringkasan indikator dan rencana uji coba. | Rencana evaluasi tersedia, tetapi hasil pelaksanaan belum terverifikasi. |
-| Refleksi dan lesson learned | BT | Ringkasan refleksi mahasiswa. | Refleksi tersedia, tetapi perlu dicocokkan dengan transkrip dan indikator resmi. |
+Penilaian ini mengikuti enam dimensi rubrik dosen yang berbobot sama: tujuan/konteks; persepsi/validasi; pemilihan dan urutan repertoar; eksekusi pesan; evaluasi/adaptasi; serta refleksi/lesson learned. Skala resmi adalah 0–4 atau BT. Angka di bawah merupakan usulan analisis untuk ditinjau dosen, bukan penetapan nilai resmi.
 
-**Nilai sesi:** Belum dihitung. BT berarti belum dapat ditetapkan, bukan nol. Rumus `jumlah enam skor / 24 x 100` hanya digunakan jika seluruh skor sah tersedia. Penilaian diri, usulan AI, dan nilai resmi dosen harus dibedakan.
+
+| Dimensi | Skor 0–4/BT | ID dan kutipan bukti | Alasan |
+|---|---:|---|---|
+| Tujuan dan konteks | 3 | U001, U003, U006 | Mahasiswa mengangkat efisiensi, analisis pesaing dan simulasi; penggalian proses spesifik serta biaya/manfaat masih terbatas. |
+| Persepsi dan validasi profil/status | 2 | U001–U005, U011 | Mahasiswa mengenali keraguan dan kemudian merefleksikan keterbukaan Budi, tetapi awalnya lebih banyak menyarankan solusi daripada memvalidasi kebutuhan secara mendalam. |
+| Pemilihan dan urutan repertoar | 3 | U004–U010, U012, U016 | Simulasi, pelatihan, dan ujian merupakan langkah relevan dan bertahap; rencana belum menetapkan durasi dan baseline yang spesifik. |
+| Eksekusi jelas, peduli dan konsisten | 2 | U002, U004, U005 | Gagasan utama dapat dipahami, tetapi beberapa jawaban mengarahkan Budi pada AI dengan cepat dan tidak selalu memuat detail implementasi serta pilihan alternatif. |
+| Evaluasi dan adaptasi | 3 | U008, U010–U013, U015–U016 | Mahasiswa memberi indikator waktu/pengulangan, mengusulkan ujian untuk mengurangi ketergantungan, dan menyesuaikan rencana; akurasi ditambahkan oleh fasilitator dan belum ada protokol ukur lengkap. |
+| Refleksi dan lesson learned | 3 | U011, U013–U017 | Mahasiswa menyebut simulasi sebagai stimulus yang membantu, mengenali kecenderungan jawaban berputar, serta menjelaskan perkembangan ASK. |
+
+**Usulan skor AI:** 16/24 × 100 = **66,67/100**. Ini hanya usulan untuk moderasi dosen, bukan nilai resmi. Hasil tujuan sesi (Budi mempertimbangkan simulasi) dipisahkan dari nilai proses komunikasi. Pada snapshot dosen 17 Desember 2026, nilai makalah sudah 100 tetapi kelima sesi demonstrasi masih BT; nilai administratif UTS tetap BT sampai sesi-sesi tersebut dinilai dosen.
+
+**Status bukti percakapan:** Bukti yang dianalisis adalah percakapan mahasiswa dengan simulator AI dalam skenario tugas. Karena itu, yang dinilai adalah demonstrasi pilihan kata, urutan respons, klarifikasi, penanganan keberatan, evaluasi, dan refleksi mahasiswa selama simulasi. Respons tokoh AI tidak diposisikan sebagai kesaksian orang nyata atau bukti hasil implementasi di dunia nyata.
+
+## Pemetaan bukti terhadap CPMK dosen
+
+**Pemetaan:** CPMK 4 — demonstrasi komunikasi publik/profesional, sub-CPMK 4.1.
+
+Tabel berikut menghubungkan tindakan yang benar-benar tercatat dalam bagian C dengan enam dimensi rubrik. ID merujuk pada giliran percakapan yang sudah ada; isi dialog tidak ditulis ulang pada bagian ini.
+
+| Dimensi rubrik | ID bukti | Analisis bukti |
+|---|---|---|
+| Tujuan/konteks | U001, U003, U006 | Membahas efisiensi, analisis pesaing, dan simulasi tanpa memaksa perubahan operasional. |
+| Persepsi/validasi | U001–U005, U011 | Mengenali keraguan biaya, gangguan prosedur, dan kesiapan staf, tetapi perlu lebih banyak klarifikasi sebelum mengarahkan pada AI. |
+| Pemilihan/urutan repertoar | U004–U010, U012, U016 | Memakai contoh, simulasi, pelatihan, dan pengujian bertahap sebagai urutan pendekatan. |
+| Eksekusi pesan | U002, U004–U005 | Menjelaskan AI sebagai alat bantu dan pentingnya konteks serta verifikasi; beberapa respons terlalu cepat mengarah pada AI. |
+| Evaluasi/adaptasi | U008, U010–U013, U015–U016 | Mengusulkan indikator waktu respons dan pertanyaan berulang, lalu menambahkan akurasi sebagai ukuran yang perlu diperiksa. |
+| Refleksi/lesson learned | U011, U013–U017 | Mengidentifikasi simulasi sebagai pendekatan yang membantu dan mengakui jawaban sendiri kadang berputar/berulang. |
+
+**Kesimpulan keterukuran:** Percakapan simulasi menunjukkan kemampuan menjawab keberatan, menjelaskan batas AI, mengusulkan simulasi, dan merumuskan tindak lanjut bertahap. Bukti tidak menunjukkan pilot usaha nyata atau perubahan perilaku pelanggan/staf.
+
+**Batas bukti yang harus dipertahankan:** Budi adalah tokoh simulasi. Rencana simulasi, pelatihan, dan metrik belum dijalankan. Jangan menyatakan efisiensi meningkat atau pelanggan lebih puas tanpa hasil pengukuran.
 
 ## Refleksi dan lesson learned mahasiswa
 
-- **Dugaan yang dikoreksi:** Penolakan atau keraguan terhadap perubahan tidak otomatis berarti seseorang tidak mau berkembang. Kekhawatiran mengenai biaya, waktu, dan adaptasi staf perlu dipahami sebelum solusi ditawarkan.
-- **Stimulus efektif/tidak efektif:** Mengusulkan uji coba bertahap dan indikator evaluasi membuat solusi lebih konkret. Namun, saya perlu menggali proses kerja dan kendala Budi lebih sistematis agar jawaban tidak berputar-putar atau terlalu cepat beralih ke solusi.
-- **Pertumbuhan PASK/ASK diri:** Saya menyadari pentingnya sikap terbuka terhadap kekhawatiran target, pengetahuan mengenai batas AI, dan keterampilan menyusun pengujian yang terukur. Peningkatan kemampuan implementasi belum dapat disimpulkan tanpa demonstrasi atau hasil uji.
-- **Relasi:** Mengakui kekhawatiran mengenai biaya dan adaptasi dapat membantu menjaga komunikasi tetap menghormati pihak yang menjalankan proses. Namun, saya belum memiliki bukti cukup untuk menyimpulkan bahwa kepercayaan atau penerimaan Budi benar-benar meningkat.
-- **Preferensi, peran, budaya:** Konteks perusahaan melibatkan proses kerja, staf, dan pelanggan. Saya perlu menghindari generalisasi bahwa semua orang yang nyaman dengan proses lama pasti menolak inovasi.
-- **Pelajaran untuk situasi berikutnya:** Saya akan mengklarifikasi proses saat ini, mengidentifikasi kendala, menyepakati indikator keberhasilan, menawarkan uji coba kecil, dan mengevaluasi hasil sebelum merekomendasikan perubahan yang lebih luas.
+Mahasiswa menyatakan kelebihan dirinya adalah mampu menggali masalah customer dengan pendekatannya sendiri (U014). Kelemahannya adalah jawaban cenderung berputar-putar atau berulang (U014). Ia juga menilai bahwa saran awal untuk mencoba AI diikuti pertanyaan dan ketertarikan Budi secara bertahap (U017).
+
+Pelajaran yang ditarik dari transkrip: pertanyaan terbuka dan simulasi praktis dapat membantu customer mengeksplorasi pilihan, tetapi saran AI tidak sebaiknya diberikan sebelum kebutuhan dan risiko dipahami secara memadai. Untuk membuat jawaban lebih ringkas dan konkret, mahasiswa dapat menggunakan urutan: masalah yang dipilih → langkah pertama → penanggung jawab → waktu → indikator keberhasilan. Pengukuran harus memeriksa ketepatan, bukan hanya kecepatan, dan AI perlu digunakan dengan verifikasi manusia.
 
 ## Tindak lanjut dan batas bukti
 
-| Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
-|---|---|---|---|---|---|
-| Memetakan proses layanan saat ini | Budi/perusahaan | Sebelum uji coba | Alur kerja dan catatan pertanyaan pelanggan | Kendala dan kebutuhan dapat dijelaskan | Usulan |
-| Menentukan lingkup uji coba | Budi/perusahaan | Setelah kebutuhan teridentifikasi | Daftar tugas yang sesuai untuk AI | Ruang lingkup, batas, dan tanggung jawab jelas | Usulan |
-| Menyiapkan skenario pertanyaan pelanggan | Tim terkait | Sebelum simulasi | Informasi produk dan kebijakan perusahaan | Skenario relevan dengan kebutuhan layanan | Usulan |
-| Melakukan simulasi dan memeriksa akurasi | Staf yang ditunjuk | Selama uji coba | Sumber informasi resmi | Jawaban AI dapat dibandingkan dengan informasi yang benar | Usulan |
-| Melatih staf secara bertahap | Tim terkait | Sesuai waktu yang tersedia | Panduan dan latihan | Staf dapat menggunakan bantuan AI dan mengetahui kapan harus melakukan eskalasi | Usulan |
-| Membandingkan hasil dengan kondisi awal | Budi/perusahaan | Setelah uji coba | Catatan waktu respons, akurasi, dan frekuensi pertanyaan | Hasil dibandingkan dengan indikator awal | Usulan |
-| Merefleksikan kualitas konsultasi | Saya | Setelah sesi | Transkrip dan umpan balik | Dapat mengidentifikasi bagian komunikasi yang efektif dan perlu diperbaiki | Rencana refleksi |
+| Tindak lanjut yang diusulkan | Penanggung jawab | Waktu | Indikator |
+|---|---|---|---|
+| Pilih satu jenis pertanyaan pelanggan yang sering muncul dan siapkan jawaban acuan dari sumber perusahaan | Budi | Belum ditentukan | Pertanyaan dan jawaban dapat diverifikasi |
+| Adakan meeting singkat dan pelatihan dasar saat waktu senggang | Budi bersama staf | Belum ditentukan | Staf memahami prosedur dan dapat menjelaskan kapan perlu meminta bantuan |
+| Jalankan simulasi berpasangan: menjawab tanpa AI lalu dengan AI | Budi | Belum ditentukan | Waktu respons, akurasi, dan kebutuhan mengulang pertanyaan dibandingkan |
+| Evaluasi hasil dan tentukan apakah perlu pilot kecil dengan prosedur cadangan | Budi | Setelah simulasi; tanggal belum ditentukan | Hasil lebih baik tanpa menurunkan ketepatan dan tanpa mengganggu operasional |
 
-Batas bukti laporan ini meliputi transkrip yang belum lengkap, ID giliran yang belum terverifikasi, serta tidak tersedianya hasil implementasi yang dapat diperiksa. Semua tindakan yang berstatus usulan belum boleh dianggap telah dilaksanakan. Tanggal, versi paket, dan nama berkas final perlu dicocokkan dengan ZIP aktif.
+Semua langkah di atas adalah rencana, bukan tindakan yang sudah dilakukan. Tidak ada data pelanggan nyata yang digunakan. Percakapan tertulis tidak memberi bukti tentang prosodi atau bahasa tubuh. Perubahan Budi adalah perubahan respons tokoh simulasi; perubahan jangka panjang pada customer atau staf belum dibuktikan.
 
-**Konfirmasi akhir:** Identitas mahasiswa dicantumkan pada laporan. ID giliran konfirmasi dan koreksi akhir terhadap ringkasan perlu dilengkapi dari riwayat percakapan asli sebelum laporan dinyatakan lengkap.
+## Bobot dan status administratif UTS
+
+| Komponen | Bobot UTS | Keterangan |
+|---|---:|---|
+| Makalah pra-UTS | 10% | Nilai 100 ditetapkan dosen pada 17 Desember 2026. |
+| Sesi 1 | 18% | Laporan ini memuat analisis enam dimensi; status resmi mengikuti verifikasi bukti oleh dosen. |
+| Sesi 2a | 18% | Laporan ini memuat analisis enam dimensi; status resmi mengikuti verifikasi bukti oleh dosen. |
+| Sesi 2b | 18% | Laporan ini memuat analisis enam dimensi; status resmi mengikuti verifikasi bukti oleh dosen. |
+| Sesi 3a | 18% | Laporan ini memuat analisis enam dimensi; status resmi mengikuti verifikasi bukti oleh dosen. |
+| Sesi 3b | 18% | Laporan ini memuat analisis enam dimensi; status resmi mengikuti verifikasi bukti oleh dosen. |
+
+Rumus administratif UTS: **0,10 × nilai makalah + 0,18 × (S1 + S2a + S2b + S3a + S3b)**. Nilai usulan AI yang tercantum pada tabel penilaian enam dimensi bukan nilai resmi dan tidak boleh dianggap sebagai keputusan dosen.
+
+**Catatan penting:** Pada snapshot asesmen dosen tanggal 17 Desember 2026, kelima sesi NIM 18225113 masih tercatat BT karena bukti yang diperiksa pada tautan repo saat itu dinilai belum memenuhi syarat keterlacakan/transkrip. Paket revisi ini kini menyertakan arsip percakapan gabungan sebagai lampiran bukti yang lebih terperinci. Snapshot portal tetap merupakan catatan pada tanggal tersebut dan tidak otomatis berubah hanya karena berkas revisi diperbarui. BT hanya dapat diubah oleh dosen setelah memeriksa bukti yang sah.
 
 {{< include "../../includes/uts-penilaian.md" >}}
 
 ::: {.assessor-only}
 ### Assessment dosen
 
-**Skor:** — / 20  
+**Skor:** — / 24  
 **Evidence yang mendukung:** —  
 **Prioritas perbaikan:** —  
 **Keputusan:** Belum dinilai / Perlu revisi / Tercapai

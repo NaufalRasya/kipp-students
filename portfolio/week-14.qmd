@@ -9,83 +9,172 @@ categories: [AI, Ethics]
 ---
 
 ::: {.callout-note title="Batas evidence"}
-Draf ini merujuk pada caption Week 13 yang dibuat AI di percakapan ini. Belum ada bukti bahwa caption sudah disetujui kelompok, direvisi setelah review mereka, atau dipublikasikan.
+Dokumen ini membahas penggunaan AI untuk membantu penyusunan caption Week 13. Belum terdapat bukti bahwa caption sudah disetujui kelompok, direvisi setelah review mereka, atau dipublikasikan.
 :::
 
-## Communication design
+# AI-Mediated Communication Design
 
-**Persons:** Saya sebagai mahasiswa dan anggota penulis cerita; anggota kelompok yang ikut menentukan isi visual novel; serta pembaca publik yang mungkin melihat caption.
+## 1. Kompetensi Target
 
-**Objective:** Menyusun draf penjelasan singkat tentang konsep cerita tanpa menyebut proyek sudah selesai, tanpa mengubah konsep ending, dan tanpa berbicara sebagai juru bicara resmi kelompok.
+Merancang komunikasi yang melibatkan AI dengan menentukan peran AI, menjelaskan instruksi yang diberikan, memeriksa output, dan mempertahankan tanggung jawab manusia terhadap keputusan komunikasi.
 
-| Tugas | Peran AI | Tanggung jawab manusia |
+Fokus utama tugas ini adalah menggunakan AI sebagai alat bantu tanpa menyerahkan kewenangan pengambilan keputusan kepada AI.
+
+## 2. Communication Design
+
+**Persons yang terlibat:**
+
+- Saya sebagai mahasiswa dan anggota penulis cerita.
+- Anggota kelompok yang ikut menentukan isi visual novel.
+- Pembaca publik yang mungkin melihat caption.
+
+**Objective:** Menyusun penjelasan singkat mengenai konsep visual novel dengan tetap menjaga akurasi cerita, batas informasi, dan kewenangan kelompok.
+
+| Tugas | Peran AI | Tanggung Jawab Manusia |
 |---|---|---|
-| Menyusun draf caption Week 13 | Copilot / language assistant | Memeriksa apakah isi sesuai konsep yang tercatat di Week 3–4 |
-| Menilai apakah draf boleh dipublikasikan | Tidak digunakan | Meminta persetujuan kelompok dan menentukan waktu publikasi |
-| Menjawab komentar pembaca | Tidak digunakan | Saya atau anggota kelompok menjawab sesuai peran dan pengetahuan |
-| Memutuskan isi cerita | Tidak digunakan | Story writer dan kelompok menentukan konsep akhir |
+| Menyusun draf caption Week 13 | Copilot / language assistant | Memeriksa kesesuaian isi dengan konsep cerita |
+| Memeriksa kejelasan bahasa | Memberikan alternatif redaksi | Memilih redaksi yang sesuai dengan target |
+| Menentukan apakah draf boleh dipublikasikan | Tidak memiliki kewenangan | Meminta persetujuan kelompok |
+| Menjawab komentar publik | Tidak digunakan sebagai wakil kelompok | Menjawab sesuai pengetahuan dan tanggung jawab |
+| Menentukan isi cerita | Tidak memiliki kewenangan | Story writer dan kelompok menentukan konsep |
 
-AI membantu menyiapkan bahasa; keputusan mengenai isi cerita dan hubungan dengan kelompok tetap menjadi tanggung jawab manusia.
+AI membantu menyiapkan bahasa dan struktur. Keputusan mengenai isi cerita, persetujuan, dan publikasi tetap menjadi tanggung jawab manusia.
 
-## Prompt dan output
+## 3. Prompt dan Output
 
-**Ringkasan instruksi yang diberikan:** Saya meminta bantuan melanjutkan Week 13 dengan konteks visual novel yang telah dibahas pada Week 3–4. Ini ringkasan konteks, bukan kutipan prompt lengkap.
+### Ringkasan Instruksi
 
-**Contoh output AI dari draf Week 13:**
+Saya meminta bantuan AI untuk menyusun caption publik berdasarkan konsep visual novel yang sudah dibahas pada Week 3–4.
 
-> “Dalam visual novel yang sedang kami kembangkan, pilihan pemain dirancang untuk memengaruhi akhir cerita.”
+Instruksi utamanya adalah:
 
-AI juga menyusun penjelasan bahwa satu karakter dapat selamat pada good ending karena pilihan sebelumnya. Pernyataan tersebut harus dicocokkan dengan konsep cerita dan disetujui kelompok sebelum digunakan untuk publik.
+- Menjelaskan bahwa pilihan pemain memengaruhi ending.
+- Menjelaskan perbedaan good ending dan bad ending.
+- Menggunakan bahasa yang mudah dipahami pembaca umum.
+- Tidak menyatakan bahwa game sudah selesai atau diuji.
+- Menghindari klaim yang belum didukung evidence.
 
-## Human review dan revision
+Bagian tersebut merupakan ringkasan instruksi, bukan kutipan prompt lengkap.
 
-| Bagian draf AI | Pemeriksaan atau revisi manusia | Status |
+### Contoh Output AI
+
+> "Dalam visual novel yang sedang kami kembangkan, pilihan pemain dirancang untuk memengaruhi akhir cerita."
+
+Output tersebut menjadi pembuka caption yang menjelaskan hubungan antara pilihan pemain dan ending.
+
+AI juga membantu menyusun penjelasan bahwa satu karakter dapat selamat pada good ending karena pilihan sebelumnya.
+
+Namun, setiap informasi tetap perlu dicocokkan dengan konsep cerita yang telah dibahas oleh story writer.
+
+## 4. Human Review dan Revision
+
+Saya menggunakan beberapa kriteria untuk memeriksa output AI.
+
+| Bagian Output AI | Kriteria Pemeriksaan | Status |
 |---|---|---|
-| Pilihan pemain memengaruhi ending | Cocokkan dengan konsep yang tercatat di Week 3–4 | Perlu diperiksa kembali dengan kelompok |
-| Satu karakter dapat selamat pada good ending | Pastikan syarat pilihan sebelumnya sesuai keputusan story writer | Belum dikonfirmasi untuk publikasi |
-| Proyek sedang dikembangkan | Jangan menyatakan game sudah selesai atau diuji | Draf menyebut proyek masih dikembangkan |
-| Ajakan meminta masukan | Pastikan kelompok setuju untuk menerima feedback publik | Belum disetujui atau dipublikasikan |
+| Pilihan pemain memengaruhi ending | Harus sesuai dengan konsep Week 3–4 | Perlu dikonfirmasi kembali dengan kelompok |
+| Satu karakter dapat selamat pada good ending | Kondisi keselamatan harus sesuai dengan konsep pilihan sebelumnya | Belum dikonfirmasi untuk publikasi |
+| Proyek sedang dikembangkan | Tidak boleh menyatakan bahwa game sudah selesai atau diuji | Draf sudah menggunakan konteks pengembangan |
+| Ajakan meminta masukan | Kelompok harus menyetujui pengumpulan feedback publik | Belum disetujui |
 
-Saya belum memiliki bukti bahwa anggota kelompok telah memeriksa atau menyetujui draf tersebut. Karena itu, saya tidak mencatatnya sebagai revisi manusia yang sudah selesai.
+Saya belum memiliki bukti bahwa anggota kelompok sudah memeriksa atau menyetujui caption tersebut.
 
-## Privacy, authority, dan risk
+Karena itu, saya tidak mengklaim bahwa proses human review telah selesai.
 
-- Bahan yang digunakan berasal dari konsep cerita pada portfolio Week 3–4; saya tidak memasukkan percakapan pribadi anggota kelompok.
-- Nama anggota kelompok atau informasi yang tidak diperlukan tidak perlu dicantumkan pada materi publik.
-- AI tidak memiliki authority untuk menentukan ending, menyetujui publikasi, atau menjawab sebagai wakil kelompok.
-- Risiko utama adalah membocorkan spoiler, mengubah maksud cerita, atau membuat pembaca mengira proyek sudah selesai.
-- Sebelum publikasi, anggota kelompok perlu memeriksa isi dan menyetujui cara penyampaiannya.
-- Saya tidak menggunakan AI untuk membuat statistik, testimoni pemain, atau klaim bahwa mekanisme telah berhasil.
+## 5. Privacy, Authority, dan Risk
 
-## Evidence dan relationship review
+### Privacy
 
-- Draf caption Week 13 yang dihasilkan AI tersedia pada percakapan ini.
-- Konsep cerita yang menjadi sumber pemeriksaan dicatat pada [portfolio Week 3](week-03.qmd) dan [portfolio Week 4](week-04.qmd).
-- Belum ada screenshot publikasi, komentar pembaca, atau feedback kelompok yang dapat dilaporkan.
-- Hubungan dengan anggota kelompok tetap perlu dijaga dengan meminta persetujuan sebelum membagikan konsep proyek.
+Bahan yang digunakan berasal dari konsep cerita pada portfolio Week 3–4.
 
-## Penggunaan AI dan refleksi
+Saya tidak perlu memasukkan percakapan pribadi anggota kelompok, informasi pribadi, atau data yang tidak berhubungan dengan penyusunan caption.
 
-AI digunakan sebagai Copilot untuk menyusun bahasa dan struktur caption. Saya perlu membandingkan output dengan konsep sumber dan meminta review kelompok sebelum menggunakannya.
+### Authority
 
-Saya belajar bahwa draf yang terdengar jelas belum tentu sudah akurat atau berwenang untuk dipublikasikan. Tanggung jawab untuk memahami cerita, meminta persetujuan, dan memperbaiki kesalahan tetap ada pada saya dan kelompok.
+AI tidak memiliki kewenangan untuk:
 
-**Next practice:** Sebelum memakai output AI untuk komunikasi publik, saya akan memeriksa klaim terhadap sumber, menandai bagian yang belum pasti, lalu meminta review dari orang yang berwenang.
+- Menentukan ending.
+- Menyatakan bahwa seluruh kelompok menyetujui konsep.
+- Menyetujui publikasi.
+- Berbicara sebagai wakil kelompok.
 
-## Self-assessment
+### Risk
 
-| Dimensi | Skor 1–4 | Evidence singkat |
-|---|---:|---|
-| Person & Character | — | Peran AI dan manusia sudah dibedakan; review kelompok belum dilakukan |
-| Objective & State | — | Objective draf jelas; belum ada respons publik untuk dinilai |
-| Repertoire, Language & AI | — | Draf dan penggunaan AI tercatat; pemeriksaan manusia masih perlu dilengkapi |
-| Response & Adaptation | — | Belum ada feedback atau revisi setelah review |
-| Agreement, Action & Relationship | — | Persetujuan kelompok dan publikasi belum terjadi |
+Terdapat beberapa risiko dalam penggunaan AI untuk komunikasi publik.
 
-**Total:** — / 20. Lengkapi setelah draf ditinjau dan batas penggunaan AI dikonfirmasi.
+| Risk | Dampak | Mitigasi |
+|---|---|---|
+| AI mengubah maksud cerita | Pembaca menerima informasi yang tidak sesuai | Membandingkan output dengan konsep sumber |
+| AI membuat klaim berlebihan | Proyek terlihat sudah selesai atau berhasil | Memeriksa setiap klaim |
+| Spoiler berlebihan | Mengurangi pengalaman pembaca atau pemain | Memeriksa detail yang dibagikan |
+| Publikasi tanpa izin | Menimbulkan masalah dengan kelompok | Meminta persetujuan sebelum publikasi |
+| Ketergantungan pada AI | Manusia tidak lagi memeriksa isi | Mempertahankan human review |
+
+## 6. Evidence dan Relationship Review
+
+Evidence yang tersedia:
+
+- Draf caption Week 13 yang dibantu AI.
+- Konsep cerita pada Week 3.
+- Adaptasi penjelasan berdasarkan target pada Week 4.
+- Catatan batas penggunaan AI pada dokumen ini.
+
+Evidence yang belum tersedia:
+
+- Screenshot persetujuan kelompok.
+- Revisi berdasarkan feedback anggota.
+- Bukti publikasi.
+- Komentar pembaca.
+- Evaluasi setelah publikasi.
+
+Hubungan dengan anggota kelompok perlu dijaga dengan meminta persetujuan sebelum membagikan konsep proyek kepada publik.
+
+## 7. Penggunaan AI
+
+AI digunakan sebagai copilot untuk membantu penyusunan bahasa, struktur, dan kejelasan pesan.
+
+Saya tetap bertanggung jawab untuk:
+
+1. Memeriksa kesesuaian informasi dengan sumber.
+2. Mengidentifikasi klaim yang belum terbukti.
+3. Mempertimbangkan risiko privasi.
+4. Meminta persetujuan pihak yang berwenang.
+5. Memutuskan apakah hasil AI layak digunakan.
+
+AI dapat membantu menghasilkan alternatif kalimat, tetapi tidak dapat menggantikan penilaian manusia terhadap konteks, hubungan, dan tanggung jawab komunikasi.
+
+## 8. Reflection dan Next Practice
+
+Saya belajar bahwa output AI yang terlihat jelas dan profesional belum tentu benar atau layak digunakan.
+
+Sebuah caption dapat terdengar meyakinkan, tetapi tetap berpotensi mengubah maksud cerita atau memberikan kesan bahwa proyek sudah selesai.
+
+Karena itu, proses komunikasi yang melibatkan AI harus tetap memiliki human review.
+
+**Next practice:**
+
+Sebelum menggunakan output AI untuk komunikasi publik, saya akan:
+
+- Memeriksa setiap klaim terhadap sumber.
+- Menandai bagian yang belum pasti.
+- Memeriksa informasi yang berpotensi sensitif.
+- Meminta review dari pihak yang berwenang.
+- Memastikan keputusan publikasi dilakukan oleh manusia.
+
+## 9. Self-Assessment
+
+| Dimensi | Evidence | Status |
+|---|---|---|
+| Person & Character | Peran AI dan manusia dibedakan | Ada evidence perencanaan |
+| Objective & State | Tujuan komunikasi dijelaskan | Ada evidence perencanaan |
+| Repertoire, Language & AI | Penggunaan AI dan proses pemeriksaan dirumuskan | Ada evidence draf |
+| Response & Adaptation | Belum terdapat feedback atau revisi setelah review kelompok | Perlu evidence tambahan |
+| Agreement, Action & Relationship | Persetujuan dan publikasi belum dilakukan | Perlu evidence tambahan |
+
+**Self-assessment:** Belum ditetapkan sebagai skor numerik karena belum ada evidence human review dan respons setelah penggunaan output AI.
 
 ::: {.assessor-only}
-### Assessment dosen
+### Assessment Dosen
 
 **Skor:** — / 20  
 **Evidence yang mendukung:** —  

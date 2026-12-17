@@ -10,103 +10,135 @@ categories: [Fondasi, Intra-Self]
 
 # Intra-Self Communication Journal
 
-[Fondasi](https://naufalrasya.github.io/kipp-students/portfolio/index.html#category=Fondasi)
+## 1. Kompetensi Target
 
-[Intra-Self](https://naufalrasya.github.io/kipp-students/portfolio/index.html#category=Intra-Self)
+Memahami komunikasi intrapersonal dengan mengidentifikasi event, fact, story, emotion, internal character, choice, dan action.
 
-Evidence perubahan dari reaction menuju response.
+Fokus utama refleksi ini adalah bagaimana saya mengubah reaksi spontan terhadap kesulitan akademik menjadi respons yang lebih terarah.
 
-## Kompetensi target
+## 2. Konteks Performance
 
-Memisahkan event, fact, story, emotion, internal character, choice, dan action.
+**Tanggal dan setting:** September 2026, di kos setelah perkuliahan.
 
-## Evidence wajib
+**Persons dan relationship:** Episode ini terutama melibatkan diri saya sendiri. Teman satu kelas terlibat secara tidak langsung karena saya melihat mereka sudah mulai atau terlihat lebih memahami tugas.
 
-- Satu episode komunikasi dengan diri sendiri.
-- Initial story dan sedikitnya dua alternative narratives.
-- Internal agreement dan bukti tindakan berikutnya.
+**Objective:** Berubah dari kondisi bingung dan cenderung menunda pekerjaan menjadi mampu mengidentifikasi bagian yang belum dipahami dan mulai mengerjakan tugas secara bertahap.
 
-## Konteks performance
+**Initial state:** Saya merasa tugas sulit, belum mengetahui cara menyelesaikan beberapa bagian, dan mulai membandingkan kemampuan sendiri dengan teman.
 
-**Tanggal dan setting:** September 2026, di kos setelah perkuliahan. Saya sedang mengerjakan tugas kuliah yang materinya belum sepenuhnya saya pahami.
+## 3. Event, Fact, Story, dan Emotion
 
-**Persons dan relationship:** Episode ini terutama melibatkan diri saya sendiri. Beberapa teman satu kelas terlibat secara tidak langsung karena saya melihat mereka sudah mulai atau lebih memahami tugas tersebut.
+**Event:**
 
-**Objective dan initial state:** Objective saya adalah berubah dari kondisi bingung dan menunda pekerjaan menjadi mengetahui bagian yang belum saya pahami dan mulai mengerjakan tugas secara bertahap. Initial state saya adalah merasa tugas tersebut sulit, belum mengetahui cara menyelesaikan beberapa bagiannya, dan mulai membandingkan kemampuan saya dengan teman.
+Saya membuka tugas kuliah setelah kegiatan perkuliahan dan menemukan beberapa bagian yang belum saya pahami.
 
-## Evidence
+**Fact:**
 
-Evidence yang dapat saya gunakan adalah soal atau instruksi tugas, riwayat pengerjaan tugas, catatan materi yang saya gunakan untuk memahami soal, serta hasil pekerjaan setelah saya mulai mengerjakannya.
+Ada bagian soal yang belum dapat saya kerjakan karena saya belum memahami konsep yang diperlukan.
 
-Kontribusi saya adalah membaca kembali instruksi, menentukan bagian yang sudah dan belum saya pahami, mencari penjelasan tambahan, mencoba mengerjakan sendiri, dan memperbaiki pekerjaan berdasarkan pemahaman yang saya dapatkan.
+**Initial story:**
 
-Episode komunikasi dengan diri sendiri dapat digambarkan sebagai berikut:
+"Saya tidak bisa mengerjakan tugas ini. Teman-teman sepertinya lebih paham daripada saya."
 
-**Event:** Saya membuka tugas dan menemukan beberapa bagian yang belum saya pahami.
+**Emotion:**
 
-**Fact:** Ada bagian soal yang belum dapat saya kerjakan dan saya belum memahami konsep yang diperlukan untuk menyelesaikannya.
+Saya merasa bingung, khawatir, kurang percaya diri, dan muncul keinginan untuk menunda pekerjaan.
 
-**Initial story:** “Saya tidak bisa mengerjakan tugas ini. Teman-teman sepertinya lebih paham daripada saya.”
+Perbedaan antara fact dan story penting karena keduanya tidak memiliki makna yang sama. Fakta hanya menunjukkan bahwa saya belum memahami beberapa bagian tugas. Sementara itu, kesimpulan bahwa saya tidak mampu merupakan interpretasi yang muncul dari pikiran sendiri.
 
-**Emotion:** Bingung, khawatir, kurang percaya diri, dan muncul keinginan untuk menunda pengerjaan.
+## 4. Perubahan Internal Character
 
-**Internal character:** Pada awalnya saya berada dalam character sebagai *self-doubter*, yaitu terlalu fokus pada kemungkinan bahwa saya tidak mampu. Setelah mencoba memisahkan fact dan story, saya berusaha berpindah menjadi *reflective learner*, yaitu melihat kesulitan sebagai bagian spesifik yang masih perlu dipahami.
+Pada awalnya, saya berada dalam character sebagai *self-doubter*. Saya terlalu fokus pada kemungkinan bahwa saya tidak mampu mengerjakan tugas.
 
-**Alternative narrative 1:** “Saya bukan tidak bisa mengerjakan seluruh tugas. Saat ini saya hanya belum memahami beberapa bagian.”
+Setelah mencoba memisahkan fakta dan interpretasi, saya berusaha berpindah menjadi *reflective learner*.
 
-**Alternative narrative 2:** “Teman yang terlihat lebih cepat mengerjakan belum tentu memahami semuanya. Saya tidak mengetahui proses mereka, jadi membandingkan diri berdasarkan hasil yang terlihat saja tidak membantu saya menyelesaikan tugas.”
+Perubahan ini bukan berarti rasa khawatir langsung hilang. Namun, saya mulai mengarahkan perhatian pada hal yang dapat dilakukan daripada terus menilai kemampuan diri.
 
-**Choice:** Saya memilih berhenti memikirkan apakah saya lebih mampu atau kurang mampu dibandingkan orang lain dan mulai mencari bagian paling kecil yang dapat saya kerjakan.
+### Alternative Narratives
 
-**Action:** Saya membaca ulang materi, memecah soal menjadi beberapa bagian, mengerjakan bagian yang sudah saya pahami terlebih dahulu, lalu mencari penjelasan dan bertanya mengenai bagian yang belum saya pahami.
+**Alternative Narrative 1:**
 
-**Internal agreement:** “Saya tidak harus memahami semuanya sebelum mulai. Saya akan mengerjakan bagian yang sudah saya pahami terlebih dahulu dan menandai bagian yang masih membingungkan untuk dipelajari atau ditanyakan.”
+"Saya bukan tidak bisa mengerjakan seluruh tugas. Saat ini saya hanya belum memahami beberapa bagian."
 
-## Analisis komunikasi
+Narasi ini lebih sesuai dengan fakta karena tidak menyimpulkan kemampuan saya secara keseluruhan hanya dari satu kesulitan.
 
-| Elemen | Evidence dan analisis |
-| --- | --- |
-| Person & character | Person-nya adalah diri saya sendiri sebagai mahasiswa. Character awal yang muncul adalah *self-doubter* karena saya langsung menghubungkan kesulitan mengerjakan soal dengan kemampuan diri. Setelah refleksi, saya beralih ke *reflective learner* yang berusaha melihat masalah secara lebih spesifik. |
-| Objective & state | Initial state adalah bingung, kurang percaya diri, dan cenderung menunda karena melihat tugas sebagai satu masalah besar. Objective saya adalah mengubah state tersebut menjadi lebih tenang dan memiliki langkah konkret untuk mulai mengerjakan. |
-| Repertoire & language | Language awal saya adalah “Saya tidak bisa mengerjakan ini.” Saya kemudian mengubahnya menjadi “Bagian mana yang belum saya pahami?” Repertoire berubah dari membandingkan diri dan menunda menjadi memecah masalah, membaca materi, mencoba, mencari contoh, dan bertanya. |
-| Response & adaptation | Reaction awal saya adalah khawatir dan ingin menghindari tugas. Setelah memisahkan fact dan story, saya menyadari bahwa fakta yang tersedia hanya menunjukkan ada bagian yang belum saya pahami. Saya kemudian beradaptasi dengan mengerjakan bagian yang sudah bisa dilakukan terlebih dahulu. |
-| Agreement/action | Internal agreement saya adalah tidak menunggu sampai memahami seluruh materi untuk mulai bekerja. Action berikutnya adalah mengerjakan bagian yang sudah dipahami, menandai bagian yang belum jelas, kemudian mencari penjelasan tambahan. |
-| Relationship outcome | Hubungan dengan diri sendiri menjadi lebih konstruktif karena saya tidak langsung menggunakan kesulitan akademik sebagai dasar untuk menilai kemampuan diri secara keseluruhan. Dalam hubungan dengan teman, saya juga dapat melihat mereka sebagai sumber diskusi, bukan sebagai pembanding kemampuan. |
+**Alternative Narrative 2:**
 
-## Penggunaan AI
+"Teman yang terlihat lebih cepat mengerjakan belum tentu memahami semuanya. Saya tidak mengetahui proses mereka, sehingga membandingkan diri berdasarkan hasil yang terlihat saja tidak membantu menyelesaikan tugas."
 
-Saya menggunakan AI sebagai alat bantu untuk menjelaskan konsep yang belum saya pahami dan membantu memecah permasalahan menjadi langkah yang lebih sederhana.
+Narasi ini membantu saya mengurangi kebiasaan membandingkan diri dengan orang lain.
 
-Prompt atau instruksi yang saya gunakan biasanya berupa permintaan seperti, “Jelaskan konsep ini secara bertahap dan berikan alasan mengapa langkah tersebut digunakan,” bukan hanya meminta jawaban akhir.
+## 5. Choice dan Action
 
-Output AI yang membantu saya memahami konsep saya gunakan sebagai referensi belajar. Namun, saya tidak langsung menerima seluruh output sebagai jawaban akhir. Bagian yang tidak sesuai dengan materi perkuliahan atau instruksi tugas perlu saya ubah atau tidak saya gunakan.
+Setelah mempertimbangkan alternatif tersebut, saya memilih untuk berhenti memikirkan apakah saya lebih mampu atau kurang mampu dibandingkan teman.
 
-Untuk **accuracy**, saya membandingkan penjelasan AI dengan materi perkuliahan dan instruksi tugas. Untuk **privacy**, saya menghindari memasukkan informasi pribadi yang tidak diperlukan. Untuk **authority**, keputusan mengenai ketentuan tugas tetap mengikuti dosen dan materi resmi perkuliahan, bukan AI.
+Saya kemudian melakukan beberapa tindakan:
 
-Hal yang tetap saya pelajari sebagai manusia adalah memahami alasan di balik suatu langkah, menentukan apakah sebuah jawaban sesuai dengan konteks soal, serta mencoba menyelesaikan kembali permasalahan dengan pemahaman saya sendiri.
+1. Membaca kembali instruksi tugas.
+2. Memisahkan bagian yang sudah dan belum dipahami.
+3. Memulai dari bagian yang sudah dapat dikerjakan.
+4. Mencari penjelasan tambahan untuk konsep yang belum dipahami.
+5. Bertanya atau berdiskusi apabila masih terdapat kesulitan.
 
-## Feedback dan tindak lanjut
+**Internal agreement:**
 
-**Feedback yang diterima:** Dari proses pengerjaan dan diskusi mengenai tugas, saya menyadari bahwa masalah utama tidak selalu karena saya “tidak bisa”, tetapi sering kali karena terdapat konsep tertentu yang belum saya pahami. Ketika bagian tersebut dijelaskan secara bertahap, saya lebih mudah melanjutkan pengerjaan.
+"Saya tidak harus memahami semuanya sebelum mulai mengerjakan. Saya akan menyelesaikan bagian yang sudah saya pahami terlebih dahulu dan menandai bagian yang masih membingungkan untuk dipelajari atau ditanyakan."
 
-**Adaptation/replay:** Jika episode yang sama terjadi lagi, saya akan mengubah reaction awal “Saya tidak bisa mengerjakan ini” menjadi pertanyaan yang lebih spesifik: “Bagian mana yang belum saya pahami dan apa yang sudah bisa saya kerjakan sekarang?” Dengan perubahan tersebut, perhatian saya berpindah dari penilaian terhadap diri sendiri menjadi penyelesaian masalah.
+## 6. Analisis Komunikasi Intrapersonal
 
-**Next practice:** Setiap kali merasa tidak mampu mengerjakan tugas, saya akan menulis minimal **tiga fakta tentang kondisi saat itu sebelum membuat kesimpulan tentang kemampuan diri**, kemudian memilih satu tindakan kecil yang dapat langsung dilakukan.
+| Elemen | Evidence dan Analisis |
+|---|---|
+| Person & Character | Person adalah diri saya sebagai mahasiswa. Character awal berupa self-doubter kemudian diarahkan menjadi reflective learner. |
+| Objective & State | Initial state berupa kebingungan, kurang percaya diri, dan keinginan menunda. Desired state adalah mampu mengidentifikasi masalah dan mengambil langkah pengerjaan. |
+| Repertoire & Language | Language awal "Saya tidak bisa mengerjakan ini" diubah menjadi pertanyaan "Bagian mana yang belum saya pahami?" |
+| Response & Adaptation | Saya mengubah reaction berupa kekhawatiran menjadi response berupa pemisahan fact dan story, kemudian memecah tugas menjadi bagian yang lebih kecil. |
+| Agreement & Action | Saya membuat kesepakatan internal untuk mulai mengerjakan bagian yang sudah dipahami tanpa menunggu seluruh materi terasa mudah. |
+| Relationship Outcome | Saya mulai membangun hubungan yang lebih konstruktif dengan diri sendiri dan melihat teman sebagai sumber diskusi, bukan semata-mata pembanding kemampuan. |
 
-## Self-assessment
+## 7. Penggunaan AI
 
-| Dimensi | Skor 1–4 | Evidence singkat |
-| --- | ---: | --- |
-| Person & Character | 3 | Perubahan internal character dari *self-doubter* menjadi *reflective learner* dapat diidentifikasi dalam episode. |
-| Objective & State | 3 | Initial state berupa kebingungan dan keinginan menunda serta objective berupa langkah pengerjaan yang lebih jelas telah dipisahkan. |
-| Repertoire, Language & AI | 3 | Language berubah dari “Saya tidak bisa” menjadi pertanyaan yang lebih spesifik, dan penggunaan AI beserta batasnya dijelaskan. |
-| Response & Adaptation | 3 | Reaction awal berupa kekhawatiran dan penundaan berubah menjadi response berupa pemisahan fact/story dan pengerjaan bertahap. |
-| Agreement, Action & Relationship | 3 | Terdapat internal agreement, tindakan berikutnya, dan perubahan cara melihat diri sendiri serta teman. |
+Saya menggunakan AI untuk membantu menjelaskan konsep yang belum dipahami dan memecah permasalahan menjadi langkah yang lebih sederhana.
 
-**Total: 15 / 20**
+Instruksi yang diberikan berupa permintaan untuk menjelaskan konsep secara bertahap dan memberikan alasan mengapa suatu langkah digunakan.
+
+AI membantu saya memahami materi, tetapi saya tidak langsung menerima seluruh output sebagai jawaban akhir.
+
+Batas penggunaan AI:
+
+- **Accuracy:** Membandingkan penjelasan AI dengan materi perkuliahan dan instruksi tugas.
+- **Privacy:** Menghindari memasukkan informasi pribadi yang tidak diperlukan.
+- **Authority:** Ketentuan tugas tetap mengikuti dosen dan materi resmi.
+
+Hal yang tetap menjadi tanggung jawab saya adalah memahami alasan di balik suatu langkah, menentukan kesesuaian jawaban dengan soal, dan mencoba menyelesaikan kembali permasalahan menggunakan pemahaman sendiri.
+
+## 8. Feedback dan Adaptation
+
+Dari proses pengerjaan dan diskusi mengenai tugas, saya menyadari bahwa kesulitan tidak selalu berarti saya tidak mampu.
+
+Sering kali terdapat konsep tertentu yang belum saya pahami. Ketika bagian tersebut dijelaskan secara bertahap, saya lebih mudah melanjutkan pengerjaan.
+
+Jika episode yang sama terjadi lagi, saya akan mengubah reaksi awal "Saya tidak bisa mengerjakan ini" menjadi pertanyaan yang lebih spesifik:
+
+"Bagian mana yang belum saya pahami dan apa yang sudah bisa saya kerjakan sekarang?"
+
+**Next practice:**
+
+Setiap kali merasa tidak mampu mengerjakan tugas, saya akan menuliskan minimal tiga fakta tentang kondisi saat itu sebelum membuat kesimpulan mengenai kemampuan diri.
+
+## 9. Self-Assessment
+
+| Dimensi | Skor | Evidence |
+|---|---:|---|
+| Person & Character | 3 | Perubahan internal character dari self-doubter menjadi reflective learner dijelaskan. |
+| Objective & State | 3 | Initial state dan desired state dapat dibedakan. |
+| Repertoire, Language & AI | 3 | Perubahan internal language dan batas penggunaan AI dijelaskan. |
+| Response & Adaptation | 3 | Reaction awal berubah menjadi response yang lebih terarah. |
+| Agreement, Action & Relationship | 3 | Terdapat internal agreement dan tindakan berikutnya. |
+
+**Total: 15/20**
 
 ::: {.assessor-only}
-### Assessment dosen
+### Assessment Dosen
 
 **Skor:** — / 20  
 **Evidence yang mendukung:** —  

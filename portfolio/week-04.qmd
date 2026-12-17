@@ -4,128 +4,155 @@ week: 4
 status: "Siap dinilai"
 self_score: "—"
 assessor_score: "—"
-description: "Satu meaning untuk lima person atau character."
+description: "Adaptasi satu core meaning untuk lima person dan character."
 categories: [Fondasi, Language]
 ---
 
 # Five-Language Translation Portfolio
 
-[Fondasi](https://naufalrasya.github.io/kipp-students/portfolio/index.html#category=Fondasi)
+## 1. Kompetensi Target
 
-[Language](https://naufalrasya.github.io/kipp-students/portfolio/index.html#category=Language)
+Mengadaptasi repertoire dan language berdasarkan person, character, relationship, serta kebutuhan informasi tanpa mengubah core meaning.
 
-Satu meaning untuk lima person atau character.
+## 2. Konteks Performance
 
-## Kompetensi target
+**Tanggal dan setting:** September 2026, saat pengerjaan Tugas Besar KWN berupa game visual novel.
 
-Mengadaptasi repertoire dan language tanpa mengubah core meaning.
+**Persons dan relationship:** Saya berperan sebagai story writer bersama Rendy. Konsep cerita yang sama dapat dijelaskan kepada teman, anggota teknis kelompok, koordinator, calon player, dan public.
 
-## Evidence wajib
+**Objective:** Menyampaikan satu core meaning yang sama kepada lima target dengan kebutuhan informasi berbeda.
 
-- Lima versi untuk friend, technical peer, manager, customer, dan public.
-- Alasan perubahan language dan repertoire.
-- Feedback understanding dari sedikitnya satu target.
+**Initial state:** Penjelasan awal menggunakan bahasa informal yang biasa saya gunakan ketika berdiskusi dengan teman. Bahasa tersebut belum tentu sesuai jika digunakan kepada target lain.
 
-## Konteks performance
-
-**Tanggal dan setting:** September 2026, saat pengerjaan Tugas Besar KWN berupa game visual novel. Konteks komunikasi berasal dari hasil diskusi mengenai perbedaan good ending dan bad ending dalam cerita.
-
-**Persons dan relationship:** Saya berperan sebagai story writer bersama Rendy. Selain berkomunikasi dengan sesama story writer, konsep cerita yang sama dapat perlu dijelaskan kepada anggota teknis kelompok, koordinator kelompok, calon player, dan public dengan language yang berbeda.
-
-**Objective dan initial state:** Objective saya adalah menyampaikan satu core meaning yang sama kepada lima target yang memiliki kebutuhan informasi berbeda tanpa mengubah isi utama pesan.
+## 3. Core Meaning
 
 Core meaning yang ingin dipertahankan adalah:
 
-> **“Pada good ending, satu karakter selain MC dapat tetap hidup karena pilihan player sebelumnya. Pada bad ending, semua karakter selain MC mati.”**
+> Pada good ending, satu karakter selain MC dapat tetap hidup karena pilihan player sebelumnya. Pada bad ending, seluruh karakter selain MC mati.
 
-Initial state-nya adalah penjelasan tersebut awalnya menggunakan language yang biasa saya gunakan ketika berdiskusi santai dengan teman. Language tersebut belum tentu sesuai apabila digunakan kepada technical peer, manager, customer, atau public.
+Kelima versi berikut harus mempertahankan informasi tersebut.
 
-## Evidence
+## 4. Lima Adaptasi Language
 
-Evidence berasal dari konsep ending yang telah disepakati dalam diskusi story writer TUBES KWN dan kemudian diterjemahkan menjadi lima bentuk komunikasi berikut.
+### A. Friend
 
-### 1. Friend
+> "Jadi kalau player dapet good ending, ada satu karakter selain MC yang bisa selamat gara-gara pilihan yang dia ambil sebelumnya. Kalau bad ending, semuanya mati dan cuma MC yang hidup."
 
-> “Jadi kalau player dapet good ending, ada satu karakter selain MC yang bisa selamat gara-gara pilihan yang dia ambil sebelumnya. Kalau bad ending, semuanya mati dan cuma MC yang hidup.”
+**Repertoire:** Casual explanation.
 
-**Alasan perubahan language dan repertoire:**  
-Ketika berbicara dengan teman, saya menggunakan bahasa informal dan langsung pada inti cerita. Kata seperti “dapet”, “gara-gara”, dan “cuma” dapat digunakan karena relationship kami dekat dan tidak membutuhkan penjelasan yang terlalu formal. Repertoire utama yang digunakan adalah **casual explanation**.
+**Alasan adaptasi:** Saya menggunakan bahasa informal karena relationship dengan teman lebih dekat dan setara. Istilah seperti "dapet", "gara-gara", dan "cuma" membuat penjelasan terasa natural.
 
-### 2. Technical Peer
+### B. Technical Peer
 
-> “Di branching story-nya, pilihan player pada bagian sebelumnya akan menentukan survival satu karakter. Jika condition untuk good ending terpenuhi, karakter tersebut tetap hidup bersama MC. Jika condition tidak terpenuhi dan player masuk ke bad ending, hanya MC yang survive.”
+> "Di branching story-nya, pilihan player pada bagian sebelumnya akan menentukan survival satu karakter. Jika condition untuk good ending terpenuhi, karakter tersebut tetap hidup bersama MC. Jika condition tidak terpenuhi dan player masuk ke bad ending, hanya MC yang survive."
 
-**Alasan perubahan language dan repertoire:**  
-Technical peer membutuhkan informasi yang dapat diterjemahkan menjadi implementasi game. Karena itu saya menggunakan istilah seperti **branching story, condition,** dan **survival**. Saya juga menjelaskan hubungan antara pilihan sebelumnya dengan kondisi ending. Repertoire berubah dari casual explanation menjadi **technical clarification** agar logic cerita dapat diterapkan ke dalam game.
+**Repertoire:** Technical clarification.
 
-### 3. Manager / Koordinator Kelompok
+**Alasan adaptasi:** Technical peer membutuhkan informasi yang dapat diterjemahkan menjadi implementasi game. Karena itu, saya menggunakan istilah seperti branching story, condition, dan survival.
 
-> “Konsep ending yang disepakati memiliki dua hasil utama. Good ending memungkinkan satu karakter selain MC tetap hidup berdasarkan pilihan player sebelumnya, sedangkan pada bad ending hanya MC yang bertahan hidup. Dengan konsep ini, pilihan player tetap memiliki konsekuensi yang terlihat dan kedua ending memiliki perbedaan yang jelas.”
+Penjelasan juga menekankan hubungan antara pilihan sebelumnya dan kondisi ending.
 
-**Alasan perubahan language dan repertoire:**  
-Ketika berbicara dengan koordinator kelompok, saya tidak hanya menjelaskan apa yang terjadi, tetapi juga alasan keputusan tersebut penting untuk keseluruhan proyek. Language dibuat lebih terstruktur dan ringkas. Repertoire yang digunakan adalah **summary dan rationale**, karena koordinator lebih membutuhkan keputusan dan dampaknya daripada detail percakapan antar-story writer.
+### C. Manager / Koordinator Kelompok
 
-### 4. Customer / Player
+> "Konsep ending yang disepakati memiliki dua hasil utama. Good ending memungkinkan satu karakter selain MC tetap hidup berdasarkan pilihan player sebelumnya, sedangkan pada bad ending hanya MC yang bertahan hidup. Dengan konsep ini, pilihan player tetap memiliki konsekuensi yang terlihat dan kedua ending memiliki perbedaan yang jelas."
 
-> “Pilihan yang kamu buat sepanjang permainan akan memengaruhi nasib karakter lain. Jika kamu berhasil mencapai good ending, seseorang mungkin masih dapat bertahan bersama MC. Namun, pilihan yang membawa cerita menuju bad ending akan membuat MC menjadi satu-satunya yang selamat.”
+**Repertoire:** Summary dan rationale.
 
-**Alasan perubahan language dan repertoire:**  
-Untuk player, detail condition dan struktur branching tidak perlu dijelaskan secara teknis. Language lebih berfokus pada pengalaman player dan konsekuensi pilihan. Saya menggunakan kata “kamu” agar pesan terasa langsung kepada player. Repertoire berubah menjadi **user-oriented explanation** dan menghindari detail implementasi.
+**Alasan adaptasi:** Koordinator membutuhkan ringkasan keputusan dan alasan di balik konsep tersebut. Oleh karena itu, saya menggunakan bahasa yang lebih terstruktur dan menekankan dampak keputusan terhadap proyek.
 
-### 5. Public
+### D. Customer / Player
 
-> “Visual novel ini menggunakan sistem pilihan yang memengaruhi akhir cerita. Pada good ending, keputusan pemain sebelumnya dapat membuat satu karakter selain tokoh utama tetap hidup. Sementara itu, pada bad ending, tokoh utama menjadi satu-satunya karakter yang bertahan. Perbedaan tersebut membuat pilihan pemain memiliki konsekuensi terhadap akhir cerita.”
+> "Pilihan yang kamu buat sepanjang permainan akan memengaruhi nasib karakter lain. Jika kamu berhasil mencapai good ending, seseorang mungkin masih dapat bertahan bersama MC. Namun, pilihan yang membawa cerita menuju bad ending akan membuat MC menjadi satu-satunya yang selamat."
 
-**Alasan perubahan language dan repertoire:**  
-Untuk public, saya tidak dapat menganggap pembaca memahami istilah internal kelompok atau struktur teknis game. Karena itu, “MC” dijelaskan sebagai “tokoh utama” dan bahasa dibuat lebih umum. Repertoire yang digunakan adalah **public explanation**, yaitu memberikan konteks yang cukup agar orang yang tidak terlibat dalam proyek tetap dapat memahami core meaning.
+**Repertoire:** User-oriented explanation.
 
-Walaupun kelima versi menggunakan language dan repertoire yang berbeda, core meaning tidak berubah: **good ending memungkinkan satu karakter selain MC hidup karena pilihan sebelumnya, sedangkan bad ending membuat MC menjadi satu-satunya yang selamat.**
+**Alasan adaptasi:** Player lebih membutuhkan pemahaman mengenai pengalaman bermain dan konsekuensi pilihannya daripada detail teknis branching story.
 
-## Analisis komunikasi
+Karena itu, saya menggunakan kata "kamu" dan berfokus pada dampak keputusan player.
 
-| Elemen | Evidence dan analisis |
-| --- | --- |
-| Person & character | Person yang menyampaikan informasi tetap saya, tetapi character dan relationship berubah ketika berbicara sebagai teman, story writer dengan technical peer, anggota kelompok kepada koordinator, pembuat game kepada player, dan presenter kepada public. |
-| Objective & state | Objective utama adalah membuat setiap target memahami konsep ending yang sama. Initial state menunjukkan satu versi bahasa tidak cukup efektif untuk seluruh target karena masing-masing memiliki kebutuhan informasi dan relationship yang berbeda. |
-| Repertoire & language | Friend menggunakan casual explanation; technical peer menggunakan technical clarification; manager menggunakan summary dan rationale; customer menggunakan user-oriented explanation; public menggunakan general explanation. Istilah, tingkat formalitas, dan detail berubah tanpa mengubah core meaning. |
-| Response & adaptation | Adaptation dilakukan berdasarkan kebutuhan target. Detail teknis ditambahkan untuk technical peer, alasan keputusan ditekankan kepada manager, sedangkan istilah teknis dikurangi untuk customer dan public. |
-| Agreement/action | Core meaning ditetapkan terlebih dahulu sebagai batas agar adaptasi language tidak mengubah isi pesan. Setelah itu, setiap versi disesuaikan berdasarkan relationship dan informasi yang dibutuhkan target. |
-| Relationship outcome | Adaptasi language membuat komunikasi lebih sesuai dengan relationship. Teman tetap mendapatkan komunikasi yang natural, technical peer memperoleh logic yang dapat diimplementasikan, manager memahami keputusan, sedangkan player dan public dapat memahami konsep tanpa harus mengetahui detail internal proyek. |
+### E. Public
 
-## Penggunaan AI
+> "Visual novel ini menggunakan sistem pilihan yang memengaruhi akhir cerita. Pada good ending, keputusan pemain sebelumnya dapat membuat satu karakter selain tokoh utama tetap hidup. Sementara itu, pada bad ending, tokoh utama menjadi satu-satunya karakter yang bertahan. Perbedaan tersebut membuat pilihan pemain memiliki konsekuensi terhadap akhir cerita."
 
-AI digunakan untuk membantu menyusun kembali satu core meaning menjadi lima bentuk komunikasi untuk target yang berbeda serta membantu mengidentifikasi perbedaan repertoire dan language pada setiap target.
+**Repertoire:** Public explanation.
 
-Prompt atau instruksi penting yang diberikan adalah mempertahankan konsep ending TUBES KWN yang sama, tetapi mengadaptasi cara penyampaiannya untuk **friend, technical peer, manager, customer, dan public**.
+**Alasan adaptasi:** Public belum tentu memahami istilah internal kelompok atau istilah teknis game. Oleh karena itu, istilah MC dijelaskan sebagai tokoh utama dan bahasa dibuat lebih umum.
 
-Output AI digunakan sebagai bantuan dalam penyusunan struktur dan pemilihan language. Saya tetap memeriksa agar tidak terjadi perubahan core meaning. Bagian yang terlalu formal atau tidak sesuai dengan cara komunikasi saya diubah agar lebih natural.
+## 5. Perbandingan Adaptasi
 
-Untuk **accuracy**, setiap versi dibandingkan kembali dengan konsep cerita yang sudah ditentukan. Untuk **privacy**, tidak ada informasi pribadi anggota kelompok yang perlu disampaikan selain konteks yang relevan. Untuk **authority**, keputusan mengenai cerita dan ending tetap berasal dari story writer dan kelompok, bukan AI.
+| Target | Fokus Informasi | Language | Repertoire |
+|---|---|---|---|
+| Friend | Penjelasan inti cerita | Informal dan santai | Casual explanation |
+| Technical Peer | Mekanisme kondisi ending | Istilah teknis | Technical clarification |
+| Manager | Keputusan dan alasan | Terstruktur dan ringkas | Summary dan rationale |
+| Customer / Player | Pengalaman dan konsekuensi pilihan | Langsung kepada pengguna | User-oriented explanation |
+| Public | Pemahaman umum tentang konsep | Formal dan mudah dipahami | Public explanation |
 
-Hal yang tetap saya pelajari sebagai manusia adalah menentukan informasi apa yang dibutuhkan oleh lawan bicara. Saya menyadari bahwa komunikasi yang efektif bukan berarti menyampaikan kalimat yang sama kepada semua orang, tetapi menjaga meaning sambil menyesuaikan language dan repertoire.
+Meskipun bentuk penyampaiannya berbeda, informasi utama tetap sama.
 
-## Feedback dan tindak lanjut
+Perubahan language tidak boleh menyebabkan perubahan terhadap konsep ending yang telah ditentukan.
 
-**Feedback yang diterima:** Rendy sebagai sesama story writer dapat memahami bahwa good ending tetap memiliki konsekuensi, tetapi memberikan hasil yang berbeda karena terdapat karakter yang dapat diselamatkan melalui pilihan player. Feedback ini menunjukkan bahwa core meaning mengenai perbedaan kedua ending dapat dipahami.
+## 6. Analisis Komunikasi
 
-**Adaptation/replay:** Jika menjelaskan konsep tersebut kepada anggota teknis, saya tidak cukup hanya mengatakan “ada karakter yang hidup di good ending”. Saya perlu menjelaskan bahwa survival karakter tersebut bergantung pada condition dari pilihan player sebelumnya. Sebaliknya, ketika menjelaskan kepada player atau public, saya tidak perlu menjelaskan struktur condition secara teknis dan cukup menekankan bahwa pilihan mereka memengaruhi ending.
+| Elemen | Evidence dan Analisis |
+|---|---|
+| Person & Character | Saya menyampaikan konsep sebagai teman, story writer, anggota kelompok, pembuat game, dan anggota kelompok yang menjelaskan proyek kepada public. |
+| Objective & State | Objective utama adalah mempertahankan satu core meaning untuk lima target dengan kebutuhan informasi berbeda. |
+| Repertoire & Language | Terdapat lima bentuk komunikasi: casual explanation, technical clarification, summary, user-oriented explanation, dan public explanation. |
+| Response & Adaptation | Detail teknis ditambahkan untuk technical peer, alasan keputusan ditekankan kepada koordinator, sedangkan istilah teknis dikurangi untuk player dan public. |
+| Agreement & Action | Core meaning ditetapkan sebagai batas adaptasi agar perubahan bahasa tidak mengubah isi pesan. |
+| Relationship Outcome | Setiap target memperoleh penjelasan yang disesuaikan dengan kebutuhan dan relationship masing-masing. |
 
-**Next practice:** Sebelum menyampaikan informasi, saya akan menentukan terlebih dahulu **siapa target komunikasinya dan informasi apa yang mereka butuhkan**, kemudian memilih tingkat detail dan istilah yang sesuai tanpa mengubah core meaning.
+## 7. Feedback dan Penggunaan AI
 
-## Self-assessment
+Rendy sebagai sesama story writer dapat memahami bahwa good ending tetap memiliki konsekuensi, tetapi memberikan hasil berbeda karena terdapat karakter yang dapat diselamatkan melalui pilihan player.
 
-| Dimensi | Skor 1–4 | Evidence singkat |
-| --- | ---: | --- |
-| Person & Character | 3 | Satu person berkomunikasi kepada lima target dengan relationship dan kebutuhan yang berbeda. |
-| Objective & State | 3 | Core meaning ditentukan secara eksplisit dan dipertahankan pada seluruh versi. |
-| Repertoire, Language & AI | 4 | Terdapat lima bentuk language dan repertoire yang berbeda untuk friend, technical peer, manager, customer, dan public serta penggunaan AI dijelaskan. |
-| Response & Adaptation | 3 | Tingkat detail, istilah, dan fokus pesan berubah berdasarkan kebutuhan setiap target tanpa mengubah meaning. |
-| Agreement, Action & Relationship | 3 | Feedback understanding dari sesama story writer dicatat dan terdapat tindak lanjut untuk menyesuaikan komunikasi berdasarkan target. |
+Feedback tersebut menjadi dasar bahwa penjelasan mengenai konsep ending dapat dipahami oleh sesama story writer.
 
-**Total: 16 / 20**
+Namun, lima versi di atas merupakan adaptasi untuk target yang berbeda. Saya tidak mengklaim bahwa seluruh versi sudah benar-benar disampaikan kepada kelima target tersebut.
+
+AI digunakan untuk membantu menyusun variasi language berdasarkan satu core meaning.
+
+Saya tetap memeriksa agar setiap versi tidak mengubah informasi utama.
+
+Batas penggunaan AI:
+
+- **Accuracy:** Membandingkan seluruh versi dengan konsep ending yang disepakati.
+- **Privacy:** Tidak memasukkan informasi pribadi anggota kelompok.
+- **Authority:** AI hanya membantu penyusunan bahasa dan tidak menentukan keputusan cerita.
+
+## 8. Reflection dan Next Practice
+
+Saya belajar bahwa komunikasi yang efektif tidak berarti menggunakan kalimat yang sama kepada semua orang.
+
+Setiap target memiliki kebutuhan informasi dan relationship yang berbeda. Technical peer membutuhkan kejelasan mekanisme, koordinator membutuhkan alasan keputusan, sedangkan player membutuhkan penjelasan mengenai konsekuensi pilihan.
+
+Jika saya menjelaskan konsep yang sama kepada target berbeda, saya perlu menentukan terlebih dahulu informasi apa yang paling penting bagi mereka.
+
+**Next practice:**
+
+Sebelum menyampaikan informasi, saya akan:
+
+1. Mengidentifikasi target komunikasi.
+2. Memahami kebutuhan informasi target.
+3. Menentukan tingkat formalitas.
+4. Memilih istilah dan detail yang sesuai.
+5. Memeriksa kembali agar core meaning tidak berubah.
+
+## 9. Self-Assessment
+
+| Dimensi | Skor | Evidence |
+|---|---:|---|
+| Person & Character | 3 | Lima target dengan relationship dan kebutuhan berbeda diidentifikasi. |
+| Objective & State | 3 | Core meaning ditetapkan secara jelas. |
+| Repertoire, Language & AI | 4 | Terdapat lima adaptasi language dan repertoire yang berbeda. |
+| Response & Adaptation | 3 | Tingkat detail dan istilah disesuaikan dengan target. |
+| Agreement, Action & Relationship | 3 | Feedback dari sesama story writer dicatat dan batas adaptasi dijelaskan. |
+
+**Total: 16/20**
 
 ::: {.assessor-only}
-### Assessment dosen
+### Assessment Dosen
 
 **Skor:** — / 20  
 **Evidence yang mendukung:** —  

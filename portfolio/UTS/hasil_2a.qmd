@@ -1,7 +1,6 @@
-
 ---
-title: "Laporan UTS KIPP - Sesi 2a"
-subtitle: "Persahabatan dan profesionalitas - target pertama"
+title: "Laporan UTS KIPP — HASIL 2A"
+subtitle: "Sesi 2a — Kasus 2: Persahabatan dan Profesionalitas"
 author: "Naufal Rasya - 18225113"
 lang: id
 status: "Siap dinilai"
@@ -16,169 +15,281 @@ execute:
 
 | Elemen | Keterangan |
 |---|---|
-| Nama mahasiswa | Naufal Rasya |
-| NIM | 18225113 |
-| Kelas | K01 |
-| Tanggal pelaksanaan | Belum diverifikasi dari riwayat sesi |
-| Nomor/judul kasus | Sesi 2a: Persahabatan dan profesionalitas - target pertama |
-| Target | Elsa (K2-05) |
-| Versi bank/paket | Belum diverifikasi dari ZIP aktif |
-| Sumber penugasan | `kasus_2a_18225113.zip`; `PENUGASAN.md` perlu diperiksa |
+| Nama mahasiswa | Naufal Rasya (sesuai data paket dan konfirmasi sebelumnya; bukan verifikasi independen) |
+| NIM | 18225113 (sesuai data paket dan konfirmasi sebelumnya) |
+| Kelas dan tanggal | K01; 15 Oktober 2026 |
+| Nomor/judul kasus | Sesi 2a; Kasus 2 — Persahabatan dan Profesionalitas |
+| Nama dan ID target | Elsa (K2-05) |
+| Versi bank/aturan penugasan | Bank 2.0; paket individual 2.0 |
 | Modalitas | Teks/chat |
-| Konteks nyata/fiktif | Simulasi percakapan mengenai konflik tugas kelompok |
-| Kelengkapan transkrip | Parsial; ringkasan percakapan tersedia, tetapi transkrip verbatim lengkap belum tersedia |
-| Nama laporan menurut paket | `hasil_2a.qmd`; verifikasi dengan `PENUGASAN.md` |
-| Konfirmasi identitas/ringkasan | ID giliran konfirmasi belum tersedia dalam ringkasan |
+| Kasus nyata/fiktif | Kasus simulasi; situasi kelompok kuliah hipotetis |
+| Kelengkapan transkrip | Parsial. Respons mahasiswa dicatat dari percakapan sesi ini. Beberapa giliran asisten diringkas secara wajar; laporan ini bukan ekspor verbatim lengkap seluruh antarmuka. |
 
 # B) Kasus dan Tujuan
 
 ## Kasus dan tujuan tindakan
 
-Kasus ini membahas situasi ketika Elsa menghadapi tugas kelompok dengan tenggat sekitar 48 jam. Elsa merasa bagian tugas yang diberikan terlalu berat dan pembagian tanggung jawab kurang adil. Ia juga khawatir bahwa meminta pembagian ulang akan menambah beban anggota kelompok lain.
+Brief kasus: tenggat tugas kelompok tinggal 48 jam. Teman dekat belum mengirimkan bagiannya dan merasa pembagian tugas tidak adil. Mahasiswa diminta membuka percakapan, memahami masalah, menjaga hubungan, dan menyepakati tanggung jawab yang realistis.
 
-Dalam percakapan, saya mencoba memahami masalah Elsa dengan menanyakan apakah ia sudah mendapatkan tugas dan apakah ada hal yang ingin ditanyakan. Saya kemudian menggali perasaannya mengenai pembagian tugas, mendengarkan kekhawatirannya, menawarkan bantuan, dan menyarankan agar kelompok membicarakan pembagian tanggung jawab bersama.
+Tujuan yang tampak dari tindakan mahasiswa adalah membantu Elsa menjelaskan masalah tanpa merasa disalahkan, mengajak anggota kelompok berdiskusi, menyediakan bantuan bila mampu, dan menjaga tanggung jawab bersama terhadap hasil tugas.
 
-Saya juga mempertimbangkan kondisi anggota yang tidak hadir dengan mengusulkan komunikasi melalui chat atau telepon. Tujuannya adalah mencari penyelesaian yang adil tanpa langsung menyalahkan salah satu anggota.
+Indikator keberhasilan yang muncul dari jawaban mahasiswa:
 
-| Unsur | Isi |
-|---|---|
-| Tujuan komunikasi/tindakan | Membantu Elsa mengatasi persoalan pembagian tugas dengan komunikasi terbuka, bantuan konkret, dan tanggung jawab bersama. |
-| Keadaan awal | Elsa merasa tugasnya terlalu berat dan pembagian tugas kurang adil. Ia khawatir pembagian ulang akan merepotkan anggota lain. |
-| Indikator keberhasilan | Elsa dapat menjelaskan kendalanya, mengidentifikasi bantuan yang diperlukan, dan mempertimbangkan komunikasi dengan kelompok. |
-| Batas dan pilihan target | Elsa tetap menentukan langkah yang akan diambil. Bantuan tidak berarti saya mengambil alih seluruh tanggung jawabnya. |
-| Tenggat | Sekitar 48 jam berdasarkan ringkasan kasus; tanggal dan jam aktual perlu diverifikasi. |
+- Elsa bersedia menjelaskan apa yang dirasanya tidak adil;
+- kelompok bersedia mendiskusikan kesulitan tanpa saling menyalahkan;
+- bantuan dan koordinasi diatur dengan mempertimbangkan ketersediaan anggota;
+- tugas tetap dikerjakan sebagai tanggung jawab kelompok;
+- hubungan pertemanan dengan anggota kelompok tetap dapat berkembang.
 
 ## Profil awal komunikator
 
-Bagian ini membahas diri saya sebagai mahasiswa yang menjalankan simulasi, bukan profil Elsa.
-
-| Unsur | Laporan/dugaan awal | Bukti/ID | Kepastian dan batas |
+| Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
 |---|---|---|---|
-| Persepsi/SWOT subjektif | Saya memandang masalah Elsa sebagai persoalan pembagian beban, komunikasi kelompok, dan kekhawatiran terhadap dampak keputusan pada teman. | Ringkasan percakapan; ID giliran belum tersedia. | Interpretasi berdasarkan ringkasan, bukan pengukuran objektif. |
-| Attitude | Saya berusaha mendengarkan, membantu, dan menghindari penyelesaian yang menyalahkan satu pihak. | Ringkasan pendekatan komunikasi. | Sikap yang tampak dari pendekatan yang dilaporkan; konsistensi perlu diperiksa melalui transkrip. |
-| Knowledge | Saya memahami bahwa tugas kelompok memerlukan pembagian tanggung jawab dan komunikasi di antara anggota. | Ringkasan refleksi. | Pemahaman umum; penerapan efektif belum dapat dinilai secara lengkap. |
-| Skill | Saya mencoba menggali masalah, menawarkan bantuan, dan mengusulkan diskusi kelompok. | Ringkasan percakapan. | Keterampilan perlu dinilai dari pertanyaan, respons, dan tindak lanjut aktual. |
-| Preferensi/MBTI jika dilaporkan | Belum ada laporan preferensi MBTI diri yang dapat diverifikasi. | Tidak tersedia. | Tidak menyimpulkan tipe kepribadian dari percakapan. |
-| Peran, karakter, kultur/ko-kultur | Konteksnya adalah mahasiswa yang bekerja dalam kelompok akademik dan menjaga hubungan pertemanan. | Konteks kasus. | Tidak cukup bukti untuk membuat generalisasi tentang karakter atau budaya individu. |
+| SWOT subjektif | Mahasiswa tidak mengisi SWOT formal pada sesi ini. Perilaku yang terlihat: mau bertanya, menawarkan bantuan, dan mengundang pendapat kelompok. Potensi kendala: rencana masih umum dan belum menentukan tugas, penanggung jawab, serta tenggat rinci. | U002–U012 | Interpretasi sementara dari percakapan |
+| Attitude | Mengutamakan penyelesaian bersama, tidak menyalahkan, dan mempertahankan pertemanan. | U003, U006, U008, U012, U015 | Laporan dan sikap yang ditampilkan dalam simulasi |
+| Knowledge | Memahami bahwa satu masalah dapat berdampak pada seluruh kelompok dan bahwa diskusi dapat membantu menyelesaikannya. | U010, U012, U015 | Pemahaman yang dinyatakan; hasil nyata belum diamati |
+| Skill | Mampu memulai dengan pertanyaan terbuka, menawarkan bantuan, mengusulkan pertemuan, dan meminta masukan. Masih perlu memperjelas redistribusi tugas, tenggat, penanggung jawab, serta rencana cadangan. | U002, U004, U006, U008, U011 | Demonstrasi komunikasi teks; pelaksanaan kelompok nyata tidak teramati |
+| Preferensi/MBTI jika dilaporkan | Tidak ada tipe MBTI mahasiswa yang dilaporkan; tidak didiagnosis. | Seluruh sesi | Tidak dinilai |
+| Karakter, peran, kultur/ko-kultur | Mahasiswa berperan sebagai teman dekat sekaligus anggota kelompok. Ia menggunakan gaya bahasa santai dan inklusif seperti “ges” dan “kita”. | U006, U008, U010 | Bukti gaya bahasa dalam simulasi |
 
 ## Dugaan awal profil target dan rencana
 
-Sebelum menyimpulkan kebutuhan Elsa, saya perlu membedakan fakta yang disampaikan target dari dugaan saya. Fakta yang tersedia dalam ringkasan adalah bahwa Elsa merasa tugasnya berat, menilai pembagian kurang adil, dan khawatir meminta pembagian ulang akan membebani teman.
+Sebelum profil internal dibuka, mahasiswa belum menyatakan dugaan SWOT/ASK formal tentang Elsa. Dalam dialog, ia memperlakukan masalah sebagai kemungkinan ketidakadilan pembagian tugas dan mengajukan klarifikasi sebelum menentukan solusi.
 
-| TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
+| TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan/terlihat | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | Membantu Elsa mencari penyelesaian yang realistis terhadap beban tugas. | Sikap terbuka, pengetahuan mengenai pembagian tanggung jawab, dan keterampilan berkomunikasi. | Mengklarifikasi masalah dan tujuan Elsa. | Elsa dapat menjelaskan kendala dan kebutuhan bantuannya. |
-| Attention | Perhatian diarahkan pada beban tugas dan kekhawatiran Elsa. | Mendengarkan tanpa langsung menghakimi. | Pertanyaan terbuka dan parafrasa. | Masalah utama dapat dirumuskan dengan lebih jelas. |
-| Interest | Menggali mengapa pembagian dianggap tidak adil dan apa yang menghambat diskusi. | Memahami alternatif penyelesaian. | Eksplorasi kebutuhan, beban, dan tenggat. | Alternatif yang relevan mulai teridentifikasi. |
-| Desire | Mendorong Elsa mempertimbangkan diskusi yang tidak menyalahkan anggota. | Menguatkan tanggung jawab dan kerja sama. | Menawarkan bantuan serta menyusun opsi komunikasi. | Elsa menunjukkan pilihan atau kesiapan untuk membahas masalah. |
-| Action | Menentukan langkah komunikasi dengan kelompok. | Melatih penyampaian kendala dan permintaan bantuan. | Diskusi kelompok, chat, atau telepon bagi anggota yang tidak hadir. | Ada rencana komunikasi; pelaksanaan aktual perlu diverifikasi. |
+| Target | Memahami kesulitan Elsa dan menyelesaikan tugas sambil menjaga pertemanan | A: mengurangi kekhawatiran disalahkan; K: memperjelas sumber beban; S: membagi ulang pekerjaan | Bertanya terbuka, menawarkan dukungan, melibatkan kelompok | Elsa menjelaskan masalah dan bersedia berdiskusi |
+| Attention | Elsa khawatir perubahan menyulitkan anggota lain | A: menunjukkan masalahnya boleh dibicarakan | “Kurang adilnya gmn ni maksud lu coba jelasin dlu ke gw” | Elsa menguraikan beban yang dirasa lebih besar |
+| Interest | Elsa mengungkap bagian tugas lebih banyak/sulit | K: memperjelas cakupan dan kesulitan | Mengusulkan bantuan dan diskusi kelompok | Kesulitan dan kebutuhan bantuan teridentifikasi |
+| Desire | Elsa bersedia mempertimbangkan diskusi tetapi takut dianggap merepotkan | A: memastikan ia tidak otomatis disalahkan; menghormati anggota lain | Pesan grup dan kerkom, dengan opsi telepon/chat | Kesediaan berdiskusi meningkat dalam simulasi |
+| Action | Rencana koordinasi ada, namun belum rinci | S: menentukan tugas yang dialihkan, penanggung jawab, tenggat, dan indikator selesai | Mengajak kerkom dan meminta pendapat kelompok | Belum ada kesepakatan pembagian konkret dalam sesi |
 
 # C) Skrip Percakapan
 
-**Status: transkrip parsial.**
+**Sumber transkrip:** `Simulasi_Percakapan_KIPP_Sesi_1_sampai_3b(1).md`, bagian Sesi 2A. Percakapan ini merupakan simulasi komunikasi dengan AI sesuai skenario tugas; tokoh lawan bicara adalah karakter simulasi, bukan responden manusia nyata.
 
-Ringkasan percakapan tersedia, tetapi teks verbatim dan nomor setiap giliran belum tersedia. Oleh sebab itu, bagian ini tidak menggunakan dialog rekaan sebagai transkrip.
+**Catatan:** Ini transkrip ringkas berdasarkan percakapan aktual, bukan dialog contoh yang dikarang. Kutipan jawaban mahasiswa dipertahankan sejauh tersedia. ID U = pengguna/mahasiswa; AI = asisten/simulator.
 
-## Ringkasan interaksi yang tersedia
+## Identifikasi dan brief
 
-1. **Pembukaan dan klarifikasi.** Saya menanyakan apakah Elsa sudah mendapatkan tugas dan apakah ada hal yang ingin ditanyakan. Pendekatan ini bertujuan membuka ruang untuk menyampaikan kendala.
+**AI001 — Brief kasus**  
+Asisten memperkenalkan Sesi 2a, Elsa (K2-05), dengan tenggat tugas kelompok 48 jam, bagian Elsa belum dikirim, dan perasaan bahwa pembagian tugas tidak adil. Elsa membuka: “Saya khawatir orang lain justru kesulitan kalau kita mengubah ini.”
 
-2. **Eksplorasi masalah.** Elsa menyampaikan bahwa bagian tugasnya terasa terlalu berat dan pembagian tugas kurang adil. Ia juga khawatir bahwa pembagian ulang akan merepotkan anggota lain.
+**U001**  
+“el lu udh dpt tugas lu kan ada yg mau ditanya ga?”
 
-3. **Mendengarkan dan menawarkan bantuan.** Saya berusaha memahami kekhawatiran Elsa, menawarkan bantuan, dan menyarankan agar persoalan dibicarakan bersama kelompok.
+**AI002 — Respons Elsa**  
+Elsa menyampaikan bahwa ia sudah mendapat tugas, tetapi merasa pembagiannya kurang adil; ada hal yang membuatnya keberatan, namun ia khawatir perubahan membuat anggota lain kesulitan karena tenggat tinggal dua hari.
 
-4. **Koordinasi dengan anggota lain.** Saya mempertimbangkan penggunaan chat atau telepon untuk menghubungi anggota yang tidak hadir agar keputusan tidak hanya dibuat berdasarkan informasi dari sebagian anggota.
+**U002**  
+“kurang adilnya gmn ni maksud lu coba jelasin dlu ke gw”
 
-5. **Tanggung jawab bersama.** Saya menekankan bahwa pembagian tugas perlu dibahas secara terbuka dan tidak langsung mengarah pada menyalahkan seseorang. Persahabatan tetap perlu disertai tanggung jawab terhadap tugas bersama.
+**AI003 — Respons Elsa**  
+Elsa menjelaskan bahwa bagiannya terasa lebih banyak dan lebih sulit. Ia takut hasilnya tidak maksimal jika mengerjakannya sendiri, tetapi tidak enak meminta pembagian ulang karena anggota lain sudah mulai bekerja.
 
-**Catatan:** Tempelkan seluruh pesan aktual mahasiswa dan AI di bagian ini berdasarkan riwayat sesi asli. Berikan ID U001, AI001, dan seterusnya sesuai urutan yang benar. Ringkasan di atas bukan pengganti transkrip lengkap.
+**U003**  
+“menurut gw karena ini dl 2 hari dan tugaslu paling banyak kita bisa ajak kelompok yg lain untuk bantu kalau nanti ada kesulitan lu bisa ngomong gw bakal bantu dan ajak yg lain juga buat bantu”
+
+**AI004 — Respons Elsa**  
+Elsa berterima kasih, tetapi khawatir meminta bantuan akan merepotkan anggota lain atau membuat mereka mengulang pekerjaan.
+
+**U004**  
+“justru lu haurs pahamin dlu tugaslu skrg gmn mumpung masih awal dan ketika udh tau masalahnya lu bisa ceritain nanti ke grup (ceritanya udah bikin grup) nanti bisa diskusi tergantung dengan tugas masing" dan nentuin solusinya”
+
+**AI005 — Respons Elsa**  
+Elsa bersedia memeriksa bagiannya dan membicarakan masalah ke grup, tetapi masih takut anggota lain tidak mau membantu karena punya tugas masing-masing.
+
+**U005**  
+“kalo untuk membantu itu emg tergantung orangnya tapi gw bakal bantu karena gw sadar ini kerja kelompok dan dl 2 hari dan gw juga akan coba ajak dengan mengetag" orang dan kayanya gw akan ngajak untuk ketemuan di suatu tempat untuk ekrja kelompok buat diskusi”
+
+**AI006 — Respons Elsa**  
+Elsa setuju berdiskusi, tetapi khawatir anggota lain merasa disalahkan karena pembagian tugas.
+
+**U006**  
+“ges besok kita kerkom yok jam sekian di mana ge untuk membahas tugas kelompok kita sekalian diskusi kalo emang ada kesulitan atau masalah kita bisa diskusiin supaya kerjanta lancar nanti”
+
+**AI007 — Respons Elsa**  
+Elsa setuju ikut kerkom, lalu bertanya bagaimana tugas tetap berjalan jika ada anggota tidak bisa hadir dan tenggat tinggal sehari lebih.
+
+**U007**  
+“kalo emang bener" gabisa gpp ges kita tetep kumpul aja nanti klo emg yg ga hadir bsia ditelpon kita telpon aja klo bener" gabisa nanti di chat aja yang gabisa hadir tapi tolong yang bisa hadir ya ges”
+
+**AI008 — Pertanyaan evaluasi simulasi**  
+Asisten menanyakan tanda keberhasilan selain tugas selesai tepat waktu.
+
+**U008**  
+“menurut saya justru bukan hanya menjaga kita juga bisa berteman dengan teman yg lain di klompok ini”
+
+## Evaluasi sementara
+
+**AI009**  
+Asisten menanyakan tindakan yang paling membuat Elsa merasa didengarkan dan dipercaya.
+
+**U009**  
+“menurut saya justru di awal lah yang membuat akhirnya dia percaya dan cerita”
+
+**AI010 — Uji situasi kelompok**  
+Asisten menghadirkan anggota kelompok yang berkata bahwa bagiannya sudah selesai dan diskusi tambahan dapat menambah pekerjaan.
+
+**U010**  
+“justru klo ga dibahas dan dibiarin aja misal dipaksa kelar semua tanpa bahas masalah ini dan saat penilaian ada masalah dan kelompok kita yang kena, bukannya gw nyalahin elsa tapi bayanghin aja klo yg ada masalah ternyata di lu atau yg lain ataupun gw”
+
+**AI011 — Pertanyaan solusi**  
+Asisten meminta cara mengajak kelompok menentukan pembagian yang adil tanpa membuat anggota yang sudah selesai mengulang semuanya.
+
+**U011**  
+“saat elsa nanya kalau emang saya tahu saya akan bantu sekaligus sayaa akan tag all dan nanya \"gmn ges menurut kalian\"”
+
+**AI012 — Pertanyaan refleksi**  
+Asisten menanyakan pelajaran terpenting tentang menangani konflik antara pertemanan dan tanggung jawab kelompok.
+
+**U012**  
+“yg terpenting menurut saya adalah berkomunikasi tanpa menyalahkan siapa\" dan meyakinkan kalau ini masalah bersama”
+
+**AI013 — Evaluasi sementara**  
+Asisten meminta mahasiswa menilai kekuatan, kekurangan, dan apakah Elsa telah merasa dipahami serta solusi realistis telah ditemukan.
+
+**U013**  
+“saya sendiri tidak tau gmn perasaan elsa itu sendiri tapi saya sudah berhasil untuk membuat elsa percaya dan membahas masalah ini dan saya sudah berhasil meyakinkan kelompok untuk menyelesaikannya”
+
+## Pengungkapan profil dan refleksi akhir
+
+**AI014 — Pengungkapan profil Elsa**  
+Setelah perkiraan awal disimpan, asisten mengungkapkan profil simulasi Elsa: ia peduli pada orang lain dan kelancaran pekerjaan; teliti dalam rutinitas; merasa beban bantuannya tidak terlihat; batas tanggung jawab belum jelas; dan membutuhkan dukungan konkret untuk redistribusi satu tugas.
+
+**AI015 — Refleksi relasional**  
+Asisten bertanya pesan apa yang paling membantu atau menghambat Elsa merasa dipercaya dan dipedulikan, beserta bukti responsnya.
+
+**U014**  
+“menurut sya yang paling membantu adalah ketika saya meyakinkan dia kalau saya akan berusaha mengajak yg lain untuk membahas masalah dia tanpa dia merasa disalahakan”
+
+**AI016 — Refleksi akhir**  
+Asisten meminta pelajaran tentang menyeimbangkan persahabatan, keadilan pembagian tugas, dan tanggung jawab kelompok, termasuk satu hal yang dipertahankan dan satu hal yang diperbaiki.
+
+**U015**  
+“persahabatan: sebagai sahabat saya akan dengarkan masalahnya dan mencoba membantunya
+keadilan: kalau memang ada yang tidak adil kita bisa diskusi
+tanggung jawab: saya sadar 1 masalah itu adalah masalah kelimpok karena kalau ada yang tidak jalan ya kena smua”
+
+**Catatan keterbatasan tahap:** Uji situasi dengan keberatan anggota kelompok berlangsung sebelum profil Elsa diungkapkan. Protokol ideal meminta uji ulang 3–5 respons setelah pengungkapan profil dengan kendala pelaksanaan yang baru. Untuk menghormati batas waktu sesi, uji ulang pascapengungkapan tidak ditambahkan; karena itu, adaptasi setelah profil dibuka belum teramati.
 
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
-| Unsur | Awal | Akhir | Bukti/ID | Jenis bukti dan batas |
+Tujuan komunikasi tercapai sebagian dalam simulasi: mahasiswa membuka ruang untuk Elsa menjelaskan kesulitannya, menawarkan bantuan, dan mengajak kelompok berdiskusi. Dalam cerita simulasi, Elsa bersedia menjelaskan masalah dan menerima gagasan diskusi; anggota kelompok yang keberatan kemudian bersedia mempertimbangkan diskusi. Namun, pembagian ulang tugas, penanggung jawab, tenggat mikro, dan hasil tugas tidak pernah benar-benar disepakati atau diuji.
+
+| Unsur | Awal | Akhir | Bukti | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Persepsi/kesimpulan SWOT | Elsa memandang pembagian tugas sebagai kurang adil dan khawatir perubahan akan membebani teman. | Percakapan diarahkan pada kemungkinan membicarakan pembagian tugas dan mencari solusi bersama. | Ringkasan percakapan; ID belum tersedia. | Perubahan arah pembahasan; hasil akhir kelompok belum terverifikasi. |
-| Attitude | Elsa khawatir meminta perubahan karena mempertimbangkan beban teman lain. | Saya mendorong keterbukaan dan tanggung jawab bersama. | Ringkasan pendekatan komunikasi. | Sikap yang dibahas; perubahan sikap Elsa tidak dapat dipastikan tanpa bukti tambahan. |
-| Knowledge | Permasalahan berpusat pada beban tugas dan persepsi ketidakadilan. | Pembahasan diarahkan pada komunikasi kelompok dan penyelesaian bersama. | Ringkasan percakapan. | Pemahaman yang dibahas; belum membuktikan peningkatan pengetahuan melalui tes. |
-| Skill/kesiapan | Elsa perlu menyampaikan kendala dan mempertimbangkan cara meminta bantuan. | Opsi diskusi kelompok, chat, atau telepon dibahas. | Ringkasan percakapan. | Ada usulan tindakan; keterampilan belum terbukti meningkat hanya dari kesepakatan. |
+| Kesimpulan SWOT | Tidak diisi formal sebelum simulasi; mahasiswa menduga masalah dapat dibahas bersama | Menekankan masalah bersama dan komunikasi tanpa menyalahkan | U002, U010, U012, U015 | Refleksi dan strategi dalam simulasi |
+| Attitude | Menanyakan kesulitan sebelum menilai | Menjaga persahabatan, mendorong diskusi, dan mengakui tanggung jawab bersama | U002, U006, U012, U015 | Sikap yang ditampilkan, bukan bukti tindakan nyata di luar chat |
+| Knowledge | Mengenali bahwa beban tugas Elsa dirasa lebih besar | Menyadari dampak masalah satu anggota terhadap hasil kelompok | U003, U010, U015 | Pemahaman yang diungkapkan |
+| Skill | Bertanya terbuka dan menawarkan bantuan | Menyarankan kerkom, telepon/chat bagi yang absen, dan meminta pendapat semua anggota | U002, U005–U007, U011 | Keterampilan komunikasi teks; rencana kerja rinci belum terbentuk |
 
-## Evaluasi stimulus-respons dan diagnosis profil
+## Evaluasi stimulus–respons dan diagnosis profil
 
-| Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons target | Perubahan ASK/SWOT | Adaptasi |
-|---|---|---|---|---|---|
-| Pembukaan | Ringkasan tersedia; ID belum tersedia. | Menanyakan apakah tugas sudah diterima dan apakah ada pertanyaan. | Elsa menjelaskan adanya kendala tugas. | Membuka kesempatan untuk mengidentifikasi masalah. | Lanjutkan dengan pertanyaan terbuka dan rangkuman masalah. |
-| Ketidakadilan pembagian | Ringkasan tersedia; ID belum tersedia. | Menggali perasaan Elsa tentang beban tugas dan pembagian tanggung jawab. | Elsa merasa tugasnya terlalu berat dan khawatir meminta pembagian ulang. | Masalah tidak hanya berkaitan dengan beban, tetapi juga kekhawatiran terhadap hubungan dengan teman. | Bedakan beban yang benar-benar tidak seimbang dari persepsi yang belum dikonfirmasi bersama kelompok. |
-| Penawaran bantuan | Ringkasan tersedia; ID belum tersedia. | Menawarkan bantuan dan menyarankan pembicaraan bersama kelompok. | Elsa mempertimbangkan penyelesaian dengan bantuan dan komunikasi. | Mengarahkan masalah menuju alternatif tindakan. | Klarifikasi bentuk bantuan yang dibutuhkan dan batas tanggung jawab masing-masing. |
-| Anggota tidak hadir | Ringkasan tersedia; ID belum tersedia. | Mengusulkan chat atau telepon untuk menjangkau anggota yang tidak hadir. | Respons akhir yang spesifik belum tersedia. | Komunikasi dapat menjangkau anggota yang belum terlibat. | Pastikan semua anggota memperoleh kesempatan menyampaikan kondisi dan pandangannya. |
+| Episode | Stimulus mahasiswa | Respons simulasi | Interpretasi ASK/SWOT dan batas | Adaptasi yang masih dibutuhkan |
+|---|---|---|---|---|
+| U002 | Meminta Elsa menjelaskan apa yang terasa tidak adil | Elsa menjelaskan beban lebih banyak/sulit | Pertanyaan terbuka mendukung keterbukaan; hambatan A mulai terungkap | Klarifikasi cakupan tugas dan contoh beban |
+| U003–U005 | Menawarkan bantuan dan mengajak diskusi kelompok | Elsa mengungkap kekhawatiran merepotkan anggota lain | Dukungan meningkatkan keterbukaan, tetapi kekhawatiran tentang beban anggota lain tetap ada | Jelaskan batas bantuan dan minta kesediaan anggota, bukan mengasumsikannya |
+| U006–U007 | Mengusulkan kerkom dan opsi telepon/chat | Elsa bersedia berdiskusi; simulasi memiliki rencana alternatif untuk yang absen | Kesiapan koordinasi meningkat | Belum ada jadwal spesifik, daftar tugas yang dialihkan, atau penanggung jawab |
+| U010–U011 | Menjelaskan risiko membiarkan masalah dan meminta pendapat grup | Anggota yang keberatan bersedia mempertimbangkan diskusi dalam simulasi | Mahasiswa mengaitkan masalah individu dengan tanggung jawab kelompok | Perlu menghindari argumen yang terasa menekan; sepakati langkah secara transparan |
 
-Informasi yang tersedia belum cukup untuk menetapkan profil MBTI Elsa. Dugaan mengenai kebutuhan komunikasi harus diperlakukan sebagai hipotesis yang perlu divalidasi, bukan diagnosis kepribadian.
+### Perbandingan dengan profil Elsa
+
+Profil internal Elsa (K2-05) menyebut bahwa ia peduli pada kesejahteraan orang dan kesinambungan pekerjaan, teliti dalam rutinitas, khawatir bebannya tidak terlihat, belum jelas mengenai batas tanggung jawab, dan membutuhkan dukungan untuk redistribusi satu tugas. Mahasiswa tidak menyatakan dugaan formal sebelum pengungkapan, tetapi pertanyaan awalnya memberi ruang untuk mengungkap beban; ia kemudian menawarkan bantuan dan diskusi kelompok. Ini cocok dengan kebutuhan pengakuan dan dukungan. Namun, kebutuhan kemampuan/dukungan belum terpenuhi sepenuhnya karena kesepakatan redistribusi yang konkret tidak dibuat.
 
 ## Pengaruh pesan personal dan kualitas relasi
 
-| Episode/ID | Pesan personal/bantuan konkret | Respons teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
-|---|---|---|---|---|
-| Mendengarkan keluhan | Memberi kesempatan Elsa menjelaskan masalah dan kekhawatirannya. | Elsa menjelaskan bahwa tugas terasa berat dan pembagian kurang adil. | Elsa menyampaikan kendalanya; tingkat kepercayaan tidak dapat diukur dari ringkasan saja. | Mendengarkan membantu mengungkap masalah, tetapi tidak otomatis menyelesaikannya. |
-| Menawarkan bantuan | Menawarkan bantuan tanpa langsung mengambil alih seluruh tugas. | Respons rinci terhadap bentuk bantuan belum tersedia. | Belum cukup bukti untuk menilai perubahan rasa aman. | Bantuan perlu disesuaikan dengan kebutuhan dan tanggung jawab Elsa. |
-| Mengajak berdiskusi | Menyarankan komunikasi dengan kelompok, termasuk melalui chat atau telepon. | Hasil diskusi kelompok belum terverifikasi. | Belum diketahui apakah seluruh anggota merasa didengar. | Solusi bersama berpotensi meningkatkan koordinasi, tetapi hasil aktual perlu diperiksa. |
+| Episode | Pesan personal/kepedulian | Respons teramati | Status relasional dan batas inferensi |
+|---|---|---|---|
+| U002–U003 | Meminta penjelasan terlebih dahulu dan menawarkan bantuan | Elsa menjelaskan masalah dan kekhawatiran meminta bantuan | Keterbukaan simulasi meningkat; tidak ada pengukuran psikologis nyata |
+| U004–U007 | Mengakui bantuan bergantung pada orang, menyatakan kesediaan membantu, dan menawarkan diskusi | Elsa bersedia memeriksa tugas dan ikut berdiskusi | Rasa aman/kepercayaan dalam simulasi tampak membaik secara kualitatif; hambatan pelaksanaan tetap ada |
+| U010 | Menjelaskan bahwa masalah satu anggota dapat berdampak pada semua, sambil menyatakan tidak menyalahkan Elsa | Anggota kelompok simulasi mulai bersedia berdiskusi | Pesan menekankan tanggung jawab bersama; dapat terasa argumentatif bila tidak diikuti ruang mendengar |
+| U014 | Mahasiswa menilai dukungan untuk membahas masalah tanpa menyalahkan sebagai pesan paling membantu | Bukti sebelumnya: Elsa mengungkap masalah dan menyetujui diskusi dalam simulasi | Interpretasi mahasiswa didukung respons simulasi, tetapi tidak membuktikan perasaan manusia nyata |
 
-Saya belajar bahwa menjaga hubungan pertemanan bukan berarti menghindari percakapan yang sulit. Kepedulian perlu diwujudkan melalui mendengarkan, bantuan yang relevan, dan komunikasi yang tetap menghormati tanggung jawab setiap anggota.
+Status awal simulasi: keterbukaan belum tinggi karena Elsa khawatir perubahan menyulitkan orang lain dan takut merepotkan. Status akhir simulasi: keterbukaan dan kesediaan berdiskusi meningkat, sementara kebutuhan akan redistribusi tugas dan kejelasan tanggung jawab belum tuntas. Kategori ini adalah catatan simulator, bukan skala psikometri.
 
 ## Uji ulang dan pembelajaran
 
-| Unsur | Bukti/uraian |
-|---|---|
-| Kendala baru atau peristiwa sejenis | Dalam evaluasi pascapengungkapan profil, Elsa mencoba mengerjakan tugas, tetapi uji ulang belum selesai berdasarkan informasi yang tersedia. |
-| Respons awal dibanding uji ulang | Belum tersedia bukti yang cukup untuk membandingkan respons awal dan respons setelah profil lengkap. |
-| Revisi rencana/dukungan | Perlu memperjelas pembagian tugas, mengidentifikasi bagian yang paling sulit, dan menyepakati bentuk bantuan yang tidak menghilangkan tanggung jawab Elsa. |
-| Indikator perbaikan | Elsa dapat menjelaskan bagian yang belum dipahami, meminta bantuan secara spesifik, dan mengetahui langkah berikutnya. |
-| Transfer dan keterbatasan | Strategi komunikasi dapat dicoba pada konflik tugas kelompok lain, tetapi keberhasilan transfer belum teruji. |
-
-Uji ulang yang belum selesai harus dicatat sebagai keterbatasan. Saya tidak dapat menyimpulkan bahwa Elsa telah menguasai tugas atau bahwa masalah kelompok sudah terselesaikan.
+Situasi keberatan dari anggota kelompok memberi kesempatan bagi mahasiswa untuk menjelaskan bahwa masalah perlu dibahas demi hasil bersama. Mahasiswa tidak menyalahkan Elsa dan mengundang pendapat semua anggota. Akan tetapi, skenario tersebut terjadi sebelum profil Elsa diungkapkan, sehingga tidak dapat dihitung sebagai uji ulang pascapengungkapan yang lengkap. Transfer setelah pengungkapan profil belum diamati.
 
 ## Penilaian enam dimensi
 
-| Dimensi | Skor 1-4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
-|---|---|---|---|
-| Tujuan dan konteks | BT | Ringkasan kasus; ID belum tersedia. | Tujuan umum dapat diidentifikasi, tetapi bukti verbatim belum tersedia. |
-| Persepsi dan validasi profil/status | BT | Ringkasan eksplorasi masalah. | Ada upaya memahami kendala, tetapi proses validasi lengkap belum dapat dinilai. |
-| Pemilihan dan urutan repertoar | BT | Ringkasan pembukaan, eksplorasi, dan penawaran bantuan. | Urutan pendekatan diketahui secara umum; urutan pesan aktual perlu diperiksa. |
-| Eksekusi jelas, peduli dan konsisten | BT | Ringkasan pendekatan komunikasi. | Bukti verbatim diperlukan untuk menilai kualitas pelaksanaan secara sahih. |
-| Evaluasi dan adaptasi | BT | Informasi uji ulang yang belum selesai. | Adaptasi dan hasil uji ulang belum cukup untuk dinilai. |
-| Refleksi dan lesson learned | BT | Refleksi yang dirangkum dalam laporan. | Refleksi tersedia, tetapi perlu dicocokkan dengan transkrip dan indikator resmi. |
+Penilaian ini mengikuti enam dimensi rubrik dosen yang berbobot sama: tujuan/konteks; persepsi/validasi; pemilihan dan urutan repertoar; eksekusi pesan; evaluasi/adaptasi; serta refleksi/lesson learned. Skala resmi adalah 0–4 atau BT. Angka di bawah merupakan usulan analisis untuk ditinjau dosen, bukan penetapan nilai resmi.
 
-**Nilai sesi:** Belum dihitung. BT berarti belum dapat ditetapkan, bukan nol. Rumus `jumlah enam skor / 24 x 100` hanya digunakan jika seluruh skor sah tersedia. Penilaian diri, usulan AI, dan nilai resmi dosen harus dibedakan.
+
+Skor berikut adalah **usulan AI untuk moderasi dosen**, bukan nilai resmi. Rubrik dosen menggunakan skala 0–4 atau BT. BT berarti bukti/kesempatan belum cukup, bukan skor nol. Skor pada tabel ini adalah analisis sementara berbasis bukti percakapan, bukan nilai resmi dosen.
+
+| Dimensi | Skor 0–4/BT | Bukti | Alasan |
+|---|---:|---|---|
+| Tujuan dan konteks | 3 | U003, U006, U012 | Memahami kebutuhan menjaga hubungan dan menyelesaikan tugas, meski indikator kerja belum rinci |
+| Persepsi dan validasi profil/status | 3 | U002, U004 | Menggali masalah sebelum menyimpulkan; belum menguji fakta pembagian tugas secara terperinci |
+| Pemilihan dan urutan repertoar | 3 | U002–U007 | Beralih dari klarifikasi ke bantuan dan koordinasi secara masuk akal |
+| Eksekusi jelas, peduli, dan konsisten | 3 | U003, U005–U007, U014 | Menawarkan dukungan konkret dan opsi komunikasi; sebagian rencana masih umum |
+| Evaluasi dan adaptasi | 2 | U010–U011; catatan keterbatasan uji ulang | Menanggapi keberatan, tetapi belum menetapkan pembagian, tenggat mikro, indikator atau rencana cadangan secara spesifik; uji ulang pascapengungkapan tidak dilakukan |
+| Refleksi dan lesson learned | 3 | U012–U015 | Mengidentifikasi komunikasi tanpa menyalahkan dan tanggung jawab bersama; tindak lanjut belum dirumuskan terukur |
+
+**Usulan skor sementara:** 17/24 × 100 = **70,83/100**. Nilai ini memerlukan moderasi dosen. Skor ini tidak menyatakan bahwa tujuan tugas kelompok nyata telah tercapai; ia menilai bukti komunikasi dalam simulasi.
+
+**Status bukti percakapan:** Bukti yang dianalisis adalah percakapan mahasiswa dengan simulator AI dalam skenario tugas. Karena itu, yang dinilai adalah demonstrasi pilihan kata, urutan respons, klarifikasi, penanganan keberatan, evaluasi, dan refleksi mahasiswa selama simulasi. Respons tokoh AI tidak diposisikan sebagai kesaksian orang nyata atau bukti hasil implementasi di dunia nyata.
+
+## Pemetaan bukti terhadap CPMK dosen
+
+**Pemetaan:** CPMK 4 — demonstrasi komunikasi publik/profesional, sub-CPMK 4.1 menurut pemetaan operasional asesmen dosen.
+
+Tabel berikut menghubungkan tindakan yang benar-benar tercatat dalam bagian C dengan enam dimensi rubrik. ID merujuk pada giliran percakapan yang sudah ada; isi dialog tidak ditulis ulang pada bagian ini.
+
+| Dimensi rubrik | ID bukti | Analisis bukti |
+|---|---|---|
+| Tujuan/konteks | U001–U003, U006 | Memahami bahwa tujuan percakapan adalah membantu Elsa menjelaskan keberatan, menjaga hubungan, dan mengupayakan penyelesaian tugas kelompok. |
+| Persepsi/validasi | U002–U004 | Meminta Elsa menjelaskan bagian yang dirasa tidak adil sebelum menentukan solusi; konteks beban kerja belum diverifikasi dengan seluruh anggota. |
+| Pemilihan/urutan repertoar | U002–U012 | Menggunakan klarifikasi, menawarkan bantuan, mengajak diskusi kelompok, dan membuka beberapa kanal koordinasi. |
+| Eksekusi pesan | U003, U005–U008, U014 | Memakai bahasa akrab dan tidak menyalahkan, sambil menekankan tanggung jawab bersama; beberapa instruksi belum spesifik. |
+| Evaluasi/adaptasi | U010–U011 | Menanggapi keberatan dan mencoba menjaga kesediaan berdiskusi, tetapi belum menetapkan pembagian ulang, penanggung jawab, tenggat mikro, atau rencana cadangan. |
+| Refleksi/lesson learned | U012–U015 | Mengidentifikasi pentingnya komunikasi tanpa menyalahkan dan tanggung jawab bersama; tindak lanjut belum dibuktikan melalui hasil kelompok nyata. |
+
+**Kesimpulan keterukuran:** Percakapan simulasi menunjukkan keterampilan membuka dialog, mengklarifikasi persepsi, menawarkan dukungan, dan mengajak koordinasi. Bukti ini dapat dianalisis terhadap sub-CPMK 4.1 sesuai pemetaan asesmen dosen, tetapi tidak membuktikan bahwa kelompok nyata mencapai kesepakatan atau menyelesaikan tugas.
+
+**Batas bukti yang harus dipertahankan:** Transkrip sumber yang tersedia ditandai parsial/ringkas. Arsip gabungan sudah dilampirkan; bagian yang tidak tersedia tetap tidak boleh direka. Karena kasus Elsa bersifat simulasi, jangan menyebut respons Elsa sebagai tanggapan teman nyata.
 
 ## Refleksi dan lesson learned mahasiswa
 
-- **Dugaan yang dikoreksi:** Masalah pembagian tugas tidak cukup diselesaikan dengan meminta seseorang bekerja lebih keras. Beban, tenggat, dan pembagian tanggung jawab perlu dibicarakan secara terbuka.
-- **Stimulus efektif/tidak efektif:** Pertanyaan awal dan kesediaan mendengarkan membantu mengungkap kekhawatiran Elsa. Namun, penawaran bantuan perlu diikuti klarifikasi tentang bagian yang benar-benar membutuhkan bantuan.
-- **Pertumbuhan PASK/ASK diri:** Saya berlatih mempertimbangkan masalah dari sudut pandang orang lain, menjaga sikap tidak menghakimi, dan menawarkan alternatif komunikasi. Peningkatan keterampilan nyata belum dapat dipastikan tanpa uji ulang yang lengkap.
-- **Relasi:** Mendengarkan dan menawarkan bantuan dapat menunjukkan kepedulian. Akan tetapi, saya tidak dapat menyimpulkan tingkat kepercayaan Elsa atau perubahan emosinya tanpa bukti respons yang memadai.
-- **Preferensi, peran, budaya:** Hubungan pertemanan dan tanggung jawab akademik sama-sama relevan. Saya perlu menjaga keseimbangan antara menghormati hubungan dan membahas masalah secara profesional tanpa menggeneralisasi karakter seseorang.
-- **Pelajaran untuk situasi berikutnya:** Saya akan mengklarifikasi masalah, merangkum pemahaman, bertanya tentang bantuan yang dibutuhkan, dan membantu menyusun langkah yang dapat dilakukan tanpa mengambil alih tanggung jawab target.
+Mahasiswa menyatakan:
+
+- Persahabatan: sebagai sahabat, ia akan mendengarkan masalah dan mencoba membantu.
+- Keadilan: jika ada yang tidak adil, kelompok dapat mendiskusikannya.
+- Tanggung jawab: satu masalah merupakan masalah kelompok karena jika satu bagian tidak berjalan, semua dapat terdampak.
+
+Mahasiswa menilai bahwa pesan paling membantu adalah kesediaan mengajak anggota lain membahas masalah Elsa tanpa menyalahkannya. Pelajaran ini konsisten dengan pendekatannya untuk membuka percakapan, menawarkan bantuan, dan melibatkan kelompok. Perbaikan yang relevan adalah menerjemahkan diskusi menjadi kesepakatan operasional: tugas mana yang dialihkan, siapa mengambilnya, kapan selesai, bantuan apa yang diperlukan, dan bagaimana progres dilaporkan.
 
 ## Tindak lanjut dan batas bukti
 
-| Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
-|---|---|---|---|---|---|
-| Mengidentifikasi bagian tugas yang paling sulit | Elsa | Secepatnya setelah kendala diketahui | Daftar tugas dan tenggat | Bagian yang sulit dapat dijelaskan secara spesifik | Usulan |
-| Mengomunikasikan ketimpangan beban | Elsa dan anggota kelompok | Sebelum tenggat tugas | Chat atau diskusi kelompok | Setiap anggota dapat menyampaikan kondisi dan tanggung jawabnya | Usulan |
-| Menyepakati pembagian atau bantuan | Seluruh anggota kelompok | Setelah diskusi | Daftar tugas dan prioritas | Pembagian dan tenggat diperjelas | Usulan |
-| Memeriksa kemajuan | Elsa dan kelompok | Sebelum tenggat berakhir | Pembaruan progres | Kendala baru diketahui dan ditindaklanjuti | Usulan |
-| Mengevaluasi hasil komunikasi | Saya | Setelah proses selesai | Refleksi dan umpan balik | Dapat membedakan tindakan yang membantu dan yang perlu diperbaiki | Rencana refleksi |
+Tindak lanjut yang disarankan untuk praktik nyata: (1) minta Elsa menunjukkan bagian tugas yang paling berat; (2) cek pekerjaan anggota lain dan kesediaan mereka membantu; (3) sepakati redistribusi satu subtugas, penanggung jawab, dan tenggat; (4) buat kanal kabar singkat bagi anggota yang tidak hadir; (5) periksa progres sebelum tenggat. Ini rekomendasi laporan, bukan tindakan yang sudah dilakukan.
 
-Batas bukti laporan ini meliputi transkrip yang belum lengkap, ID giliran yang belum terverifikasi, dan uji ulang yang belum selesai. Rencana tindak lanjut tidak boleh dianggap sebagai kegiatan yang sudah dilaksanakan. Tanggal, versi paket, dan nama berkas final perlu dicocokkan dengan ZIP aktif.
+Semua respons Elsa dan anggota kelompok adalah bagian dari simulasi AI. Laporan tidak dapat membuktikan perasaan manusia nyata, kualitas tugas akhir, atau keberhasilan kerja kelompok. Adaptasi pascapengungkapan profil belum teramati karena sesi dijaga ringkas sesuai batas waktu mahasiswa.
 
-**Konfirmasi akhir:** Identitas mahasiswa dicantumkan pada laporan. ID giliran konfirmasi dan koreksi akhir terhadap ringkasan perlu dilengkapi dari riwayat percakapan asli sebelum laporan dinyatakan lengkap.
+## Bobot dan status administratif UTS
+
+| Komponen | Bobot UTS | Keterangan |
+|---|---:|---|
+| Makalah pra-UTS | 10% | Nilai 100 ditetapkan dosen pada 17 Desember 2026. |
+| Sesi 1 | 18% | Laporan ini memuat analisis enam dimensi; status resmi mengikuti verifikasi bukti oleh dosen. |
+| Sesi 2a | 18% | Laporan ini memuat analisis enam dimensi; status resmi mengikuti verifikasi bukti oleh dosen. |
+| Sesi 2b | 18% | Laporan ini memuat analisis enam dimensi; status resmi mengikuti verifikasi bukti oleh dosen. |
+| Sesi 3a | 18% | Laporan ini memuat analisis enam dimensi; status resmi mengikuti verifikasi bukti oleh dosen. |
+| Sesi 3b | 18% | Laporan ini memuat analisis enam dimensi; status resmi mengikuti verifikasi bukti oleh dosen. |
+
+Rumus administratif UTS: **0,10 × nilai makalah + 0,18 × (S1 + S2a + S2b + S3a + S3b)**. Nilai usulan AI yang tercantum pada tabel penilaian enam dimensi bukan nilai resmi dan tidak boleh dianggap sebagai keputusan dosen.
+
+**Catatan penting:** Pada snapshot asesmen dosen tanggal 17 Desember 2026, kelima sesi NIM 18225113 masih tercatat BT karena bukti yang diperiksa pada tautan repo saat itu dinilai belum memenuhi syarat keterlacakan/transkrip. Paket revisi ini kini menyertakan arsip percakapan gabungan sebagai lampiran bukti yang lebih terperinci. Snapshot portal tetap merupakan catatan pada tanggal tersebut dan tidak otomatis berubah hanya karena berkas revisi diperbarui. BT hanya dapat diubah oleh dosen setelah memeriksa bukti yang sah.
 
 {{< include "../../includes/uts-penilaian.md" >}}
 
 ::: {.assessor-only}
 ### Assessment dosen
 
-**Skor:** — / 20  
+**Skor:** — / 24  
 **Evidence yang mendukung:** —  
 **Prioritas perbaikan:** —  
 **Keputusan:** Belum dinilai / Perlu revisi / Tercapai

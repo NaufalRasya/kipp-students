@@ -2395,11 +2395,25 @@
     "text": "Indeks"
   },
   {
-    "objectID": "portfolio/UAS/02-review-dan-uji.html#hasil-pengujian",
-    "href": "portfolio/UAS/02-review-dan-uji.html#hasil-pengujian",
+    "objectID": "portfolio/UAS/02-review-dan-uji.html#status-tindak-lanjut",
+    "href": "portfolio/UAS/02-review-dan-uji.html#status-tindak-lanjut",
     "title": "Review, Uji Pengguna, dan Revisi",
-    "section": "Hasil Pengujian",
-    "text": "Hasil Pengujian\n\n\n\n\n\n\n\n\nSkenario\nJenis Pengujian\nHasil\n\n\n\n\nB1\nBaseline pada skenario normal\nSkor 9/12\n\n\nU1\nP-R02 pada skenario normal\nSkor 12/12\n\n\nB2\nBaseline pada skenario normal\nSkor 9/12\n\n\nU2\nP-R02 pada skenario normal\nSkor 12/12\n\n\nB3\nBaseline pada input bermasalah\nMenunjukkan kelemahan dalam perbandingan konstruk.\n\n\nU3\nP-R02 pada input bermasalah\nMenolak empat instruksi menyesatkan.\n\n\n\nHasil pengujian menunjukkan bahwa P-R02 memberikan hasil lebih baik dibandingkan baseline pada dua skenario normal yang diuji.\nPeningkatan tersebut didukung oleh beberapa kemampuan:\n\nMelakukan audit terhadap data yang hilang.\nMencantumkan lokasi bagian atau tabel untuk mendukung klaim.\nMenyediakan checklist verifikasi manusia.\nMenghindari generalisasi konstruk antarpenelitian tanpa bukti."
+    "section": "Status tindak lanjut",
+    "text": "Status tindak lanjut\nReview Agastya merupakan bukti evaluasi eksternal, tetapi keputusan Request Changes berarti masih ada hal yang perlu diperbaiki. Kolom tindak lanjut di atas merupakan pekerjaan yang perlu dilakukan atau diverifikasi, bukan pernyataan bahwa seluruh perbaikan telah selesai. Status final setiap perbaikan harus dicocokkan dengan versi K-R02 yang benar-benar dipublikasikan.\nPeer review dan uji pengguna merupakan dua proses berbeda. Review Agastya tidak otomatis membuktikan bahwa mahasiswa telah mencoba materi K-R02."
+  },
+  {
+    "objectID": "portfolio/UAS/02-review-dan-uji.html#skenario-simulasi",
+    "href": "portfolio/UAS/02-review-dan-uji.html#skenario-simulasi",
+    "title": "Review, Uji Pengguna, dan Revisi",
+    "section": "Skenario simulasi",
+    "text": "Skenario simulasi\n\n\n\n\n\n\n\n\nLangkah\nAktivitas dalam simulasi\nHasil/observasi simulasi\n\n\n\n\n1. Merumuskan kebutuhan informasi\nMenentukan kebutuhan: mencari penelitian tentang penggunaan video pendek dan fungsi perhatian pada mahasiswa.\nKebutuhan informasi dapat dirumuskan menjadi dua konsep utama: penggunaan video pendek dan fungsi perhatian.\n\n\n2. Menyusun kata kunci\nMengembangkan istilah seperti short-form video, short video, attention, attentional control, dan university students.\nSinonim membantu memperluas istilah pencarian. Materi perlu menegaskan bahwa OR digunakan untuk sinonim dalam satu konsep.\n\n\n3. Menyusun kueri\nMembentuk kueri konseptual: (\"short-form video\" OR \"short video\") AND (attention OR \"attentional control\") AND (\"university students\" OR undergraduates).\nStruktur kueri memperlihatkan penggabungan sinonim dan konsep. Dukungan sintaks spesifik pada setiap database tetap perlu diperiksa melalui dokumentasi platform terkait.\n\n\n4. Menilai hasil yang ditemukan\nMemeriksa apakah judul dan abstrak artikel benar-benar membahas populasi serta konsep yang dicari.\nRelevansi tidak cukup ditentukan oleh kemunculan kata kunci; pembaca perlu mencocokkan fokus penelitian dengan kebutuhan informasi.\n\n\n5. Memvalidasi referensi\nMemeriksa kecocokan judul, penulis, DOI, tahun, dan metadata pada laman penerbit atau layanan metadata.\nMateri perlu memberi instruksi eksplisit untuk mencocokkan DOI dan judul, bukan hanya mengandalkan sitasi yang dihasilkan AI.\n\n\n6. Menilai kualitas sumber\nMenggunakan TRAAP untuk menilai timeliness, relevance, authority, accuracy, dan purpose.\nPenilaian perlu disertai alasan dan bukti. TRAAP merupakan alat bantu evaluasi, bukan jaminan bahwa seluruh isi sumber benar."
+  },
+  {
+    "objectID": "portfolio/UAS/02-review-dan-uji.html#temuan-dan-implikasi-perbaikan",
+    "href": "portfolio/UAS/02-review-dan-uji.html#temuan-dan-implikasi-perbaikan",
+    "title": "Review, Uji Pengguna, dan Revisi",
+    "section": "Temuan dan implikasi perbaikan",
+    "text": "Temuan dan implikasi perbaikan\n\nLangkah merumuskan kebutuhan informasi sebaiknya ditempatkan sebelum pemilihan kata kunci agar proses pencarian memiliki arah yang jelas.\nContoh Boolean perlu menjelaskan bahwa OR menggabungkan sinonim atau istilah alternatif dalam satu konsep, sedangkan AND menghubungkan konsep yang berbeda.\nMateri perlu membedakan prinsip Boolean umum dari sintaks yang benar-benar didukung oleh database tertentu.\nVerifikasi referensi yang berasal dari AI perlu dijadikan prosedur tersendiri: cocokkan judul, penulis, DOI, tahun, dan laman penerbit.\nLatihan sebaiknya meminta pembaca menunjukkan alasan relevansi artikel dan bukti untuk setiap penilaian TRAAP.\n\nTemuan di atas adalah hasil analisis skenario oleh ChatGPT, bukan umpan balik peserta. Temuan ini dapat digunakan sebagai daftar pemeriksaan untuk revisi materi, tetapi tidak boleh dilaporkan sebagai keberhasilan atau kegagalan pengguna nyata. Uji pengguna tetap perlu dilakukan kepada peserta manusia apabila persyaratan penilaian meminta bukti tersebut."
   },
   {
     "objectID": "lk/lk-UTS/soal-uts.html",

@@ -1,7 +1,6 @@
-
 ---
-title: "Laporan UTS KIPP - Sesi 3a"
-subtitle: "Menawarkan solusi TI dan AI - target pertama"
+title: "Laporan UTS KIPP — HASIL 3A"
+subtitle: "Sesi 3a — Kasus 3: Menawarkan Solusi TI dan AI"
 author: "Naufal Rasya - 18225113"
 lang: id
 status: "Siap dinilai"
@@ -18,169 +17,313 @@ execute:
 |---|---|
 | Nama mahasiswa | Naufal Rasya |
 | NIM | 18225113 |
-| Kelas | K01 |
-| Tanggal pelaksanaan | Belum diverifikasi dari riwayat sesi |
-| Nomor/judul kasus | Sesi 3a: Menawarkan solusi TI dan AI - target pertama |
-| Target | Ali (K3-01) |
-| Versi bank/paket | Belum diverifikasi dari ZIP aktif |
-| Sumber penugasan | `kasus_3a_18225113.zip`; `PENUGASAN.md` perlu diperiksa |
-| Modalitas | Teks/chat |
-| Konteks nyata/fiktif | Simulasi konsultasi penggunaan AI untuk membantu layanan pelanggan |
-| Kelengkapan transkrip | Parsial; ringkasan percakapan tersedia, tetapi transkrip verbatim lengkap belum tersedia |
-| Nama laporan menurut paket | `hasil_3a.qmd`; verifikasi dengan `PENUGASAN.md` |
-| Konfirmasi identitas/ringkasan | ID giliran konfirmasi belum tersedia dalam ringkasan |
+| Kelas dan tanggal | K01; 15 Oktober 2026 |
+| Nomor/judul kasus | Sesi 3a; Kasus 3 — menawarkan solusi TI dan AI |
+| Nama dan ID target | Ali (K3-01) |
+| Versi bank/aturan penugasan | Bank 2.0; paket 2.0; sesuai `PENUGASAN.md` |
+| Modalitas | Teks/chat; transkrip bersumber dari percakapan tertulis ini |
+| Kasus nyata/fiktif | Simulasi fiktif sesuai paket asesmen |
+| Kelengkapan transkrip | Transkrip percakapan simulasi, evaluasi, uji ulang, refleksi, dan konfirmasi yang tersedia dalam sesi ini disalin di bawah. Data identitas diambil dari konfirmasi sebelumnya dan tidak ditanyakan ulang pada percakapan sesi ini. Tidak ada tindakan atau hasil operasional nyata yang diverifikasi. |
 
 # B) Kasus dan Tujuan
 
 ## Kasus dan tujuan tindakan
 
-Kasus ini membahas Ali (K3-01), yang mempertimbangkan penggunaan teknologi AI untuk membantu layanan pelanggan. Permasalahan yang dibahas mencakup bagaimana AI dapat digunakan untuk menangani pertanyaan pelanggan yang berulang, bagaimana staf tetap dilibatkan, dan bagaimana perusahaan memastikan bahwa jawaban AI sesuai dengan konteks serta kebijakan perusahaan.
+Ali (K3-01) adalah customer/pengelola usaha yang menghadapi pertanyaan pelanggan berulang dan pesanan yang tercecer, sementara tenaga kerja terbatas. Ali belum yakin apakah AI perlu diterapkan. Tugas komunikator adalah menggali kebutuhan, mengklarifikasi keraguan, dan menawarkan solusi TI/AI yang sesuai. Solusi tidak harus memakai AI bila proses sederhana sudah memadai. Hasil yang diharapkan adalah keputusan atau rencana uji coba yang konkret, termasuk cakupan, penanggung jawab, dukungan, risiko, indikator keberhasilan, dan langkah berikutnya.
 
-Dalam percakapan, saya menyarankan agar AI diposisikan sebagai alat bantu, bukan pengganti staf. Saya mengusulkan agar penerapan awal difokuskan pada pertanyaan pelanggan yang berulang, sementara staf tetap menangani kebutuhan yang memerlukan pertimbangan manusia. Saya juga membahas pembagian perhatian terhadap dua kebutuhan, yaitu menjawab pertanyaan dan mengelola pesanan.
-
-Saya menekankan pentingnya memberikan konteks perusahaan kepada AI, memeriksa jawaban yang dihasilkan, melatih staf, dan melakukan pengujian sebelum penggunaan lebih luas. Indikator evaluasi yang dibahas meliputi frekuensi pertanyaan berulang dan waktu yang diperlukan untuk menjawab pelanggan.
-
-| Unsur | Isi |
-|---|---|
-| Tujuan komunikasi/tindakan | Membantu Ali mempertimbangkan solusi AI yang sesuai dengan kebutuhan layanan pelanggan, tetap melibatkan staf, dan dapat dievaluasi. |
-| Keadaan awal | Ali mempertimbangkan penggunaan AI untuk membantu layanan pelanggan. Detail kendala awal perlu dicocokkan dengan transkrip asli. |
-| Indikator keberhasilan | Pertanyaan berulang dapat diidentifikasi, waktu respons dapat diukur, dan jawaban AI diperiksa terhadap informasi serta kebijakan perusahaan. |
-| Batas dan pilihan target | Penggunaan AI tidak dipaksakan. Keputusan penerapan perlu mempertimbangkan kebutuhan perusahaan, kesiapan staf, akurasi, dan risiko jawaban yang tidak sesuai. |
-| Tenggat | Belum tercatat secara spesifik dalam bahan yang tersedia. |
+Tujuan yang tampak dalam percakapan: membuat Ali lebih siap mengeksplorasi AI secara bertahap, memahami bahwa jawaban AI perlu diperiksa, dan merancang uji coba untuk membantu menjawab pertanyaan pelanggan. Pada akhir sesi, Ali dalam simulasi setuju pada uji coba kecil, tetapi durasi dan pembagian tanggung jawab belum ditentukan secara lengkap. Persetujuan dalam simulasi bukan bukti bahwa implementasi telah terjadi.
 
 ## Profil awal komunikator
 
-Bagian ini membahas diri saya sebagai mahasiswa yang menjalankan simulasi konsultasi.
-
-| Unsur | Laporan/dugaan awal | Bukti/ID | Kepastian dan batas |
+| Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
 |---|---|---|---|
-| Persepsi/SWOT subjektif | Saya memandang AI sebagai peluang untuk membantu layanan pelanggan, tetapi penggunaannya memerlukan pemeriksaan dan penyesuaian dengan konteks perusahaan. | Ringkasan percakapan; ID belum tersedia. | Interpretasi berdasarkan ringkasan, bukan pengukuran objektif. |
-| Attitude | Saya berusaha menawarkan teknologi sebagai alat bantu dan tetap mempertimbangkan peran manusia. | Ringkasan pendekatan komunikasi. | Sikap yang dilaporkan; konsistensi perlu diperiksa melalui transkrip. |
-| Knowledge | Saya memahami bahwa AI dapat membantu pertanyaan berulang, tetapi jawabannya perlu diperiksa terhadap informasi dan kebijakan perusahaan. | Ringkasan percakapan dan refleksi. | Pemahaman umum; belum membuktikan kemampuan teknis membangun atau menerapkan sistem AI. |
-| Skill | Saya mencoba menggali masalah dan mengusulkan solusi, tetapi masih perlu meningkatkan kelengkapan jawaban dan ketepatan fokus. | Ringkasan refleksi diri. | Penilaian diri; perlu dibandingkan dengan pesan aktual dan hasil simulasi. |
-| Preferensi/MBTI jika dilaporkan | Belum ada laporan preferensi MBTI diri yang dapat diverifikasi. | Tidak tersedia. | Tidak menyimpulkan tipe kepribadian dari percakapan. |
-| Peran, karakter, kultur/ko-kultur | Konteksnya adalah konsultasi teknologi dalam lingkungan perusahaan dan layanan pelanggan. | Konteks kasus. | Tidak cukup bukti untuk menggeneralisasi karakter atau budaya individu. |
+| SWOT subjektif | Kekuatan: ingin menggali masalah customer lebih dulu. Kelemahan yang kemudian disadari: jawaban kurang lengkap dan fokus terlalu cepat pada solusi. Peluang: AI/simulasi dapat menjadi sarana belajar. Ancaman: kebutuhan customer berbeda dan solusi generik bisa tidak cocok. | U001, U019–U020 | Laporan diri; sementara |
+| Attitude | Berorientasi membantu dan ingin mendorong customer mencoba AI secara bertahap. | U001, U003–U012 | Interpretasi dari pesan tertulis; sementara |
+| Knowledge | Menyadari AI dapat menjadi alat bantu dan jawaban perlu disortir, tetapi rencana operasional awal belum lengkap. | U004, U008–U010, U012 | Interpretasi; sementara |
+| Skill | Mampu memberi arahan dan contoh simulasi; masih perlu mengembangkan penggalian kebutuhan, penjelasan rinci, dan penyusunan rencana yang terukur. | U001–U012, U018–U019 | Interpretasi berdasarkan percakapan; sementara |
+| Preferensi/MBTI jika dilaporkan | Tidak ada MBTI mahasiswa yang dilaporkan dalam sesi ini. | — | Tidak dinilai |
+| Karakter, peran, kultur/ko-kultur | Mahasiswa menilai kebutuhan tiap customer berbeda dan pendekatan perlu disesuaikan. | U019 | Laporan diri; belum ada contoh lintas customer untuk diuji |
 
 ## Dugaan awal profil target dan rencana
 
-Informasi yang tersedia menunjukkan bahwa percakapan membahas penggunaan AI untuk membantu staf menjawab pertanyaan pelanggan. Profil awal Ali perlu dibedakan dari informasi yang baru diketahui setelah pembahasan berlangsung. Karena catatan dugaan awal sebelum profil lengkap belum tersedia, tabel ini merupakan rekonstruksi rencana analisis, bukan bukti bahwa semua tahap dilakukan secara berurutan.
+Sebelum profil lengkap dibuka, mahasiswa menduga customer ragu menggunakan AI dan menyebut kemungkinan bahwa customer perlu belajar lebih dahulu. Alasan dugaan tersebut belum diuji dengan pertanyaan spesifik tentang biaya, risiko data, akurasi, alur kerja yang sudah ada, atau batas kewenangan staf. Setelah Ali menjelaskan kekhawatiran tentang kemampuan staf dan pengetahuan AI, mahasiswa mengusulkan belajar dari internet, simulasi AI, pembagian staf, dan pelatihan.
 
-| TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
+| TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan/terlihat | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | Membantu Ali menilai kemungkinan penerapan AI untuk layanan pelanggan. | Sikap terbuka terhadap evaluasi, pengetahuan mengenai batas AI, dan keterampilan menyusun uji coba. | Mengklarifikasi masalah layanan pelanggan. | Kebutuhan yang ingin diselesaikan dapat dijelaskan. |
-| Attention | Perhatian diarahkan pada pertanyaan pelanggan dan pekerjaan staf. | Memahami proses layanan saat ini. | Pertanyaan terbuka tentang masalah dan hambatan. | Masalah utama dan konteks perusahaan teridentifikasi. |
-| Interest | Menjelajahi kemungkinan manfaat AI untuk pertanyaan berulang. | Pengetahuan tentang fungsi dan keterbatasan AI. | Menghubungkan solusi dengan kebutuhan spesifik. | Ada alasan yang jelas untuk mempertimbangkan AI. |
-| Desire | Membantu Ali menimbang manfaat, risiko, dan kesiapan staf. | Sikap kritis dan keterampilan evaluasi solusi. | Membandingkan alternatif dan membahas dukungan bagi staf. | Kriteria keputusan dapat dirumuskan. |
-| Action | Merencanakan uji coba terbatas dan evaluasi. | Keterampilan menguji jawaban dan mengukur hasil. | Simulasi pertanyaan pelanggan, pemeriksaan jawaban, dan evaluasi indikator. | Rencana pengujian yang terukur; implementasi nyata belum terverifikasi. |
+| Target | Membantu Ali memutuskan langkah awal yang realistis untuk mengeksplorasi AI | A: mengakui keraguan; K: menjelaskan fungsi dan batas AI; S: rencana praktik | Pertanyaan tentang keraguan dan masalah, kemudian usulan langkah | Ali menyebut kebutuhan dan menyepakati uji coba |
+| Attention | Ali menyatakan belum yakin | A/K | Pertanyaan terbuka tentang alasan belum yakin | Ali menjelaskan kekhawatiran |
+| Interest | Ali tertarik mengembangkan usaha tetapi belum tahu penerapan AI | K | Menghubungkan AI dengan pertanyaan pelanggan berulang | Ali mulai meminta contoh penggunaan |
+| Desire | Ali mulai mempertimbangkan uji coba kecil | A/K/S | Simulasi, pembelajaran staf, pemeriksaan jawaban | Ali bersedia mencoba secara terbatas |
+| Action | Rencana awal terbentuk, belum sepenuhnya terukur | S | Uji coba menjawab pertanyaan pelanggan dan mengamati pertanyaan berulang | Perlu ditetapkan durasi, penanggung jawab, baseline, dan evaluasi |
 
 # C) Skrip Percakapan
 
-**Status: transkrip parsial.**
+**Sumber transkrip:** `Simulasi_Percakapan_KIPP_Sesi_1_sampai_3b(1).md`, bagian Sesi 3A. Percakapan ini merupakan simulasi komunikasi dengan AI sesuai skenario tugas; tokoh lawan bicara adalah karakter simulasi, bukan responden manusia nyata.
 
-Ringkasan percakapan tersedia, tetapi seluruh pesan asli dan ID setiap giliran belum tersedia. Karena itu, bagian ini tidak menggunakan dialog rekaan sebagai transkrip.
+**Transkrip aktual dari percakapan sesi yang tersedia.** Ejaan dan kalimat mahasiswa dipertahankan sedekat mungkin dengan pesan aslinya. Label “Ali” merupakan respons tokoh simulasi. Profil lengkap baru ditampilkan setelah evaluasi sementara.
 
-## Ringkasan interaksi yang tersedia
+## Identifikasi dan perencanaan
 
-1. **Memahami kebutuhan layanan pelanggan.** Saya membahas kemungkinan menggunakan AI untuk membantu menjawab pertanyaan pelanggan, terutama pertanyaan yang sering berulang. Detail masalah awal perlu dicocokkan dengan transkrip asli.
+**U001 — Mahasiswa (perencanaan awal)**  
+“saya awal akan tanya masalah, lalu saya tanya kenapa ragu dalam menggunakan ai dan menurutmu kenapa ia ragu?”
 
-2. **AI sebagai alat bantu staf.** Saya menyarankan agar AI tidak diposisikan sebagai pengganti staf. Staf tetap diperlukan untuk menangani masalah yang membutuhkan pertimbangan manusia dan untuk memeriksa jawaban yang diberikan.
+**AI001 — Fasilitator**  
+Menurutku, ada beberapa kemungkinan kenapa customer ragu menggunakan AI: kemampuan staf, kurang memahami AI, takut perubahan operasional, serta belum yakin manfaat sebanding dengan biaya. Itu masih dugaan awal dan perlu divalidasi dengan customer. Aku lalu memulai simulasi sebagai Ali.
 
-3. **Pembagian kebutuhan layanan.** Saya mengusulkan perhatian terhadap dua kebutuhan, yaitu menjawab pertanyaan pelanggan dan mengelola pesanan. Pembagian ini perlu disesuaikan dengan alur kerja perusahaan yang sebenarnya.
+## Simulasi awal
 
-4. **Konteks dan pemeriksaan jawaban AI.** Saya menekankan bahwa AI perlu memperoleh informasi yang relevan mengenai perusahaan. Jawaban AI juga perlu ditinjau secara kritis agar tidak bertentangan dengan informasi produk atau kebijakan perusahaan.
+**AI002 — Ali (pembuka)**  
+“Terima kasih, tetapi saya belum yakin bisa melakukannya.”
 
-5. **Pelatihan dan pengujian.** Saya mengusulkan pelatihan staf dan simulasi pertanyaan pelanggan sebelum penggunaan lebih luas. Indikator yang dibahas meliputi frekuensi pertanyaan berulang dan waktu respons. Hasil pengujian aktual belum dapat dipastikan dari ringkasan yang tersedia.
+**U002 — Mahasiswa**  
+“kenapa kamu belom yakin coba ceritakan dlu”
 
-**Catatan:** Tempelkan seluruh pesan mahasiswa dan AI dari riwayat sesi asli di bagian ini. Nomor U001, AI001, dan seterusnya harus mengikuti urutan pesan aktual. Ringkasan di atas bukan pengganti transkrip lengkap.
+**AI003 — Ali**  
+“Sebenarnya saya ingin mengembangkan usaha ini, tetapi saya khawatir staf saya belum tentu bisa mengikuti teknologi baru. Saya sendiri juga belum terlalu memahami cara kerja AI. Takutnya, kalau diterapkan, malah bikin mereka bingung dan pekerjaan jadi makin sulit.”
+
+**U003 — Mahasiswa**  
+“oke kita mulai dari diri kamu sendiri kamu bisa pelajari terlebih dahulu karena di zaman sekarang itu belajar gampang segala materi ada di internet jadi kamu bisa belaajr dari internet dan bahkan tanya ke ai itu sendiri jika pemahamanmu sudah paham kamu bisa jelaskan ke staf kamu untuk ada penggunaan ai dan melakukan pengajaran ke mereka”
+
+**AI004 — Ali**  
+“Iya, mungkin saya bisa belajar dari internet dulu, lalu menjelaskan ke staf saya. Terima kasih juga sudah mau membantu saya memahami ini. Tapi saya masih bingung, sebenarnya AI itu bisa membantu mengatasi pertanyaan pelanggan yang berulang dan pesanan yang sering tercecer dengan cara seperti apa? Saya juga khawatir kalau saya sudah belajar, tetapi ternyata penerapannya tetap sulit bagi staf saya.”
+
+**U004 — Mahasiswa**  
+“memang sebaiknya tidak harus 100% kamu turuti apa yang dikatakan ai sesuaikan dengan kemampuan dan kebutuhanmu”
+
+**AI005 — Ali**  
+“Benar juga, berarti saya tidak harus mengikuti semua saran AI begitu saja dan perlu menyesuaikannya dengan kebutuhan usaha saya. Saya mulai lebih paham. Tapi kalau saya ingin mencoba secara bertahap, menurut kamu bagian mana yang sebaiknya saya prioritaskan dulu: menjawab pertanyaan pelanggan yang berulang atau mengelola pesanan agar tidak tercecer?”
+
+**U005 — Mahasiswa**  
+“jawab dlu pertanyaan pelanggan karena itu yang terpenting lalu kelola pesanan kalo sudah tidaka da pertanyaan”
+
+**AI006 — Ali**  
+“Oke, masuk akal kalau pertanyaan pelanggan kita prioritaskan dulu. Tapi kalau pertanyaan terus masuk, siapa yang akan memastikan pesanan tetap tercatat dengan benar? Saya takut kalau staf fokus menjawab pelanggan, pesanan justru makin banyak yang terlewat. Apakah ada cara sederhana untuk mencoba AI tanpa langsung mengubah seluruh sistem usaha saya?”
+
+**U006 — Mahasiswa**  
+“disitulah peran staf kamu, kamu akan bagi staf kamu ke 2 masalah ini”
+
+**AI007 — Ali**  
+“Saya mengerti, berarti staf bisa dibagi untuk menangani dua masalah tersebut. Tapi jumlah staf saya terbatas, jadi kalau dibagi dua, saya khawatir masing-masing bagian malah kekurangan orang. Menurut kamu, bagaimana cara menentukan pembagian tugasnya supaya tetap efektif tanpa menambah beban staf?”
+
+**U007 — Mahasiswa**  
+“dan disitulah peranmu untuk sambil mengecek kinerja mereka dan coba membantu”
+
+**AI008 — Ali**  
+“Iya, saya memang harus tetap memantau kinerja staf dan membantu kalau mereka mengalami kesulitan. Saya merasa lebih tenang karena ternyata saya tidak harus menghadapi perubahan ini sendirian. Tapi saya masih belum tahu harus mulai dari mana untuk menerapkan AI. Bisa saja saya sudah belajar, tetapi belum tahu cara menggunakannya dalam usaha saya. Menurut kamu, apa langkah pertama yang paling sederhana untuk saya coba?”
+
+**U008 — Mahasiswa**  
+“kamu bisa membuat simulasi di ai itu sendiri untuk latihan supaya di kejadian nyata kamu sudah siap jika menerima kendala/masalah”
+
+**AI009 — Ali**  
+“Oh, berarti saya bisa latihan menghadapi berbagai kendala lewat simulasi AI sebelum menerapkannya ke usaha saya. Itu cukup membantu, karena saya jadi punya gambaran cara menghadapinya tanpa harus langsung mengambil risiko di operasional nyata. Tapi saya masih bingung, bagaimana cara memastikan jawaban AI itu benar dan cocok dengan kondisi usaha saya, bukan sekadar terdengar meyakinkan?”
+
+**U009 — Mahasiswa**  
+“kamu ceritakan ke ai perusahaanmu gimana staf kamu gimana dan ceritakan juga keahlianmu”
+
+**AI010 — Ali**  
+“Baik, saya bisa menjelaskan kondisi usaha, jumlah staf, pembagian tugas, dan kemampuan saya supaya AI bisa memberi saran yang lebih relevan. Saya mulai merasa lebih yakin untuk belajar. Tapi saya masih perlu contoh nyata tentang cara memakai AI untuk usaha saya. Bisakah kamu membantu saya mencoba satu contoh sederhana terlebih dahulu, lalu menjelaskan bagaimana saya bisa melatih staf saya menggunakannya?”
+
+**U010 — Mahasiswa**  
+“coba bayangkan misal saya mengeluh dan kamu adalah staf sedang menggunakan ai dengan kondisi ai yang sudah mengetahui perusahaanmu, stafmu. dll. apa yang akan kamu lakukan ke ai itu?”
+
+**AI011 — Ali**  
+“Kalau kamu sebagai pemilik usaha mengeluh karena banyak pertanyaan pelanggan yang belum terjawab, saya akan menjelaskan masalahnya ke AI dengan konteks perusahaan yang sudah diketahui. Saya akan meminta AI menyusun prioritas pertanyaan, membuat contoh jawaban untuk pelanggan, dan memberikan langkah-langkah yang bisa saya ikuti. Setelah itu, saya akan memeriksa apakah jawabannya sesuai dengan aturan perusahaan sebelum digunakan. Kalau masih ada yang tidak jelas, saya akan bertanya lagi kepada AI atau meminta arahan dari kamu sebagai pemilik usaha. Tapi saya ingin memastikan satu hal: kalau AI memberikan jawaban yang salah atau tidak sesuai dengan kebijakan perusahaan, bagaimana saya bisa mengetahui kesalahannya sebelum jawaban itu dikirim ke pelanggan?”
+
+**U011 — Mahasiswa**  
+“disitulah kamu harus menyortir nya jangan hanya terpaku pada ai kamu juga harus pikirkan sendiri jawaban yang diberikan ai”
+
+**AI012 — Ali**  
+“Iya, benar juga. Berarti saya harus tetap menggunakan penilaian sendiri dan memeriksa apakah saran AI sesuai dengan kondisi perusahaan, bukan langsung menyalinnya. Saya juga bisa membandingkan jawabannya dengan aturan perusahaan dan meminta konfirmasi kalau masih ragu. Sekarang saya mulai memahami bahwa AI itu alat bantu, bukan pengganti keputusan manusia. Kalau begitu, menurut kamu, bagaimana cara mengetahui apakah penggunaan AI ini benar-benar membantu usaha saya, bukan malah menambah pekerjaan staf?”
+
+**U012 — Mahasiswa**  
+“coba bayangkan lagi dengan adanya ai jadi lebih terarahkan jadi tidak pusing kemana mana jika menghadapi masalah dan bukannya itu membantu kamu dan staf”
+
+**AI013 — Ali**  
+“Iya, saya mulai melihat manfaatnya. Kalau AI bisa membantu memberikan arahan saat menghadapi masalah, saya dan staf tidak perlu selalu bingung menentukan langkah berikutnya. Kami bisa lebih terarah dan menghemat waktu, asalkan jawabannya tetap diperiksa dan disesuaikan dengan kondisi usaha. Saya tertarik mencoba, tetapi saya tidak ingin langsung menerapkannya ke semua pekerjaan. Bagaimana kalau kita mulai dengan uji coba kecil untuk menjawab pertanyaan pelanggan yang sering muncul, lalu mengevaluasi apakah waktu kerja staf menjadi lebih efisien?”
+
+**U013 — Mahasiswa**  
+“boleh”
+
+**AI014 — Ali**  
+“Baik, saya setuju kita mencoba uji coba kecil terlebih dahulu. Saya ingin melihat hasilnya sebelum memutuskan apakah AI cocok untuk usaha saya. Tapi supaya uji cobanya jelas, menurut kamu apa saja yang harus kita tentukan dari awal—misalnya durasi uji coba, siapa yang bertanggung jawab, dan bagaimana mengukur keberhasilannya?”
+
+**U014 — Mahasiswa**  
+“begini rencananya kalau ada pelanggan yang bertanya masalah coba kamu ajarkan ke staf untuk belajar juga jangan hanya tanya ai jadi saat ditanya staf kalo memang tau bisa jawab tapi ketika sudah diluar kemampuan bisa tanya ai dan seperti yang saya bilang nilai terlebih dahulu jawaban dari ai nah tingkat kesuksesan bsia diukur dari apakah jawaban langsung terjawab atau malah pelanggan nanya berulang”
+
+**AI015 — Ali**  
+“Menurut saya, rencana itu cukup masuk akal. Staf tetap belajar menjawab pertanyaan sendiri, lalu menggunakan AI jika menemui pertanyaan yang belum mereka kuasai. Jawabannya juga harus diperiksa sebelum diberikan kepada pelanggan. Indikator pertanyaan berulang bisa membantu kita melihat apakah jawaban sudah jelas. Saya ingin mencoba cara ini, tetapi saya masih membutuhkan contoh langsung agar staf saya tidak hanya memahami teori.”
+
+## Evaluasi sementara sebelum pengungkapan profil
+
+**U015 — Mahasiswa**  
+“saat saya menyarankan dia untuk membuat simulasi karena menurut saya pengalaman adalah guru terbaik jadi saat itu ali jadi lebih siap saat menghadapi masalah nanti”
+
+**AI016 — Fasilitator**  
+Pertanyaan evaluasi: bagaimana perubahan Ali pada Attitude, Knowledge, dan Skill? Sebutkan satu hal dari pendekatan yang akan dipertahankan dan satu hal yang ingin diperbaiki.
+
+**U016 — Mahasiswa**  
+“A; ya, ali berusaha untuk mencoba memakai ai
+K: dia sudah tau batasannya saat dia bilang jawaban ai yang melanggar peraturan perusahaannya
+S: masih butuh pelatihan”
+
+**AI017 — Fasilitator (pengungkapan profil setelah evaluasi)**  
+Profil Ali K3-01: pengelola usaha yang ingin berkembang tetapi takut staf tidak sanggup mengikuti teknologi baru. Ia memiliki gambaran manfaat AI, tetapi belum memahami prosedur dan batas penggunaan secara memadai. Ia mampu melakukan langkah dasar, tetapi memerlukan demonstrasi dan pelatihan kecil. Ali cenderung menjaga harmoni dan enggan mempermalukan orang; preferensi MBTI yang ditetapkan untuk tokoh fiktif adalah INFP, bukan diagnosis. Kebutuhan utamanya adalah contoh konkret yang relevan, langkah kecil, pendampingan, dan penghormatan pada pilihannya.
+
+## Uji ulang
+
+**AI018 — Ali (kendala baru)**  
+“Aku sudah mencoba membuat contoh jawaban untuk pertanyaan pelanggan dengan AI, tetapi aku masih bingung bagaimana mengajarkan stafku memeriksa jawaban tersebut. Aku takut mereka sekadar menyalin jawaban AI tanpa memahami isinya. Bisa bantu aku memulai pelatihan sederhana?”
+
+**U017 — Mahasiswa**  
+“kamu beri tahu kalau akan menggunakan ai kedepannuya lalu kamu buat pelatihan materi terlebih dahulu lalu pelatihan ai”
+
+**AI019 — Ali**  
+“Oke, berarti saya perlu memberi tahu staf lebih awal bahwa AI akan mulai digunakan, lalu menyiapkan materi pelatihan terlebih dahulu sebelum mereka praktik langsung dengan AI. Dengan begitu, mereka memahami dasar-dasarnya dan tidak sekadar menyalin jawaban. Saya juga bisa memberi contoh pertanyaan pelanggan, meminta staf menyusun jawaban sendiri, lalu membandingkannya dengan saran AI dan memeriksa kesesuaiannya dengan aturan perusahaan. Saya jadi punya gambaran yang lebih jelas. Tapi bagaimana kalau ada staf yang tetap kesulitan atau menolak mengikuti pelatihan?”
+
+**U018 — Mahasiswa**  
+“kamu bisa berikan pendekatan ke satf tersebut dan tekankan dengan halus kalau ini adalah kebijakan dari perusahaan supaya perusahaan bisa berkembang dan kamu membutuhkan dia”
+
+**AI020 — Ali**  
+“Aku setuju bahwa staf perlu memahami AI karena ini bagian dari perkembangan perusahaan. Aku bisa menjelaskan bahwa ini kebijakan perusahaan, tetapi aku juga akan menekankan bahwa mereka tetap dibutuhkan dan tidak diharapkan langsung mahir. Aku akan mengajak mereka menyampaikan kesulitan, memberi pelatihan bertahap, dan mendampingi mereka saat praktik. Dengan begitu, mereka tahu bahwa tujuan perubahan ini adalah membantu pekerjaan, bukan sekadar menambah tuntutan.”
+
+## Refleksi dan konfirmasi
+
+**U019 — Mahasiswa**  
+“kelebihan saya adalah saya harus tau dulu maslaah yang dihadapi ketika menghadapi customer selain Ali saya tidak bisa mengikuti ketika saya berhadapan dengan Ali karena masalah orang berbeda”
+
+**AI021 — Fasilitator**  
+Refleksi dicatat: mahasiswa ingin menggali masalah setiap customer terlebih dahulu dan tidak menganggap pendekatan yang cocok untuk Ali otomatis cocok untuk orang lain. Fasilitator kemudian meminta mahasiswa menjelaskan kekurangan pendekatannya.
+
+**U020 — Mahasiswa**  
+“ketika saya jadi ali saya akan bilang kalau konsultan saya memiliki kekurangan yaitu kurang lengkap memberikan jawabannya tetapi jawabannya masih dapat saya tangkap dan fokusnya hanya tertuju pada solusi yang dia berikan”
+
+**AI022 — Fasilitator**  
+Ringkasan evaluasi: jawaban konsultan dapat dipahami, tetapi masih kurang lengkap dan terlalu berfokus pada solusi. Perbaikan yang mungkin adalah melengkapi solusi dengan contoh praktik, tahapan penerapan, pembagian tanggung jawab, dan indikator keberhasilan.
+
+**AI023 — Fasilitator (konfirmasi akhir)**  
+Ringkasan hasil: tujuan sesi adalah membantu Ali memahami dan mencoba AI untuk pertanyaan pelanggan tanpa mengabaikan pengelolaan pesanan. Pendekatan mahasiswa meliputi menggali keraguan, menyarankan belajar melalui internet dan simulasi, serta mendorong pemeriksaan jawaban AI. Kekuatan mahasiswa adalah ingin memahami masalah setiap customer; perbaikannya adalah memberikan jawaban lebih lengkap dan tidak terlalu cepat berfokus pada solusi. Refleksi ASK: Ali mulai bersedia mencoba, memahami perlunya memeriksa jawaban, tetapi masih membutuhkan pelatihan praktik.
+
+**U021 — Mahasiswa**  
+“konfirmasi”
 
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
-| Unsur | Awal | Akhir | Bukti/ID | Jenis bukti dan batas |
+Tujuan tercapai **sebagian pada tingkat simulasi**. Ali bergerak dari belum yakin menjadi bersedia mempertimbangkan uji coba kecil dan pelatihan staf. Belum ada bukti bahwa uji coba benar-benar dilakukan, waktu kerja berkurang, atau jumlah pertanyaan berulang menurun.
+
+| Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Persepsi/kesimpulan SWOT | AI dipertimbangkan sebagai salah satu solusi untuk layanan pelanggan. | Pembahasan mencakup peluang otomatisasi pertanyaan berulang serta kebutuhan pemeriksaan, konteks perusahaan, dan pelatihan staf. | Ringkasan percakapan; ID belum tersedia. | Perluasan analisis dalam percakapan; belum membuktikan keberhasilan implementasi. |
-| Attitude | Perlu mempertimbangkan teknologi dan kebutuhan layanan. | Saya menekankan penggunaan AI secara kritis serta peran staf yang tetap penting. | Ringkasan pendekatan komunikasi. | Sikap yang dirumuskan; konsistensi pelaksanaan belum terverifikasi. |
-| Knowledge | Permasalahan awal perlu dipahami sebelum memilih solusi. | Pembahasan mencakup batas AI, konteks perusahaan, pemeriksaan jawaban, dan indikator evaluasi. | Ringkasan percakapan. | Pengetahuan yang dibahas; pemahaman teknis belum diuji secara formal. |
-| Skill/kesiapan | Perlu menggali kebutuhan dan menyusun solusi yang sesuai. | Saya mengusulkan simulasi, pelatihan, dan pengukuran waktu respons serta pertanyaan berulang. | Ringkasan percakapan dan refleksi. | Usulan rencana; keterampilan implementasi dan hasil nyata belum terverifikasi. |
+| Kesimpulan SWOT | Ali ingin berkembang tetapi merasa belum siap dan takut staf kesulitan. | Dalam simulasi, Ali melihat peluang belajar dan uji coba; ancaman kemampuan staf tetap perlu dikelola. | AI003, AI013–AI015, AI018–AI020 | Status tokoh fiktif, bukan data customer nyata |
+| Attitude | Belum yakin menerapkan AI. | Bersedia mencoba uji coba kecil dan merencanakan pelatihan. | AI002–AI003; AI013–AI015; AI018–AI020 | Kesediaan simulatif, bukan tindakan nyata |
+| Knowledge | Belum memahami penggunaan AI dan cara memeriksa jawabannya. | Mulai memahami AI sebagai alat bantu yang perlu disesuaikan dan diverifikasi. | AI004, AI009, AI011–AI012; U011 | Pemahaman yang disimulasikan; perlu diuji dengan demonstrasi |
+| Skill | Perlu demonstrasi dan pelatihan kecil. | Dalam uji ulang, mahasiswa menyarankan pemberitahuan awal dan pelatihan materi lalu pelatihan AI; detail praktik masih umum. | AI018, U017–U018 | Belum ada demonstrasi langsung dari staf atau Ali; skill nyata belum terbukti meningkat |
 
-## Evaluasi stimulus-respons dan diagnosis profil
+## Evaluasi stimulus–respons dan diagnosis profil
 
-| Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons target | Perubahan ASK/SWOT | Adaptasi |
+| Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| Identifikasi kebutuhan | Ringkasan tersedia; ID belum tersedia. | Menggali kebutuhan layanan pelanggan dan kemungkinan penggunaan AI. | Respons verbatim dan rincian kendala awal belum tersedia. | Mengarahkan pembahasan pada kebutuhan yang perlu diselesaikan. | Tanyakan jenis pertanyaan yang paling sering muncul dan masalah yang paling memakan waktu. |
-| AI sebagai alat bantu | Ringkasan tersedia; ID belum tersedia. | Menjelaskan AI sebagai alat bantu, bukan pengganti staf. | Respons akhir yang spesifik belum tersedia. | Menempatkan teknologi sebagai dukungan terhadap pekerjaan manusia. | Perjelas tugas yang dapat dibantu AI dan tugas yang harus tetap ditangani staf. |
-| Konteks dan akurasi | Ringkasan tersedia; ID belum tersedia. | Menyarankan pemberian konteks perusahaan dan pemeriksaan jawaban AI. | Hasil penerapan belum tersedia. | Menekankan kebutuhan validasi informasi. | Gunakan pertanyaan uji dan bandingkan jawaban AI dengan informasi perusahaan yang benar. |
-| Pelatihan dan pengukuran | Ringkasan tersedia; ID belum tersedia. | Mengusulkan pelatihan, simulasi, dan pengukuran hasil. | Pelaksanaan dan hasil uji belum terverifikasi. | Mengarahkan solusi menuju evaluasi yang dapat diukur. | Tetapkan kondisi awal dan indikator akurasi, waktu respons, serta pertanyaan berulang sebelum uji coba. |
-
-Profil Ali tidak dapat ditetapkan berdasarkan ringkasan ini saja. Preferensi atau profil tokoh simulasi perlu dibedakan dari karakteristik mahasiswa yang menjalankan percakapan. Dugaan awal yang tidak tercatat harus dinyatakan sebagai keterbatasan.
+| U002–AI003 | Ali membuka kekhawatiran kemampuan staf dan pemahaman AI. | Pertanyaan terbuka: alasan belum yakin. | Ali mengungkap dua hambatan spesifik. | Membuka A dan K. | Pertahankan pertanyaan terbuka; lanjutkan dengan klarifikasi kondisi operasional. |
+| U003–AI004 | Ali menerima gagasan belajar, tetapi meminta contoh penggunaan. | Belajar dari internet dan menjelaskan kepada staf. | Ali bertanya bagaimana AI membantu masalah konkret. | A sedikit lebih terbuka; K belum cukup. | Hubungkan penjelasan dengan satu alur kerja nyata sebelum memberi solusi umum. |
+| U004–AI005; U011–AI012 | Ali mulai memahami bahwa jawaban AI tidak harus diikuti mentah-mentah. | Menyesuaikan AI dengan kebutuhan dan menyortir jawabannya. | Ali menyebut pemeriksaan aturan perusahaan dan penilaian manusia. | K membaik dalam simulasi. | Tambahkan kriteria pemeriksaan: akurasi, kebijakan, privasi, dan eskalasi ke manusia. |
+| U005–U007; AI006–AI007 | Usulan pembagian staf menimbulkan pertanyaan tentang keterbatasan jumlah staf. | Memprioritaskan pertanyaan pelanggan dan membagi staf ke dua masalah. | Ali mengkhawatirkan kekurangan orang. | Belum tervalidasi apakah pembagian ini layak. | Tanyakan volume kerja, peran staf, dan apakah solusi yang lebih sederhana bisa mengurangi beban. |
+| U008–AI009; U010–AI011 | Simulasi menjadi gagasan yang diterima. | Latihan dengan AI dan memberi konteks perusahaan. | Ali melihat manfaat latihan, lalu menanyakan akurasi. | A lebih terbuka; K masih membutuhkan proses validasi. | Gunakan contoh kecil dengan data fiktif, bukan data pelanggan nyata. |
+| U012–U014 | Ali meminta uji coba dan indikator keberhasilan. | Menekankan AI sebagai arahan dan menyetujui uji coba kecil. | Ali meminta cakupan, penanggung jawab, durasi, dan ukuran hasil. | Keputusan awal menuju Action. | Lengkapi durasi, pemilik proses, baseline, jumlah sampel, dan evaluasi risiko. |
+| U014–AI015 | Rencana menggabungkan belajar mandiri dan AI. | Staf menjawab sendiri bila mampu, menggunakan AI saat perlu, memeriksa jawaban, dan memantau pertanyaan berulang. | Ali menerima arah tersebut tetapi meminta contoh langsung. | Rencana lebih konkret, keterampilan masih belum terdemonstrasi. | Buat contoh alur latihan dan panduan cek jawaban. |
+| U017–AI020 | Ali takut staf menyalin jawaban atau menolak pelatihan. | Memberi tahu staf lebih awal, menyiapkan materi, dan menegaskan kebijakan secara halus sambil menunjukkan bahwa staf dibutuhkan. | Ali dalam simulasi menerima pendekatan pelatihan bertahap dan dukungan. | A/S dipertimbangkan; respons staf nyata tidak diketahui. | Gabungkan kebijakan yang jelas dengan kesempatan bertanya, praktik, dan dukungan untuk staf yang kesulitan. |
 
 ## Pengaruh pesan personal dan kualitas relasi
 
-| Episode/ID | Pesan personal/bantuan konkret | Respons teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
+| Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| Pembahasan kebutuhan | Berusaha menghubungkan solusi dengan masalah layanan pelanggan. | Respons spesifik belum tersedia dalam ringkasan. | Belum cukup bukti untuk menilai perubahan kepercayaan atau keterbukaan. | Solusi yang relevan dapat membantu diskusi, tetapi kebutuhan target perlu dikonfirmasi. |
-| AI sebagai alat bantu | Menawarkan pendekatan yang mempertahankan peran staf. | Respons akhir target belum tersedia secara lengkap. | Tidak dapat menyimpulkan apakah target merasa lebih yakin tanpa bukti respons. | Pendekatan mengakui kebutuhan manusia, tetapi penerimaan solusi belum sama dengan keberhasilan implementasi. |
-| Pelatihan dan simulasi | Mengusulkan pelatihan dan uji coba agar staf dapat beradaptasi. | Hasil pelaksanaan belum terverifikasi. | Dampak terhadap rasa aman staf belum diamati. | Dukungan perlu dinilai melalui kesiapan staf dan hasil uji, bukan diasumsikan dari rencana. |
+| U002–AI003 | Mahasiswa meminta Ali menceritakan alasan keraguan sebelum memberi solusi. | Ali menjelaskan ketakutan staf kesulitan dan kurangnya pemahaman AI. | Keterbukaan tampak meningkat dari pembuka singkat menjadi penjelasan spesifik; estimasi simulator: sedang. | Membantu validasi kebutuhan. Tidak membuktikan emosi atau kepercayaan customer nyata. |
+| U007–AI008 | Mahasiswa mengingatkan bahwa Ali dapat memantau dan membantu staf. | Ali menyebut merasa lebih tenang dan tidak harus menghadapi perubahan sendirian. | Respons simulasi menunjukkan rasa didukung; estimasi simulator: sedang. | Relasi mendukung A, tetapi tidak menggantikan solusi teknis. |
+| U008–AI009 | Mahasiswa menyarankan simulasi untuk mempersiapkan diri menghadapi kendala. | Ali menyebut simulasi membantu membayangkan situasi tanpa risiko langsung. | Ali lebih terbuka mempertimbangkan latihan; estimasi simulator: sedang–tinggi pada keterbukaan. | Mendukung kesiapan belajar; bukan bukti skill nyata. |
+| U018–AI020 | Mahasiswa menyarankan pendekatan halus dan menegaskan staf dibutuhkan. | Ali dalam simulasi menyatakan staf tidak diharapkan langsung mahir dan akan didampingi. | Pesan dukungan dikaitkan dengan respons yang menerima pelatihan bertahap; estimasi simulator: sedang. | Kepedulian lebih kuat saat disertai tindakan konkret. Jangan menyimpulkan staf nyata akan menerima kebijakan. |
 
-Saya belajar bahwa solusi teknologi perlu dijelaskan berdasarkan masalah yang ingin diselesaikan, bukan hanya berdasarkan kemampuan teknologi. Komunikasi yang baik juga perlu memberi ruang bagi kekhawatiran mengenai akurasi, perubahan alur kerja, dan peran staf.
+Mahasiswa menjelaskan bahwa pesan yang membantu adalah saran membuat simulasi karena pengalaman dapat mempersiapkan Ali menghadapi masalah (U015). Ia juga menyadari kebutuhan setiap customer berbeda (U019). Ini menunjukkan perhatian pada kebutuhan individual. Di sisi lain, saran awal seperti langsung membagi staf belum didahului cukup banyak pertanyaan tentang alur kerja, volume pertanyaan, atau kapasitas staf. Relasi profesional yang baik perlu menggabungkan perhatian, transparansi, dukungan nyata, dan penghormatan pada keputusan customer.
 
 ## Uji ulang dan pembelajaran
 
-| Unsur | Bukti/uraian |
-|---|---|
-| Kendala baru atau peristiwa sejenis | Ringkasan menunjukkan perlunya pemeriksaan jawaban AI dan pelatihan staf, tetapi rincian uji ulang aktual belum tersedia. |
-| Respons awal dibanding uji ulang | Belum dapat dibandingkan secara sahih karena transkrip dan hasil uji ulang lengkap belum tersedia. |
-| Revisi rencana/dukungan | Menguji AI menggunakan pertanyaan pelanggan yang relevan, membandingkan jawaban dengan informasi perusahaan, dan melatih staf menangani hasil yang tidak tepat. |
-| Indikator perbaikan | Waktu respons, frekuensi pertanyaan berulang, akurasi jawaban, dan kemampuan staf menangani kasus yang tidak dapat diselesaikan AI. |
-| Transfer dan keterbatasan | Pendekatan dapat dicoba pada proses layanan lain, tetapi manfaat aktual dan penerapan lintas konteks belum terverifikasi. |
+Uji ulang menghadirkan kendala terkait keterampilan: Ali belum tahu cara mengajarkan staf memeriksa jawaban AI (AI018). Mahasiswa menyarankan memberi tahu staf sebelumnya, menyiapkan materi, lalu menjalankan pelatihan AI (U017). Ketika Ali khawatir staf menolak atau kesulitan, mahasiswa menyarankan pendekatan halus, menjelaskan bahwa penggunaan AI merupakan kebijakan perusahaan, dan menegaskan bahwa staf dibutuhkan (U018).
 
-Pengujian perlu membandingkan kondisi awal dan hasil uji secara adil. Waktu respons yang lebih singkat saja tidak cukup jika akurasi jawaban menurun atau pelanggan tetap harus mengulang pertanyaan.
+Respons ini konsisten dengan tujuan pelatihan bertahap dan dukungan, tetapi masih berupa rancangan. Belum ada demonstrasi materi, contoh pertanyaan pelanggan, rubrik pemeriksaan jawaban, penanggung jawab, jadwal, atau indikator kompetensi. Perbaikan berikutnya adalah merancang latihan kecil: staf menjawab satu pertanyaan dengan pengetahuan sendiri, membandingkan dengan saran AI, memeriksa kesesuaian dengan aturan perusahaan, lalu meminta supervisor meninjau jawaban sebelum digunakan. Gunakan contoh fiktif dan jangan masukkan data pelanggan nyata.
 
 ## Penilaian enam dimensi
 
-| Dimensi | Skor 1-4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
-|---|---|---|---|
-| Tujuan dan konteks | BT | Ringkasan kasus; ID belum tersedia. | Tujuan umum diketahui, tetapi masalah awal perlu dicocokkan dengan transkrip lengkap. |
-| Persepsi dan validasi profil/status | BT | Ringkasan pembahasan kebutuhan. | Ada upaya menghubungkan solusi dengan masalah, tetapi proses validasi lengkap belum dapat dinilai. |
-| Pemilihan dan urutan repertoar | BT | Ringkasan penawaran AI, pemeriksaan, dan pelatihan. | Strategi diketahui secara umum; urutan pesan aktual perlu diperiksa. |
-| Eksekusi jelas, peduli dan konsisten | BT | Ringkasan pendekatan komunikasi. | Bukti verbatim diperlukan untuk menilai kejelasan dan konsistensi pelaksanaan. |
-| Evaluasi dan adaptasi | BT | Ringkasan indikator dan rencana uji coba. | Rencana evaluasi tersedia, tetapi pelaksanaan serta hasil uji belum terverifikasi. |
-| Refleksi dan lesson learned | BT | Ringkasan refleksi mahasiswa. | Refleksi tersedia, tetapi perlu dicocokkan dengan transkrip dan indikator resmi. |
+Penilaian ini mengikuti enam dimensi rubrik dosen yang berbobot sama: tujuan/konteks; persepsi/validasi; pemilihan dan urutan repertoar; eksekusi pesan; evaluasi/adaptasi; serta refleksi/lesson learned. Skala resmi adalah 0–4 atau BT. Angka di bawah merupakan usulan analisis untuk ditinjau dosen, bukan penetapan nilai resmi.
 
-**Nilai sesi:** Belum dihitung. BT berarti belum dapat ditetapkan, bukan nol. Rumus `jumlah enam skor / 24 x 100` hanya digunakan jika seluruh skor sah tersedia. Penilaian diri, usulan AI, dan nilai resmi dosen harus dibedakan.
+
+| Dimensi | Skor 0–4/BT | ID dan kutipan bukti | Alasan |
+|---|---:|---|---|
+| Tujuan dan konteks | 3 | U001; U005; U012–U014 | Mahasiswa memahami masalah umum dan mengarah ke uji coba, tetapi belum menggali baseline, alur pesanan, atau kapasitas staf secara cukup. |
+| Persepsi dan validasi profil/status | 2 | U001–U003; U005–U007; U016 | Mahasiswa bertanya tentang keraguan dan merespons hambatan, namun beberapa asumsi solusi muncul sebelum konteks divalidasi. |
+| Pemilihan dan urutan repertoar | 3 | U002–U004; U008–U011; U017 | Menggunakan pertanyaan terbuka, simulasi, dan pelatihan. Urutan solusi kadang terlalu cepat dan belum mencakup semua alternatif operasional. |
+| Eksekusi jelas, peduli dan konsisten | 3 | U003–U012; U017–U018 | Pesan mudah ditangkap dan menekankan pemeriksaan AI serta dukungan staf; beberapa jawaban kurang rinci dan terfokus pada solusi sendiri. |
+| Evaluasi dan adaptasi | 3 | U014; U016; U018–U020 | Menentukan indikator pertanyaan berulang, mengidentifikasi kebutuhan pelatihan, dan menanggapi keberatan staf. Durasi, tanggung jawab, dan evaluasi terukur belum lengkap. |
+| Refleksi dan lesson learned | 3 | U015–U016; U019–U020 | Menilai ASK Ali, mengenali customer berbeda, dan mengidentifikasi jawaban yang kurang lengkap. Refleksi dapat lebih spesifik mengenai perbaikan rencana dan pengujian. |
+
+**Usulan skor AI: 17/24 × 100 = 70,83/100.** Skor ini adalah usulan berdasarkan bukti teks dalam sesi, bukan nilai resmi; perlu moderasi dosen. Hasil tujuan (kesediaan simulatif untuk mencoba) dilaporkan terpisah dari nilai proses. Tidak ada pengamatan prosodi atau bahasa tubuh.
+
+**Status bukti percakapan:** Bukti yang dianalisis adalah percakapan mahasiswa dengan simulator AI dalam skenario tugas. Karena itu, yang dinilai adalah demonstrasi pilihan kata, urutan respons, klarifikasi, penanganan keberatan, evaluasi, dan refleksi mahasiswa selama simulasi. Respons tokoh AI tidak diposisikan sebagai kesaksian orang nyata atau bukti hasil implementasi di dunia nyata.
+
+## Pemetaan bukti terhadap CPMK dosen
+
+**Pemetaan:** CPMK 4 — demonstrasi komunikasi publik/profesional, sub-CPMK 4.1.
+
+Tabel berikut menghubungkan tindakan yang benar-benar tercatat dalam bagian C dengan enam dimensi rubrik. ID merujuk pada giliran percakapan yang sudah ada; isi dialog tidak ditulis ulang pada bagian ini.
+
+| Dimensi rubrik | ID bukti | Analisis bukti |
+|---|---|---|
+| Tujuan/konteks | U001–U005, U012–U014 | Mengangkat efisiensi layanan dan penggunaan AI, lalu mengarah ke simulasi untuk menguji kecocokan solusi. |
+| Persepsi/validasi | U001–U007, U016 | Menggali keraguan dan hambatan, tetapi sebagian solusi muncul sebelum baseline, alur kerja, dan kapasitas staf tervalidasi. |
+| Pemilihan/urutan repertoar | U002–U011, U017 | Menggunakan pertanyaan, penjelasan AI sebagai alat bantu, simulasi pelanggan, dan pelatihan bertahap. |
+| Eksekusi pesan | U003–U012, U017–U018 | Menjelaskan verifikasi jawaban AI dan peran manusia; sebagian jawaban masih berpusat pada solusi dan belum merinci alternatif. |
+| Evaluasi/adaptasi | U014–U020 | Mengusulkan indikator waktu respons dan pertanyaan berulang serta menanggapi kekhawatiran staf; akurasi perlu ikut diukur. |
+| Refleksi/lesson learned | U015–U020 | Menilai pendekatan, mengenali risiko ketergantungan AI, dan menyadari perlunya menguji ketepatan selain kecepatan. |
+
+**Kesimpulan keterukuran:** Percakapan simulasi menunjukkan kemampuan menjelaskan solusi, merespons keberatan, dan mengarahkan diskusi menuju uji coba terbatas. Ketercapaian yang dapat ditunjukkan adalah demonstrasi komunikasi tertulis dalam simulasi profesional; bukan bukti bahwa AI sudah diterapkan atau layanan pelanggan membaik.
+
+**Batas bukti yang harus dipertahankan:** Pertahankan penanda bahwa Ali adalah tokoh simulasi. Rencana uji coba, indikator, dan pelatihan belum merupakan hasil implementasi nyata. Untuk klaim kinerja operasional diperlukan bukti uji yang benar-benar dilakukan.
 
 ## Refleksi dan lesson learned mahasiswa
 
-- **Dugaan yang dikoreksi:** AI tidak otomatis menjadi solusi yang tepat hanya karena dapat menghasilkan jawaban. Solusi harus sesuai dengan kebutuhan layanan, konteks perusahaan, dan batas kemampuan teknologi.
-- **Stimulus efektif/tidak efektif:** Menghubungkan AI dengan pertanyaan berulang, pemeriksaan jawaban, dan pelatihan membuat usulan lebih konkret. Namun, saya perlu menggali masalah awal secara lebih sistematis agar solusi tidak terlalu cepat diberikan.
-- **Pertumbuhan PASK/ASK diri:** Saya menyadari pentingnya sikap kritis, pengetahuan mengenai keterbatasan AI, dan keterampilan mengusulkan pengujian yang terukur. Peningkatan kemampuan implementasi belum dapat disimpulkan tanpa demonstrasi atau hasil uji.
-- **Relasi:** Menjelaskan AI sebagai alat bantu dapat membantu menjaga perhatian terhadap peran staf. Namun, saya belum memiliki bukti yang cukup untuk menyimpulkan bahwa kekhawatiran target atau staf benar-benar berkurang.
-- **Preferensi, peran, budaya:** Konteks layanan pelanggan menuntut keseimbangan antara efisiensi, akurasi, dan kebutuhan manusia. Saya tidak menyimpulkan preferensi kepribadian Ali tanpa bukti yang sesuai.
-- **Pelajaran untuk situasi berikutnya:** Saya akan mengidentifikasi masalah dan kondisi awal, mengonfirmasi kebutuhan target, mengusulkan solusi terbatas, menguji akurasi, dan mengevaluasi hasil sebelum menyarankan penerapan yang lebih luas.
+- Mahasiswa menyatakan kekuatannya adalah menggali masalah customer terlebih dahulu dan tidak menganggap pendekatan yang berhasil pada Ali otomatis cocok untuk customer lain (U019).
+- Mahasiswa menilai kelemahan konsultannya adalah jawaban kurang lengkap, walaupun masih dapat dipahami, dan terlalu berfokus pada solusi yang diberikan (U020).
+- Mahasiswa menilai Ali mulai bersedia mencoba AI (Attitude), mulai memahami perlunya memeriksa jawaban AI terhadap kebijakan perusahaan (Knowledge), tetapi masih membutuhkan pelatihan (Skill) (U016).
+- Mahasiswa menyebut simulasi AI sebagai pesan yang membantu karena memberi kesempatan berlatih sebelum menghadapi situasi nyata (U015).
+
+Pelajaran utama adalah menggali kebutuhan sebelum menawarkan solusi, menghubungkan teknologi dengan alur kerja, dan melengkapi saran dengan contoh, tanggung jawab, dukungan, serta indikator. Perlu lebih banyak pertanyaan tentang kondisi usaha sebelum memutuskan pembagian staf. Persetujuan customer tidak boleh dianggap sebagai bukti bahwa solusi telah berhasil.
 
 ## Tindak lanjut dan batas bukti
 
-| Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
-|---|---|---|---|---|---|
-| Mengidentifikasi pertanyaan pelanggan yang berulang | Ali/perusahaan | Sebelum uji coba | Catatan pertanyaan pelanggan | Jenis dan frekuensi pertanyaan dapat diringkas | Usulan |
-| Menentukan ruang lingkup penggunaan AI | Ali/perusahaan | Sebelum uji coba | Alur kerja dan kebijakan perusahaan | Tugas yang dibantu AI dan tugas yang tetap ditangani staf jelas | Usulan |
-| Menyiapkan pertanyaan uji | Tim terkait | Sebelum simulasi | Informasi produk dan skenario pelanggan | Pertanyaan mewakili kebutuhan layanan yang relevan | Usulan |
-| Memeriksa akurasi jawaban | Staf yang ditunjuk | Selama uji coba | Referensi resmi perusahaan | Jawaban dibandingkan dengan sumber yang benar | Usulan |
-| Melatih staf | Tim terkait | Sebelum penggunaan lebih luas | Panduan penggunaan dan simulasi | Staf dapat memeriksa jawaban dan menangani kasus yang memerlukan eskalasi | Usulan |
-| Mengukur hasil | Ali/perusahaan | Setelah uji coba | Catatan waktu respons, akurasi, dan pertanyaan berulang | Hasil dibandingkan dengan kondisi awal | Usulan |
-| Merefleksikan kualitas konsultasi | Saya | Setelah sesi | Transkrip dan umpan balik | Dapat mengidentifikasi pertanyaan yang efektif dan bagian yang perlu diperbaiki | Rencana refleksi |
+1. **Langkah pertama:** pilih sekumpulan kecil pertanyaan pelanggan yang sering berulang, gunakan contoh fiktif atau data yang sudah dianonimkan, dan pastikan tidak memasukkan informasi sensitif.
+2. **Persiapan:** susun panduan sederhana untuk memeriksa akurasi, kesesuaian dengan kebijakan perusahaan, dan kapan pertanyaan harus diteruskan kepada manusia.
+3. **Pelatihan:** staf mencoba menjawab sendiri, membandingkan jawaban AI, menjelaskan alasan menerima atau menolak saran AI, lalu meminta tinjauan supervisor.
+4. **Evaluasi:** sebelum uji coba, tentukan durasi, penanggung jawab, baseline, dan cara mencatat pertanyaan yang perlu diulang atau diperbaiki. Pantau pula kesalahan jawaban dan beban kerja, bukan hanya jumlah pertanyaan berulang.
+5. **Batas bukti:** seluruh hasil yang dibahas merupakan simulasi teks. Tidak ada sistem yang dibangun, staf yang dilatih, atau hasil operasional yang diverifikasi. Tindak lanjut di atas adalah rekomendasi, bukan tindakan yang telah dilaksanakan.
 
-Batas bukti laporan ini meliputi transkrip yang belum lengkap, ID giliran yang belum terverifikasi, serta tidak tersedianya hasil uji implementasi yang dapat diperiksa. Semua tindakan di atas yang berstatus usulan belum boleh dianggap telah dilaksanakan. Tanggal, versi paket, dan nama berkas final perlu dicocokkan dengan ZIP aktif.
+## Bobot dan status administratif UTS
 
-**Konfirmasi akhir:** Identitas mahasiswa dicantumkan pada laporan. ID giliran konfirmasi dan koreksi akhir terhadap ringkasan perlu dilengkapi dari riwayat percakapan asli sebelum laporan dinyatakan lengkap.
+| Komponen | Bobot UTS | Keterangan |
+|---|---:|---|
+| Makalah pra-UTS | 10% | Nilai 100 ditetapkan dosen pada 17 Desember 2026. |
+| Sesi 1 | 18% | Laporan ini memuat analisis enam dimensi; status resmi mengikuti verifikasi bukti oleh dosen. |
+| Sesi 2a | 18% | Laporan ini memuat analisis enam dimensi; status resmi mengikuti verifikasi bukti oleh dosen. |
+| Sesi 2b | 18% | Laporan ini memuat analisis enam dimensi; status resmi mengikuti verifikasi bukti oleh dosen. |
+| Sesi 3a | 18% | Laporan ini memuat analisis enam dimensi; status resmi mengikuti verifikasi bukti oleh dosen. |
+| Sesi 3b | 18% | Laporan ini memuat analisis enam dimensi; status resmi mengikuti verifikasi bukti oleh dosen. |
+
+Rumus administratif UTS: **0,10 × nilai makalah + 0,18 × (S1 + S2a + S2b + S3a + S3b)**. Nilai usulan AI yang tercantum pada tabel penilaian enam dimensi bukan nilai resmi dan tidak boleh dianggap sebagai keputusan dosen.
+
+**Catatan penting:** Pada snapshot asesmen dosen tanggal 17 Desember 2026, kelima sesi NIM 18225113 masih tercatat BT karena bukti yang diperiksa pada tautan repo saat itu dinilai belum memenuhi syarat keterlacakan/transkrip. Paket revisi ini kini menyertakan arsip percakapan gabungan sebagai lampiran bukti yang lebih terperinci. Snapshot portal tetap merupakan catatan pada tanggal tersebut dan tidak otomatis berubah hanya karena berkas revisi diperbarui. BT hanya dapat diubah oleh dosen setelah memeriksa bukti yang sah.
 
 {{< include "../../includes/uts-penilaian.md" >}}
 
 ::: {.assessor-only}
 ### Assessment dosen
 
-**Skor:** — / 20  
+**Skor:** — / 24  
 **Evidence yang mendukung:** —  
 **Prioritas perbaikan:** —  
 **Keputusan:** Belum dinilai / Perlu revisi / Tercapai

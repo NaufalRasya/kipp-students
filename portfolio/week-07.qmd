@@ -8,100 +8,197 @@ description: "Problem–solution fit dan signal Interest."
 categories: [TAIDA, Interest]
 ---
 
-::: {.callout-note title="Catatan draf"}
-Kasus ini melanjutkan pengalaman yang dicatat pada Week 5–6. Contoh prototype dan respons target di bawah merupakan simulasi untuk menyusun draf, bukan evidence percakapan nyata.
+::: {.callout-note title="Catatan status evidence"}
+Tugas ini melanjutkan kasus perjalanan pulang Owen pada Week 5 dan Week 6. Solution hypothesis, contoh prototype, serta respons target dalam dokumen ini merupakan rancangan dan simulasi. Belum ada evidence bahwa mekanisme baru telah diuji atau memperoleh respons nyata dari Owen.
 :::
 
-## Kompetensi target
+# Problem–Solution Interest Pitch
 
-Menghubungkan masalah Owen dengan mekanisme solusi yang sesuai, menjelaskan manfaatnya secara bertahap, dan memeriksa apakah ia ingin mengetahui lebih lanjut.
+## 1. Kompetensi Target
 
-## Attention evidence dan solution hypothesis
+Menghubungkan masalah target dengan solusi yang relevan, menjelaskan mekanisme solusi secara sederhana, dan memeriksa apakah target menunjukkan ketertarikan untuk mengetahui atau mencoba solusi tersebut.
 
-Di episode yang sudah dicatat pada Week 5, Owen menjelaskan bahwa ia kadang harus mencari atau menunggu transportasi setelah kuliah. Pulang bersama membantu ketika jadwal dan rute kami cocok. Catatan percakapan itu merupakan rekonstruksi, bukan transkrip verbatim.
+Fokusnya bukan hanya menawarkan ide, tetapi memastikan bahwa solusi memiliki hubungan yang masuk akal dengan masalah dan tidak menambah beban bagi target.
 
-**Solution hypothesis:** pesan singkat yang berisi perkiraan jam pulang dan arah perjalanan dapat membantu kami mengetahui apakah jadwal cocok. Ini tidak menjamin tumpangan setiap hari dan tidak menggantikan pilihan transportasi lain.
+## 2. Attention Evidence
 
-| Problem | Mechanism | Expected benefit | Value bagi target |
-|---|---|---|---|
-| Owen kadang perlu mencari atau menunggu transportasi setelah kuliah | Berbagi informasi jam pulang dan arah perjalanan secara sukarela | Lebih mudah memeriksa apakah perjalanan bisa dilakukan bersama | Mengurangi ketidakpastian tanpa mewajibkan Owen bergantung pada saya |
+Pada Week 5, Owen menjelaskan bahwa ia terkadang harus mencari atau menunggu transportasi setelah kuliah.
 
-Ini masih hipotesis. Belum ada data yang menunjukkan bahwa cara tersebut benar-benar mengurangi waktu tunggu.
+Pada Week 6, masalah tersebut digunakan untuk menyusun attention pitch dengan fokus pada waktu dan ketidakpastian dalam perjalanan pulang.
 
-## Pitch dan contoh mekanisme
+Dari pengalaman tersebut, saya memahami bahwa kebutuhan Owen bukan sekadar mendapatkan tumpangan, tetapi memiliki pilihan untuk mengetahui apakah ada teman yang dapat pulang searah ketika ia membutuhkan.
 
-**Contoh pesan yang bisa diuji:**
+Catatan percakapan pada Week 5 merupakan rekonstruksi inti pembicaraan, bukan transkrip verbatim.
 
-> “Kalau kita selesai kuliah berdekatan, aku bisa kirim pesan soal jam dan arah pulangku. Kalau cocok, kita bisa pulang bareng; kalau tidak, kamu tetap bebas memilih cara pulang yang lain. Aku juga belum tentu bisa setiap hari.”
+## 3. Solution Hypothesis
 
-Mekanismenya sederhana: memberi informasi yang cukup untuk mengecek kecocokan jadwal, tanpa membuat janji tetap atau meminta Owen menunggu.
+Saya mengusulkan sebuah mekanisme sederhana:
 
-## Respons dan hidden concern
+**Berbagi informasi mengenai perkiraan waktu dan arah perjalanan pulang secara sukarela.**
 
-**Simulasi respons—bukan kutipan dari Owen:**
+Mekanisme ini memungkinkan saya dan Owen mengetahui apakah jadwal pulang kami sesuai tanpa harus membuat janji tetap.
 
-> “Jadwalku kadang berubah. Kalau harus konfirmasi terus, mungkin malah merepotkan.”
+### Problem–Solution Fit
 
-Respons simulasi ini menunjukkan kemungkinan hidden concern: solusi dapat menambah beban koordinasi atau membuat Owen merasa harus bergantung pada jadwal saya.
-
-## Adaptation dan state assessment
-
-Jika concern tersebut muncul dalam percakapan nyata, saya akan mengubah pendekatan: tidak meminta Owen mengirim konfirmasi rutin. Saya cukup memberi tahu ketika saya memang akan pulang pada waktu dan arah yang memungkinkan. Tawaran tetap sukarela dan ia tidak perlu menunggu jika jadwal tidak cocok.
-
-Dalam simulasi ini, target belum menunjukkan signal Interest yang nyata. Ketertarikan baru dapat dinilai jika Owen benar-benar bertanya tentang cara kerja, meminta melihat contoh pesan, atau ingin mencoba cara tersebut. Persetujuan terhadap tumpangan sesekali saja belum membuktikan ia tertarik pada mekanisme koordinasi baru.
-
-## Konteks performance
-
-**Tanggal dan setting:** Draf ini mengembangkan episode perjalanan pulang setelah kuliah yang dicatat pada Week 5. Percakapan lanjutan untuk menguji solusi belum dicatat.
-
-**Persons dan relationship:** Saya dan Owen adalah teman kuliah. Saya menggunakan motor; Owen tidak selalu memiliki kendaraan untuk pulang.
-
-**Objective:** Menguji apakah informasi jam dan arah pulang yang disampaikan secara sukarela dapat membantu, tanpa menambah kewajiban atau membuat janji yang tidak bisa dipenuhi.
-
-## Evidence
-
-- Catatan masalah dan pengalaman pulang bersama pada [portfolio Week 5](https://github.com/NaufalRasya/kipp-students/blob/main/portfolio/week-05.qmd).
-- Ringkasan attention evidence dan target map pada [portfolio Week 6](https://github.com/NaufalRasya/kipp-students/blob/main/portfolio/week-06.qmd).
-- Contoh pesan di atas adalah rancangan untuk diuji, bukan screenshot pesan yang sudah dikirim.
-- Respons dan hidden concern pada draf ini masih simulasi; belum boleh dianggap sebagai respons asli Owen.
-
-## Analisis komunikasi
-
-| Elemen | Evidence dan analisis |
+| Elemen | Penjelasan |
 |---|---|
-| Person & character | Owen dipilih karena pengalaman perjalanan pulangnya sudah tercatat. Saya berperan sebagai teman yang menawarkan opsi dengan memperhatikan kebebasan target. |
-| Objective & state | Masalah transportasi telah diakui dalam catatan sebelumnya. Draf ini menguji apakah mekanisme koordinasi menimbulkan Interest; state lanjutan belum dapat dipastikan tanpa respons nyata. |
-| Repertoire & language | Pitch menjelaskan mekanisme inti secara singkat. Detail dibatasi agar tidak menjadi feature dumping atau janji bahwa saya selalu tersedia. |
-| Response & adaptation | Simulasi concern tentang jadwal yang berubah membuat mekanisme diubah menjadi pemberitahuan sukarela, bukan konfirmasi rutin. Adaptasi ini perlu diuji dengan respons asli. |
-| Agreement/action | Belum ada agreement baru. Langkah berikutnya adalah menanyakan apakah cara tersebut berguna bagi Owen dan menerima jika ia tidak ingin mencobanya. |
-| Relationship outcome | Tawaran dirancang agar tidak menimbulkan tekanan atau kewajiban. Dampak sebenarnya pada hubungan belum dapat dinilai sebelum diuji. |
+| Problem | Owen terkadang perlu mencari atau menunggu transportasi setelah kuliah. |
+| Mechanism | Saya menyampaikan informasi mengenai waktu dan arah perjalanan ketika memang berencana pulang. |
+| Expected Benefit | Owen dapat mengetahui apakah ada kesempatan untuk pulang bersama. |
+| Value | Mengurangi ketidakpastian tanpa membuat Owen wajib bergantung pada saya. |
+| Constraint | Mekanisme hanya berguna ketika waktu, arah perjalanan, dan kondisi memungkinkan. |
 
-## Penggunaan AI
+Manfaat di atas masih merupakan hipotesis. Belum terdapat data yang membuktikan bahwa mekanisme ini benar-benar mengurangi waktu tunggu Owen.
 
-AI membantu menyusun solution hypothesis dan merapikan draf pitch. Contoh respons yang ditandai sebagai simulasi dibuat untuk mengantisipasi kemungkinan concern; itu bukan ucapan Owen. Tidak ada angka manfaat atau hasil uji yang diklaim. Keputusan untuk mencoba, menolak, atau memilih cara pulang tetap berada pada kami.
+## 4. Interest Pitch
 
-## Feedback dan tindak lanjut
+Berikut contoh pesan yang dapat digunakan untuk menguji solusi:
 
-**Feedback yang tersedia:** Catatan Week 5 menyebut bahwa tumpangan membantu ketika jadwal kami sesuai. Feedback itu mendukung manfaat tumpangan pada kondisi tertentu, tetapi belum membuktikan manfaat mekanisme pesan yang diusulkan.
+> "Kalau kita selesai kuliah berdekatan, gue bisa kasih tahu jam dan arah pulang gue. Kalau cocok, kita bisa pulang bareng. Kalau nggak cocok, lu tetap bebas pilih transportasi lain. Gue juga belum tentu bisa setiap hari."
 
-**Adaptation/replay:** Jika target merasa koordinasi rutin merepotkan, saya akan mengirim informasi hanya ketika saya memang punya rencana pulang yang cocok, tanpa meminta jawaban atau membuatnya menunggu.
+Pitch tersebut menjelaskan:
 
-**Next practice:** Tanyakan apakah cara berbagi informasi tersebut berguna bagi Owen, lalu catat respons aslinya dan apakah ia ingin melihat atau mencoba mekanismenya.
+1. **Problem connection:** Berhubungan dengan kesulitan mencari transportasi setelah kuliah.
+2. **Mechanism:** Berbagi informasi waktu dan arah perjalanan.
+3. **Benefit:** Memberikan kesempatan untuk mengetahui apakah jadwal cocok.
+4. **Boundary:** Tidak ada kewajiban untuk pulang bersama dan tidak ada janji bahwa saya selalu tersedia.
 
-## Self-assessment
+## 5. Prototype
 
-| Dimensi | Skor 1–4 | Evidence singkat |
+Prototype yang dapat diuji adalah format pesan singkat:
+
+> "Gue kemungkinan pulang sekitar [jam]. Arah gue lewat [rute umum]. Kalau jadwal dan arah lu cocok, kabarin aja. Kalau nggak, nggak masalah."
+
+Prototype tersebut masih berupa rancangan pesan, bukan bukti bahwa pesan sudah dikirim atau digunakan.
+
+Mekanismenya dibuat sederhana agar tidak membutuhkan aplikasi baru atau proses koordinasi yang rumit.
+
+### Kriteria Keberhasilan Pengujian
+
+Jika prototype diuji, beberapa hal yang dapat diamati adalah:
+
+- Apakah Owen memahami informasi yang disampaikan?
+- Apakah informasi tersebut membantu Owen menentukan pilihan transportasi?
+- Apakah koordinasi terasa sederhana?
+- Apakah mekanisme tersebut justru menambah beban komunikasi?
+- Apakah Owen ingin menggunakan mekanisme tersebut lagi?
+
+Kriteria ini merupakan rencana evaluasi, bukan hasil pengujian.
+
+## 6. Hidden Concern dan Adaptation
+
+Berikut kemungkinan respons yang digunakan sebagai simulasi, bukan ucapan asli Owen:
+
+> "Jadwalku kadang berubah. Kalau harus konfirmasi terus, mungkin malah merepotkan."
+
+Respons simulasi tersebut menunjukkan kemungkinan hidden concern bahwa mekanisme koordinasi dapat menambah beban atau membuat Owen merasa harus bergantung pada jadwal saya.
+
+### Adaptasi
+
+Jika concern tersebut benar-benar muncul, saya akan mengubah mekanisme menjadi lebih fleksibel.
+
+Saya cukup memberikan informasi ketika memang berencana pulang pada waktu dan arah tertentu. Owen tidak perlu melakukan konfirmasi rutin atau menunggu saya.
+
+Dengan begitu, solusi tetap memberikan pilihan tanpa menciptakan kewajiban baru.
+
+## 7. Interest Signal dan State Assessment
+
+Dalam proses komunikasi, perlu dibedakan antara:
+
+- **Problem awareness:** Target menyadari dan dapat menjelaskan masalahnya.
+- **Interest:** Target menunjukkan ketertarikan terhadap solusi atau ingin mengetahui lebih lanjut.
+- **Agreement:** Target menyetujui suatu tindakan tertentu.
+- **Action:** Target benar-benar mencoba atau menggunakan solusi.
+
+Pada kasus ini, Week 5 memberikan evidence bahwa Owen menyadari masalah perjalanan pulangnya dan merasa terbantu dengan tumpangan dalam kondisi tertentu.
+
+Namun, hal tersebut belum membuktikan bahwa Owen tertarik pada mekanisme koordinasi melalui pesan yang saya usulkan pada Week 7.
+
+Signal Interest baru dapat dinilai jika terdapat respons nyata, misalnya Owen bertanya mengenai cara kerja mekanisme, meminta contoh pesan, atau menyatakan ingin mencobanya.
+
+**Current assessment:** Interest terhadap mekanisme baru belum dapat dipastikan karena belum terdapat percakapan pengujian yang terdokumentasi.
+
+## 8. Konteks Performance
+
+**Tanggal dan setting:** Draf ini dikembangkan berdasarkan pengalaman perjalanan pulang setelah kuliah pada September 2026.
+
+**Persons dan relationship:** Saya dan Owen merupakan teman kuliah.
+
+**Objective:** Mengembangkan solusi sederhana yang sesuai dengan masalah perjalanan pulang Owen dan menguji apakah solusi tersebut menarik untuk digunakan.
+
+**Initial state:** Sudah terdapat pemahaman mengenai masalah mencari atau menunggu transportasi.
+
+**Desired state:** Target memahami mekanisme solusi dan dapat menentukan apakah ingin mencobanya secara sukarela.
+
+## 9. Evidence
+
+Evidence yang tersedia:
+
+- Catatan discovery pada Week 5.
+- Target map dan attention pitch pada Week 6.
+- Solution hypothesis dan contoh prototype pada Week 7.
+
+Batas evidence:
+
+- Contoh pesan merupakan rancangan.
+- Hidden concern merupakan simulasi.
+- Belum terdapat hasil pengujian prototype.
+- Belum terdapat agreement baru.
+- Belum terdapat bukti bahwa mekanisme koordinasi tersebut telah digunakan.
+
+Saya mempertahankan batas ini agar rancangan solusi tidak disalahartikan sebagai hasil performance yang sudah terjadi.
+
+## 10. Analisis Komunikasi
+
+| Elemen | Evidence dan Analisis |
+|---|---|
+| Person & Character | Owen dipilih berdasarkan pengalaman perjalanan pulang yang telah dicatat. Saya berperan sebagai teman yang menawarkan pilihan tanpa memaksakan bantuan. |
+| Objective & State | Masalah sudah dipahami melalui discovery. Ketertarikan terhadap mekanisme baru belum dapat dipastikan. |
+| Repertoire & Language | Pitch menjelaskan mekanisme, manfaat, dan batas solusi menggunakan bahasa informal yang sesuai dengan hubungan pertemanan. |
+| Response & Adaptation | Kemungkinan concern mengenai jadwal yang berubah digunakan untuk menyusun alternatif mekanisme yang lebih fleksibel. Concern tersebut masih berupa simulasi. |
+| Agreement & Action | Belum ada agreement atau tindakan pengujian prototype. Langkah berikutnya adalah menguji apakah mekanisme tersebut berguna bagi Owen. |
+| Relationship Outcome | Solusi dirancang agar tidak menimbulkan tekanan, kewajiban, atau ketergantungan. Dampak sebenarnya terhadap hubungan belum dapat dinilai. |
+
+## 11. Penggunaan AI
+
+AI membantu menyusun solution hypothesis, interest pitch, contoh prototype, dan kemungkinan hidden concern.
+
+Saya menggunakan AI untuk memeriksa apakah mekanisme solusi memiliki hubungan yang jelas dengan masalah dan apakah penjelasannya cukup sederhana untuk dipahami target.
+
+Namun, simulasi respons tidak saya perlakukan sebagai feedback nyata.
+
+Batas penggunaan AI:
+
+- **Accuracy:** Tidak menambahkan data atau hasil pengujian yang belum tersedia.
+- **Privacy:** Tidak memasukkan informasi pribadi Owen yang tidak diperlukan.
+- **Authority:** Keputusan untuk mencoba atau menolak solusi tetap berada pada Owen.
+
+## 12. Reflection dan Next Practice
+
+Saya belajar bahwa solusi yang terlihat sederhana belum tentu otomatis sesuai dengan kebutuhan target.
+
+Mekanisme berbagi informasi waktu dan arah perjalanan memang terlihat praktis, tetapi tetap perlu diuji apakah mekanisme tersebut benar-benar membantu atau justru menambah beban koordinasi.
+
+Saya juga memahami bahwa persetujuan terhadap bantuan pada satu situasi tidak otomatis berarti seseorang tertarik menggunakan solusi baru secara rutin.
+
+**Next practice:**
+
+Saya akan menyampaikan contoh mekanisme kepada Owen dan menanyakan apakah cara tersebut berguna baginya. Setelah itu, saya akan mencatat respons sebenarnya dan membedakan antara ketertarikan, persetujuan, dan tindakan penggunaan.
+
+## 13. Self-Assessment
+
+| Dimensi | Skor | Evidence |
 |---|---:|---|
-| Person & Character | 3 | Target dipilih berdasarkan pengalaman perjalanan yang sudah dicatat |
-| Objective & State | 3 | Masalah terdahulu dibedakan dari Interest yang belum dibuktikan |
-| Repertoire, Language & AI | 3 | Pitch menjelaskan mekanisme dan batas ketersediaan; penggunaan AI diungkapkan |
-| Response & Adaptation | 3 | Adaptasi dirumuskan untuk kemungkinan concern, tetapi belum diuji dengan respons asli |
-| Agreement, Action & Relationship | 3 | Pilihan target dihormati; belum ada agreement baru |
+| Person & Character | 3 | Target dipilih berdasarkan pengalaman perjalanan yang sudah dicatat. |
+| Objective & State | 3 | Problem awareness dibedakan dari Interest yang belum terbukti. |
+| Repertoire, Language & AI | 3 | Pitch menjelaskan mekanisme, manfaat, dan batas solusi. |
+| Response & Adaptation | 3 | Kemungkinan concern dianalisis dan digunakan untuk merancang adaptasi. |
+| Agreement, Action & Relationship | 3 | Kebebasan target dan batas solusi dijelaskan; belum ada agreement baru. |
 
-**Total: 15 / 20**
+**Total: 15/20**
 
 ::: {.assessor-only}
-### Assessment dosen
+### Assessment Dosen
 
 **Skor:** — / 20  
 **Evidence yang mendukung:** —  

@@ -4,195 +4,238 @@ week: 13
 status: "Siap dinilai"
 self_score: "—"
 assessor_score: "—"
-description: "Public artifact, evidence, context, response, dan reputation."
+description: "Public communication, audience adaptation, storytelling, evidence, response, dan reputation."
 categories: [Public, Contribution]
 ---
 
-::: {.callout-note title="Status artifact"}
-Caption berikut merupakan rancangan komunikasi publik berdasarkan konsep visual novel pada Week 3–4. Belum ada bukti bahwa caption sudah disetujui kelompok atau dipublikasikan.
+::: {.callout-note title="Konteks Evidence"}
+Dokumen ini menggunakan pengalaman pengembangan proyek visual novel dan pembahasan konsep ending pada Week 3–4 serta komunikasi kelompok pada Week 12. Caption dalam dokumen ini merupakan rancangan pesan publik. Saya tidak menyatakan bahwa caption telah dipublikasikan atau memperoleh respons publik apabila belum terdapat bukti.
 :::
 
 # Public Contribution Challenge
 
 ## 1. Kompetensi Target
 
-Menyusun pesan publik yang memiliki tujuan jelas, sesuai dengan kebutuhan audiens, didukung informasi yang dapat dipertanggungjawabkan, serta memperhatikan risiko komunikasi dan reputasi.
+Menyusun pesan publik yang memiliki tujuan jelas, sesuai dengan karakteristik audiens, menggunakan bahasa yang mudah dipahami, serta memperhatikan akurasi informasi dan tanggung jawab terhadap publik.
 
-Fokus utama tugas ini adalah mengubah konsep cerita yang sebelumnya dibahas dalam kelompok menjadi pesan yang dapat dipahami oleh pembaca di luar kelompok.
+Saya berlatih mengubah informasi yang sebelumnya dibahas dalam kelompok menjadi pesan yang dapat dipahami oleh orang di luar kelompok.
 
 ## 2. Public Character, Target, dan Objective
 
-**Public character:** Saya berbicara sebagai mahasiswa yang terlibat dalam penulisan konsep visual novel, bukan sebagai juru bicara resmi kelompok.
+**Public Character:** Saya berbicara sebagai mahasiswa yang terlibat dalam pengembangan konsep cerita visual novel, bukan sebagai juru bicara resmi kelompok.
 
-**Target public:** Mahasiswa atau pembaca yang tertarik pada cerita interaktif dan visual novel.
+**Target Public:** Mahasiswa, pemain game, dan pembaca yang tertarik pada cerita interaktif.
 
-**Objective:** Menjelaskan bahwa pilihan pemain dirancang untuk memengaruhi akhir cerita serta mengundang masukan mengenai kejelasan konsekuensi pilihan.
+**Objective:** Memperkenalkan konsep visual novel dan menjelaskan bagaimana pilihan pemain dapat memengaruhi perkembangan cerita serta ending.
 
-| Tahapan TAIDA | Rencana Komunikasi |
+Pesan publik harus mampu menarik perhatian pembaca tanpa memberikan informasi yang berlebihan atau membuat klaim yang belum terbukti.
+
+### TAIDA Communication Plan
+
+| Tahapan | Rencana Komunikasi |
 |---|---|
-| Target | Pembaca yang tertarik pada cerita interaktif |
-| Attention | Mengajukan pertanyaan mengenai dampak pilihan dalam cerita |
-| Interest | Menjelaskan hubungan antara pilihan sebelumnya dan hasil ending |
-| Desire | Mengundang pembaca untuk memberikan pendapat mengenai konsep tersebut |
-| Action | Membaca konsep atau memberikan masukan melalui mekanisme yang disetujui kelompok |
+| Target | Pembaca yang tertarik pada game dan cerita interaktif |
+| Attention | Menggunakan pertanyaan mengenai apakah pilihan pemain benar-benar memengaruhi akhir cerita |
+| Interest | Menjelaskan hubungan antara pilihan pemain dan konsekuensi cerita |
+| Desire | Membuat pembaca tertarik mengetahui bagaimana cerita dikembangkan |
+| Action | Mengajak pembaca memberikan pendapat atau mencoba game apabila sudah tersedia dan publikasi disetujui kelompok |
 
 ## 3. Public Artifact
 
 ### Draf Caption
 
-> Dalam visual novel yang sedang kami kembangkan, pilihan pemain dirancang untuk memengaruhi akhir cerita.
+> Pernah memainkan game yang membuat setiap pilihan terasa memiliki konsekuensi?
 >
-> Pada good ending, pilihan yang diambil sebelumnya dapat membuka peluang agar satu karakter selain tokoh utama tetap selamat. Sementara itu, pada bad ending, tokoh utama menjadi satu-satunya karakter yang bertahan.
+> Dalam visual novel yang sedang kami kembangkan, pilihan pemain menjadi bagian penting dalam menentukan perkembangan cerita.
 >
-> Kami ingin setiap pilihan memiliki konsekuensi terhadap jalan cerita. Menurutmu, apa yang membuat pilihan dalam sebuah cerita interaktif terasa benar-benar bermakna?
+> Pemain tidak hanya mengikuti alur, tetapi juga menghadapi konsekuensi dari keputusan yang mereka ambil. Pada konsep ending yang dikembangkan, MC tetap menjadi karakter yang selamat, sedangkan nasib karakter lainnya berkaitan dengan jalannya cerita dan pilihan pemain.
 >
-> Konsep ini masih dalam pengembangan dan belum diuji kepada pemain.
+> Kami ingin menghadirkan pengalaman ketika keputusan kecil dalam cerita dapat memberikan dampak terhadap hasil akhirnya.
+>
+> Menurutmu, apa yang membuat sebuah pilihan dalam game terasa benar-benar bermakna?
+>
+> Proyek ini masih dalam tahap pengembangan.
 
-### Message Structure
+### Analisis Struktur Pesan
 
-| Bagian | Fungsi |
+| Bagian | Isi | Tujuan |
+|---|---|---|
+| Opening | Pertanyaan tentang pilihan dalam game | Menarik perhatian pembaca |
+| Context | Memperkenalkan visual novel | Memberikan konteks |
+| Main Message | Pilihan pemain memiliki konsekuensi | Menyampaikan gagasan utama |
+| Supporting Information | Penjelasan mengenai konsep ending | Memberikan gambaran konkret |
+| Engagement | Pertanyaan kepada pembaca | Mengundang partisipasi |
+| Closing | Status proyek masih dikembangkan | Menjaga akurasi informasi |
+
+## 4. Storytelling dan Audience Adaptation
+
+Saya menggunakan pendekatan storytelling agar pesan tidak hanya berisi penjelasan teknis mengenai game.
+
+Pembukaan caption menggunakan pertanyaan yang dekat dengan pengalaman pemain game, yaitu apakah keputusan yang mereka ambil benar-benar memengaruhi cerita.
+
+Pendekatan tersebut dipilih karena pembaca umum belum tentu memahami proses pengembangan visual novel.
+
+### Penyesuaian terhadap Audiens
+
+| Audiens | Fokus Pesan | Bahasa yang Digunakan |
+|---|---|---|
+| Calon pemain | Pengalaman dan konsekuensi pilihan | Sederhana dan menarik |
+| Mahasiswa | Ide dan konsep visual novel | Informal tetapi informatif |
+| Anggota kelompok | Mekanisme dan konsistensi cerita | Lebih spesifik dan teknis |
+| Dosen atau evaluator | Tujuan, proses, dan hasil pengembangan | Lebih terstruktur dan objektif |
+
+Saya memahami bahwa satu pesan tidak selalu cocok untuk semua audiens. Karena itu, pemilihan bahasa dan informasi perlu disesuaikan dengan kebutuhan pembaca.
+
+## 5. Evidence dan Akurasi Informasi
+
+Pesan publik disusun berdasarkan informasi yang telah dibahas dalam pengembangan visual novel.
+
+Dasar informasi:
+
+- Konsep good ending dan bad ending yang pernah dibahas bersama Rendy.
+- Pembahasan mengenai hubungan pilihan pemain dan konsekuensi cerita.
+- Pengembangan penjelasan cerita pada Week 4.
+- Pengalaman komunikasi dan pembahasan konsep bersama kelompok.
+
+Saya perlu memperhatikan batas klaim berikut:
+
+| Klaim | Status |
 |---|---|
-| Opening | Memperkenalkan visual novel yang sedang dikembangkan |
-| Main Message | Menjelaskan bahwa pilihan pemain memengaruhi ending |
-| Supporting Information | Memberikan contoh perbedaan good ending dan bad ending |
-| Engagement | Mengundang pembaca menyampaikan pendapat |
-| Context | Menjelaskan bahwa proyek masih dalam pengembangan |
+| Proyek visual novel sedang dikembangkan | Sesuai konteks proyek |
+| Pilihan pemain menjadi bagian dari rancangan cerita | Berdasarkan konsep yang dikembangkan |
+| Game telah selesai | Tidak diklaim |
+| Game telah diuji oleh pemain | Belum terdapat evidence |
+| Semua pemain menyukai konsep ending | Tidak dapat diklaim |
+| Caption telah dipublikasikan | Belum terdapat evidence publikasi |
 
-**Primary Action:** Mengundang pembaca memberikan pendapat mengenai kejelasan konsekuensi pilihan, jika kelompok menyetujui publikasi dan mekanisme pengumpulan feedback.
-
-## 4. Audience dan Message Adaptation
-
-Pesan publik perlu menggunakan bahasa yang dapat dipahami oleh orang yang belum mengetahui proses pengembangan game.
-
-Karena itu, saya menghindari istilah teknis seperti branching condition atau survival condition yang lebih cocok digunakan dalam diskusi teknis kelompok.
-
-Saya juga menggunakan istilah tokoh utama untuk menjelaskan MC agar pembaca umum dapat memahami konteks cerita.
-
-Tujuannya adalah memastikan bahwa pembaca dapat memahami pesan tanpa harus mengetahui seluruh proses pengerjaan visual novel.
-
-## 5. Evidence dan Batas Klaim
-
-Dasar informasi yang digunakan:
-
-- Konsep good ending dan bad ending berasal dari diskusi story writer pada Week 3.
-- Penyesuaian penjelasan berdasarkan target komunikasi dicatat pada Week 4.
-- Caption disusun berdasarkan konsep yang telah dibahas tersebut.
-
-Namun, terdapat batas evidence yang harus diperhatikan:
-
-- Belum ada bukti bahwa game telah selesai.
-- Belum ada bukti bahwa mekanisme ending sudah diterapkan.
-- Belum ada hasil playtest.
-- Belum ada data respons publik.
-- Belum ada persetujuan publikasi dari seluruh kelompok.
-
-Oleh karena itu, saya menggunakan kata "dirancang" dan "sedang dikembangkan", bukan menyatakan bahwa fitur telah selesai atau terbukti berhasil.
+Dengan membatasi klaim, saya dapat menjaga kredibilitas pesan dan menghindari penyampaian informasi yang menyesatkan.
 
 ## 6. Context Collapse dan Reputation Check
 
-Pesan publik dapat dibaca oleh berbagai pihak, seperti teman kelompok, dosen, calon pemain, maupun orang yang tidak mengetahui konteks proyek.
+Pesan publik dapat dibaca oleh berbagai pihak yang memiliki latar belakang dan pemahaman berbeda.
 
-Hal ini menimbulkan risiko bahwa pembaca menganggap caption sebagai pengumuman resmi atau mengira game sudah siap dimainkan.
+Misalnya, anggota kelompok memahami bahwa visual novel masih dikembangkan, sedangkan pembaca luar mungkin menganggap caption sebagai pengumuman bahwa game sudah siap dimainkan.
 
-Sebelum publikasi, saya perlu:
+Untuk mengurangi risiko tersebut, saya perlu melakukan beberapa pemeriksaan:
 
-1. Meminta persetujuan kelompok mengenai isi dan waktu publikasi.
+1. Memastikan informasi yang disampaikan sesuai dengan kondisi proyek.
 2. Menjelaskan bahwa proyek masih dalam pengembangan.
-3. Menghindari klaim bahwa fitur sudah selesai atau telah diuji.
-4. Memeriksa apakah penjelasan ending membocorkan terlalu banyak cerita.
-5. Tidak mencantumkan nama atau informasi pribadi anggota tanpa izin.
+3. Tidak mengklaim fitur sudah selesai apabila belum diterapkan.
+4. Memastikan isi pesan tidak membocorkan bagian penting cerita.
+5. Meminta persetujuan kelompok sebelum menggunakan nama atau identitas proyek untuk publikasi.
+6. Menghindari penyebutan informasi pribadi anggota tanpa izin.
 
 ### Screenshot Test
 
-Jika caption dibagikan tanpa konteks percakapan sebelumnya, pembaca tetap harus dapat memahami bahwa:
+Jika caption dibaca tanpa penjelasan tambahan, pembaca tetap harus memahami bahwa:
 
-- Materi membahas sebuah visual novel.
-- Pilihan pemain dirancang memengaruhi ending.
-- Proyek masih dalam tahap pengembangan.
-- Belum ada klaim bahwa game telah dirilis.
+- Pesan membahas sebuah visual novel.
+- Pilihan pemain menjadi bagian dari konsep cerita.
+- Proyek masih dikembangkan.
+- Caption bertujuan memperkenalkan konsep dan mengundang pendapat.
 
 ## 7. Response dan Correction Plan
 
-Belum terdapat respons publik karena caption belum dipublikasikan.
+Belum terdapat data respons publik yang dapat digunakan untuk mengevaluasi keberhasilan caption.
 
-Jika nantinya terdapat respons, saya perlu membedakan beberapa kemungkinan:
+Namun, saya menyiapkan rencana respons untuk beberapa kemungkinan situasi.
 
 | Kemungkinan Respons | Tindakan |
 |---|---|
-| Pembaca mengira game sudah selesai | Memperjelas bahwa proyek masih dikembangkan |
-| Pembaca tidak memahami perbedaan ending | Menyederhanakan penjelasan |
-| Anggota kelompok menilai pesan mengubah konsep cerita | Memperbaiki pesan berdasarkan konsep yang disepakati |
-| Pembaca memberikan kritik terhadap mekanisme pilihan | Mencatat kritik dan meneruskannya kepada kelompok |
+| Pembaca tidak memahami konsep ending | Menjelaskan kembali menggunakan contoh yang lebih sederhana |
+| Pembaca mengira game sudah selesai | Memperjelas status pengembangan proyek |
+| Pembaca mempertanyakan konsekuensi pilihan | Memberikan penjelasan mengenai hubungan pilihan dan hasil cerita |
+| Anggota kelompok menemukan ketidaksesuaian konsep | Memeriksa kembali rancangan bersama kelompok |
+| Pembaca memberikan kritik | Mendengarkan kritik dan mempertimbangkan relevansinya terhadap pengembangan proyek |
 
-Tindakan tersebut merupakan rencana correction, bukan respons yang sudah terjadi.
+Saya belajar bahwa komunikasi publik tidak berhenti setelah pesan disampaikan. Komunikator juga perlu bertanggung jawab terhadap interpretasi dan respons yang muncul.
 
 ## 8. Konteks Performance
 
-**Setting:** Penyusunan draf komunikasi publik mengenai visual novel.
+**Setting:** Penyusunan pesan publik mengenai proyek visual novel.
 
-**Persons:** Saya sebagai mahasiswa dan anggota penulis cerita, anggota kelompok sebagai pihak yang perlu menyetujui publikasi, serta pembaca publik sebagai target.
+**Persons:** Saya sebagai mahasiswa yang terlibat dalam pengembangan cerita, anggota kelompok sebagai pihak yang berkaitan dengan proyek, dan pembaca umum sebagai target komunikasi.
 
-**Objective:** Menyampaikan konsep cerita secara jelas dan mengundang masukan tanpa membuat klaim yang belum terbukti.
+**Objective:** Menyampaikan konsep visual novel dengan jelas dan menarik tanpa memberikan klaim yang belum terbukti.
 
-**Initial State:** Konsep ending sudah dibahas oleh dua story writer, tetapi belum terdapat bukti implementasi atau pengujian kepada pemain.
+**Initial State:** Konsep cerita sudah dibahas dalam kelompok, tetapi belum terdapat bukti bahwa pesan publik telah dipublikasikan atau memperoleh respons audiens.
 
-**Desired State:** Pembaca memahami konsep dasar cerita dan mengetahui bahwa proyek masih dikembangkan.
+**Desired State:** Pembaca dapat memahami konsep dasar visual novel dan tertarik untuk mengetahui lebih lanjut mengenai proyek tersebut.
 
-## 9. Analisis Komunikasi
+## 9. Analisis Komunikasi Publik
 
-| Elemen | Evidence dan Analisis |
+| Dimensi | Evidence dan Analisis |
 |---|---|
-| Person & Character | Saya berkomunikasi sebagai anggota kelompok yang ikut menulis konsep cerita, bukan sebagai juru bicara resmi. |
-| Objective & State | Tujuan pesan adalah menjelaskan konsep ending dan mengundang masukan. Status proyek tetap dinyatakan sebagai pengembangan. |
-| Repertoire & Language | Bahasa dibuat lebih umum agar dapat dipahami pembaca yang tidak mengetahui istilah teknis visual novel. |
-| Response & Adaptation | Belum ada respons publik. Rencana correction dibuat untuk menghadapi kemungkinan salah pemahaman. |
-| Agreement & Action | Persetujuan publikasi dan tindakan mengunggah belum dilakukan. |
-| Relationship Outcome | Reputasi dan hubungan dengan kelompok dijaga melalui persetujuan sebelum publikasi serta batas klaim yang jelas. |
+| Person & Character | Saya mengidentifikasi posisi sebagai anggota pengembang cerita, bukan juru bicara resmi kelompok. |
+| Objective & State | Tujuan komunikasi adalah memperkenalkan konsep visual novel kepada pembaca umum. |
+| Repertoire & Language | Menggunakan storytelling, pertanyaan pembuka, dan bahasa sederhana agar pesan mudah dipahami. |
+| Evidence & Accuracy | Informasi didasarkan pada konsep yang telah dibahas dan tidak mengklaim game telah selesai. |
+| Response & Adaptation | Menyusun rencana menghadapi pertanyaan, kritik, dan kemungkinan salah pemahaman. |
+| Agreement & Action | Publikasi perlu mempertimbangkan persetujuan kelompok dan kesiapan informasi. |
+| Relationship & Reputation | Menjaga kredibilitas melalui informasi yang akurat dan tidak berlebihan. |
 
 ## 10. Penggunaan AI
 
-AI digunakan untuk membantu merapikan caption dan memeriksa apakah bahasa yang digunakan terlalu menjanjikan atau berpotensi menimbulkan salah pemahaman.
+AI digunakan untuk membantu menyusun alternatif caption, memperbaiki struktur pesan, dan mengevaluasi kemungkinan salah pemahaman dari audiens.
 
-Saya membandingkan kembali hasilnya dengan konsep cerita yang tercatat pada Week 3–4.
+Saya menggunakan AI sebagai alat bantu untuk:
 
-AI tidak memiliki kewenangan untuk:
+1. Menentukan pembukaan yang menarik perhatian.
+2. Menyederhanakan istilah teknis.
+3. Menyusun urutan informasi.
+4. Mengidentifikasi klaim yang berpotensi berlebihan.
+5. Menyusun kemungkinan respons terhadap pertanyaan pembaca.
 
-- Menentukan konsep ending.
-- Menyetujui publikasi atas nama kelompok.
-- Membuat klaim bahwa game telah selesai.
-- Menghasilkan data atau feedback pemain yang belum ada.
+Namun, AI tidak digunakan untuk membuat data respons publik, mengklaim publikasi yang belum dilakukan, atau menentukan persetujuan kelompok.
 
-Keputusan publikasi tetap harus berdasarkan persetujuan pihak yang berwenang dalam kelompok.
+Isi akhir tetap harus diperiksa berdasarkan kondisi proyek yang sebenarnya.
 
-## 11. Reflection dan Next Practice
+## 11. Reflection
 
-Saya belajar bahwa pesan publik membutuhkan tanggung jawab yang lebih besar dibandingkan komunikasi internal.
+Melalui tugas ini, saya memahami bahwa menyampaikan pesan kepada publik membutuhkan pertimbangan yang lebih luas dibandingkan komunikasi internal.
 
-Pembaca publik tidak selalu mengetahui konteks diskusi kelompok. Karena itu, sebuah kalimat yang terasa jelas bagi anggota kelompok belum tentu dipahami dengan cara yang sama oleh pembaca umum.
+Ketika berkomunikasi dengan anggota kelompok, saya dapat menggunakan istilah teknis karena mereka memahami konteks proyek. Namun, ketika menyampaikan informasi kepada pembaca umum, saya harus menggunakan bahasa yang lebih sederhana dan memberikan konteks yang cukup.
 
-Saya juga perlu memastikan bahwa pesan tidak menyampaikan sesuatu yang belum benar-benar terjadi.
+Saya juga menyadari pentingnya menjaga kredibilitas. Pesan yang menarik tidak boleh mengorbankan akurasi informasi. Saya perlu memastikan bahwa setiap klaim sesuai dengan kondisi proyek dan tidak membuat pembaca memiliki ekspektasi yang keliru.
 
-**Next practice:**
+Hal yang masih perlu saya tingkatkan adalah kemampuan mengevaluasi efektivitas pesan berdasarkan respons audiens secara langsung.
 
-Sebelum memublikasikan suatu pesan, saya akan meminta minimal satu orang yang memahami proyek dan satu orang yang belum terlibat dalam proyek untuk memeriksa apakah pesan sudah jelas dan tidak menimbulkan kesalahpahaman.
+## 12. Next Practice
 
-## 12. Self-Assessment
+Pada kesempatan berikutnya, saya akan menerapkan langkah-langkah berikut:
 
-| Dimensi | Evidence | Status |
+1. Menentukan audiens sebelum menyusun pesan.
+2. Menentukan satu gagasan utama yang ingin disampaikan.
+3. Menggunakan storytelling untuk membangun ketertarikan.
+4. Memeriksa akurasi setiap informasi.
+5. Meminta orang lain membaca pesan sebelum dipublikasikan.
+6. Mencatat respons dan kritik yang diterima.
+7. Memperbaiki pesan berdasarkan hasil evaluasi.
+
+Dengan demikian, saya dapat mengembangkan kemampuan komunikasi publik secara bertahap dan bertanggung jawab.
+
+## 13. Self-Assessment
+
+| Dimensi | Evidence | Evaluasi |
 |---|---|---|
-| Person & Character | Peran dan target publik sudah diidentifikasi | Ada evidence perencanaan |
-| Objective & State | Tujuan dan konteks pesan telah dirumuskan | Ada evidence perencanaan |
-| Repertoire, Language & AI | Draf caption dan adaptasi bahasa tersedia | Ada evidence draf |
-| Response & Adaptation | Belum ada respons publik atau correction aktual | Perlu evidence tambahan |
-| Agreement, Action & Relationship | Persetujuan publikasi dan hasil tindakan belum tersedia | Perlu evidence tambahan |
+| Person & Character | Identifikasi posisi komunikator dan target audiens | Mampu menentukan peran dalam komunikasi publik |
+| Objective & State | Tujuan dan kondisi proyek dijelaskan | Mampu merumuskan tujuan komunikasi |
+| Repertoire & Language | Draf caption, storytelling, dan adaptasi bahasa | Menggunakan beberapa pendekatan penyampaian pesan |
+| Evidence & Accuracy | Informasi berdasarkan konsep proyek | Memperhatikan batas klaim |
+| Response & Adaptation | Rencana respons dan correction plan | Mampu mengantisipasi kemungkinan respons |
+| Agreement & Action | Rencana persetujuan dan publikasi | Memahami perlunya koordinasi sebelum publikasi |
+| Relationship & Reputation | Reputation check dan batas informasi | Memperhatikan kredibilitas dan tanggung jawab |
 
-**Self-assessment:** Belum ditetapkan sebagai skor numerik karena artifact belum dipublikasikan dan belum memperoleh feedback.
+**Self-assessment:** Belum ditetapkan sebagai skor numerik karena belum tersedia evidence publikasi dan respons audiens secara langsung.
 
 ::: {.assessor-only}
 ### Assessment Dosen
 
-**Skor:** — / 20  
-**Evidence yang mendukung:** —  
-**Prioritas perbaikan:** —  
+**Skor:** — / 20
+
+**Evidence yang mendukung:** —
+
+**Prioritas perbaikan:** —
+
 **Keputusan:** Belum dinilai / Perlu revisi / Tercapai
 :::

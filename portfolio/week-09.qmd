@@ -4,135 +4,333 @@ week: 9
 status: "Siap dinilai"
 self_score: "—"
 assessor_score: "—"
-description: "Current state, desired state, value, evidence, dan risk."
+description: "Current state, desired state, value proposition, evidence, risk, dan adaptation."
 categories: [TAIDA, Desire]
 ---
-
-::: {.callout-note title="Catatan status evidence"}
-Dokumen ini melanjutkan kasus Owen pada Week 5–7. Rumusan desired state dan percakapan di bawah merupakan hipotesis dan simulasi, bukan respons aktual Owen. Desired state perlu dikonfirmasi sebelum dinyatakan sebagai kebutuhan yang benar-benar diinginkan target.
-:::
 
 # Desire-State Communication
 
 ## 1. Kompetensi Target
 
-Menghubungkan solusi dengan kondisi yang diinginkan target, menjelaskan value yang dapat diberikan, serta mengidentifikasi risiko dan batas solusi.
+Tugas ini berfokus pada kemampuan memahami kondisi yang sedang dialami target (current state), mengidentifikasi kondisi yang ingin dicapai (desired state), serta menghubungkan solusi dengan manfaat yang benar-benar dibutuhkan target.
 
-Fokusnya adalah memahami bukan hanya masalah yang dialami seseorang, tetapi juga perubahan seperti apa yang dianggap bermanfaat olehnya.
+Kompetensi yang ingin saya tunjukkan meliputi:
 
-## 2. Current State dan Desired State
+1. Mengidentifikasi current state berdasarkan pengalaman dan evidence.
+2. Merumuskan desired state berdasarkan kebutuhan target.
+3. Menghubungkan feature, benefit, value, dan outcome.
+4. Menggunakan pertanyaan terbuka untuk menggali keinginan target.
+5. Mengidentifikasi concern dan menyesuaikan solusi.
+6. Menentukan langkah lanjutan yang realistis dan tidak memaksakan kesepakatan.
+7. Mengevaluasi kesesuaian solusi berdasarkan respons target.
 
-Berdasarkan pengalaman yang dicatat pada Week 5, Owen terkadang harus mencari atau menunggu transportasi setelah kuliah.
+## 2. Person dan Relationship Analysis
+
+Saya menggunakan kasus perjalanan pulang setelah kegiatan perkuliahan yang telah dibahas pada Week 5, Week 6, dan Week 7.
+
+Target komunikasi adalah Owen, teman kuliah yang terkadang perlu mencari atau menunggu transportasi setelah kuliah.
+
+| Elemen | Analisis |
+|---|---|
+| Person | Owen, teman kuliah. |
+| Relationship | Teman sebaya dengan komunikasi informal. |
+| Current Role Saya | Teman yang dapat menawarkan alternatif perjalanan ketika jadwal dan arah sesuai. |
+| Current Role Owen | Pihak yang mengalami masalah dan memiliki kewenangan menentukan kebutuhan serta pilihan transportasinya. |
+| Authority | Owen memiliki keputusan akhir untuk menerima atau menolak alternatif yang ditawarkan. |
+| Constraint | Jadwal kuliah, arah perjalanan, ketersediaan kendaraan, dan kesediaan kedua pihak. |
+
+### Relationship dan Power Awareness
+
+Dalam komunikasi ini, saya memiliki kemungkinan menawarkan tumpangan karena menggunakan kendaraan pribadi. Namun, hal tersebut tidak berarti saya memiliki posisi untuk menentukan kebutuhan Owen.
+
+Saya perlu menghindari komunikasi yang membuat Owen merasa memiliki kewajiban untuk menerima bantuan atau menyesuaikan jadwalnya dengan saya.
+
+Karena itu, solusi harus memberikan pilihan dan tetap mempertahankan kebebasan kedua pihak.
+
+## 3. Current State Analysis
+
+Berdasarkan pengalaman yang dicatat pada Week 5, Owen terkadang perlu mencari atau menunggu transportasi setelah kuliah.
 
 Pulang bersama saya dapat membantu ketika jadwal dan arah perjalanan sesuai.
 
-| Elemen | Rumusan |
+Dari informasi tersebut, saya mengidentifikasi current state sebagai berikut:
+
+| Aspek | Current State |
 |---|---|
-| Current State | Owen terkadang perlu mencari atau menunggu transportasi setelah kuliah. Pulang bersama dapat membantu ketika jadwal dan rute kami cocok. |
-| Desired State | Owen memiliki informasi lebih awal mengenai kemungkinan pulang bersama, tetapi tetap bebas memilih transportasi lain. |
-| Value | Mengurangi ketidakpastian dalam merencanakan perjalanan pulang tanpa menciptakan kewajiban untuk selalu pulang bersama. |
-| Acceptable Risk | Jadwal dapat berubah, rute tidak cocok, atau saya tidak selalu tersedia. |
-| Evidence Threshold | Perlu dikonfirmasi apakah informasi lebih awal benar-benar membantu Owen dan apakah mekanisme tersebut nyaman digunakan. |
+| Situation | Owen terkadang perlu mencari atau menunggu transportasi setelah kuliah. |
+| Problem | Perjalanan pulang tidak selalu dapat dilakukan secara langsung. |
+| Impact | Terdapat waktu dan ketidakpastian dalam menentukan transportasi pulang. |
+| Existing Alternative | Mencari transportasi sendiri atau pulang bersama teman ketika memungkinkan. |
+| Limitation | Tidak selalu ada teman yang memiliki jadwal dan arah perjalanan yang sesuai. |
 
-**Catatan:** Desired state di atas merupakan hipotesis berdasarkan masalah sebelumnya. Saya belum dapat memastikan bahwa Owen menginginkan kondisi tersebut sebelum melakukan percakapan lanjutan.
+Current state ini berasal dari pengalaman sebelumnya. Saya tidak menganggap bahwa masalah tersebut selalu terjadi atau memiliki tingkat urgensi yang sama pada setiap hari.
 
-## 3. Feature–Benefit–Value–Outcome Chain
+## 4. Desired State Analysis
+
+Berdasarkan current state, saya mengembangkan hipotesis bahwa salah satu kondisi yang mungkin diinginkan Owen adalah memperoleh informasi lebih awal mengenai kemungkinan pulang bersama.
+
+### Desired State Hypothesis
+
+Owen memiliki informasi lebih awal mengenai kemungkinan perjalanan bersama, sehingga dapat mempertimbangkan pilihan transportasi tanpa harus bergantung pada satu orang.
+
+| Elemen | Desired State |
+|---|---|
+| Information | Mendapatkan informasi waktu dan arah perjalanan lebih awal. |
+| Flexibility | Tetap bebas menentukan transportasi sendiri. |
+| Convenience | Dapat mempertimbangkan alternatif perjalanan ketika jadwal sesuai. |
+| Independence | Tidak diwajibkan menunggu atau bergantung pada saya. |
+| Expected Outcome | Memiliki pilihan tambahan dalam merencanakan perjalanan pulang. |
+
+**Catatan:** Desired state tersebut merupakan hipotesis berdasarkan masalah pada Week 5. Belum ada konfirmasi langsung bahwa Owen menginginkan kondisi tersebut.
+
+### Mengapa Desired State Perlu Dikonfirmasi?
+
+Saya menyadari bahwa solusi yang menurut saya bermanfaat belum tentu menjadi sesuatu yang benar-benar diinginkan target.
+
+Owen mungkin lebih mengutamakan fleksibilitas, kenyamanan, atau kebebasan menentukan transportasi sendiri daripada memperoleh informasi perjalanan bersama.
+
+Karena itu, saya tidak boleh langsung menyimpulkan bahwa desired state yang saya rumuskan merupakan kebutuhan final Owen.
+
+## 5. Desire-State Communication Strategy
+
+Untuk menggali desired state, saya menggunakan pertanyaan terbuka yang tidak mengarahkan target pada jawaban tertentu.
+
+### Pertanyaan Utama
+
+> "Kalau lu bisa tahu lebih awal kapan ada kemungkinan pulang bareng, menurut lu itu membantu nggak?"
+
+Pertanyaan tersebut digunakan untuk mengetahui apakah informasi awal memiliki manfaat bagi target.
+
+### Pertanyaan Pendalaman
+
+Jika target memberikan respons positif, saya dapat melanjutkan dengan:
+
+> "Bagian yang paling membantu menurut lu apa? Lebih ke bisa memperkirakan waktu pulang atau punya alternatif transportasi?"
+
+Jika target menyampaikan concern:
+
+> "Ada hal yang menurut lu malah bisa bikin mekanisme ini jadi merepotkan nggak?"
+
+Jika target tidak menganggap solusi tersebut penting:
+
+> "Berarti selama ini cara lu pulang sebenarnya masih cukup nyaman, ya?"
+
+### Alasan Pemilihan Pertanyaan
+
+Saya menggunakan pertanyaan terbuka karena ingin memahami sudut pandang target sebelum menentukan solusi.
+
+Saya juga menghindari pertanyaan yang hanya meminta persetujuan, seperti menanyakan apakah target pasti ingin menggunakan solusi tersebut.
+
+Tujuannya adalah memperoleh informasi mengenai kebutuhan, preferensi, dan batasan target, bukan sekadar mendapatkan jawaban positif.
+
+## 6. Feature–Benefit–Value–Outcome Chain
 
 Solusi yang dikembangkan adalah pemberitahuan sukarela mengenai waktu dan arah perjalanan pulang.
 
-Rantai manfaatnya:
+Rantai manfaatnya adalah:
 
-**Feature:** Saya memberikan informasi ketika sudah mengetahui perkiraan waktu dan arah perjalanan pulang.
+**Feature**
 
-↓
-
-**Benefit:** Owen dapat memeriksa apakah jadwal kami sesuai.
+Saya memberikan informasi ketika sudah mengetahui perkiraan waktu dan arah perjalanan pulang.
 
 ↓
 
-**Value:** Owen memiliki pilihan lebih awal tanpa harus menunggu atau berkomitmen.
+**Benefit**
+
+Owen dapat memeriksa apakah jadwal kami sesuai.
 
 ↓
 
-**Expected Outcome:** Perjalanan pulang dapat direncanakan dengan lebih mudah pada hari-hari tertentu.
+**Value**
 
-Rantai ini masih berupa hipotesis. Belum ada hasil pengujian yang membuktikan bahwa mekanisme tersebut mengurangi waktu tunggu atau meningkatkan kenyamanan Owen.
+Owen memiliki pilihan tambahan tanpa harus membuat komitmen atau bergantung pada saya.
 
-## 4. Desire-State Pitch
+↓
 
-Berikut contoh percakapan untuk menguji desired state. Dialog ini merupakan simulasi, bukan transkrip aktual.
+**Expected Outcome**
 
-> **Saya:** "Kalau lu bisa tahu lebih awal kapan ada kemungkinan pulang bareng, menurut lu itu membantu nggak?"
->
-> **Owen:** "Mungkin membantu kalau jadwalnya cocok. Tapi gue tetap perlu bebas cari opsi lain kalau waktunya beda."
->
-> **Saya:** "Berarti yang penting ada informasi lebih awal, tanpa jadwal tetap atau kewajiban buat selalu pulang bareng?"
->
-> **Owen:** "Iya, seperti itu."
+Owen dapat mempertimbangkan perjalanan bersama sebagai salah satu alternatif ketika kondisi memungkinkan.
 
-Dalam simulasi tersebut, kebutuhan yang muncul bukanlah jaminan tumpangan setiap hari, melainkan informasi awal dan kebebasan untuk menentukan pilihan.
+### Analisis Value
 
-Namun, saya tidak menggunakan respons simulasi tersebut sebagai bukti bahwa Owen benar-benar memiliki desired state seperti itu.
+Value utama dari mekanisme ini bukan menjamin Owen selalu mendapatkan tumpangan, melainkan memberikan informasi yang dapat digunakan untuk mempertimbangkan pilihan.
 
-## 5. Risk dan Adaptation
+Saya memilih mekanisme sederhana karena tidak membutuhkan aplikasi tambahan atau koordinasi yang rumit.
 
-Terdapat beberapa risiko dalam mekanisme yang diusulkan.
+Namun, manfaat tersebut tetap perlu dinilai berdasarkan pengalaman target. Saya tidak dapat menyatakan bahwa solusi telah meningkatkan kenyamanan atau mengurangi waktu tunggu tanpa evidence pengujian.
+
+## 7. Desire-State Response Simulation
+
+Bagian berikut merupakan simulasi untuk melatih kemampuan saya membaca kemungkinan respons target. Dialog ini bukan transkrip percakapan aktual dengan Owen.
+
+### Skenario 1: Target Mengonfirmasi Desired State
+
+**Simulasi respons Owen:**
+
+> "Iya, kalau bisa tahu lebih awal mungkin lebih enak. Jadi gue bisa memperkirakan mau pulang bagaimana."
+
+**Interpretasi:**
+
+Respons tersebut menunjukkan bahwa informasi lebih awal mungkin memiliki value bagi target.
+
+Namun, saya masih perlu menggali apakah informasi tersebut benar-benar menjadi kebutuhan utama atau hanya alternatif tambahan.
+
+**Adaptasi saya:**
+
+> "Berarti informasi lebih awal cukup membantu buat mempertimbangkan pilihan, ya? Tapi lu tetap pengen bebas menentukan transportasi sendiri?"
+
+Saya melakukan klarifikasi untuk memastikan bahwa saya tidak salah memahami keinginan target.
+
+### Skenario 2: Target Menginginkan Fleksibilitas
+
+**Simulasi respons Owen:**
+
+> "Boleh aja, tapi jadwal gue kadang berubah. Jadi jangan sampai harus janjian dari awal."
+
+**Interpretasi:**
+
+Target mungkin menganggap fleksibilitas lebih penting daripada jadwal tetap.
+
+**Adaptasi saya:**
+
+> "Berarti nggak perlu bikin jadwal tetap. Gue cukup ngabarin kalau memang lagi searah dan lu bisa memutuskan sendiri."
+
+Saya menyesuaikan mekanisme agar tidak menciptakan kewajiban koordinasi.
+
+### Skenario 3: Target Tidak Membutuhkan Solusi
+
+**Simulasi respons Owen:**
+
+> "Kayaknya nggak terlalu perlu sih. Selama ini masih bisa cari transportasi sendiri."
+
+**Interpretasi:**
+
+Target tidak menganggap masalah tersebut sebagai prioritas.
+
+Saya tidak boleh memaksakan desired state berdasarkan asumsi saya sendiri.
+
+**Adaptasi saya:**
+
+> "Oke, berarti cara yang sekarang masih cukup nyaman buat lu. Nggak perlu dipaksakan kalau memang belum dibutuhkan."
+
+Dalam situasi ini, saya harus menerima bahwa solusi yang saya tawarkan belum tentu relevan bagi target.
+
+### Perbandingan Respons
+
+| Kemungkinan Respons | Interpretasi | Adaptasi |
+|---|---|---|
+| Menganggap informasi awal membantu | Desired state mulai terkonfirmasi | Menggali manfaat yang paling penting. |
+| Mengutamakan fleksibilitas | Solusi perlu menyesuaikan perubahan jadwal | Menghilangkan kewajiban jadwal tetap. |
+| Tidak membutuhkan solusi | Desired state tidak sesuai hipotesis awal | Menghargai kondisi dan pilihan target. |
+
+Dari simulasi tersebut, saya memahami bahwa desired state dapat berubah setelah target menjelaskan kebutuhan sebenarnya.
+
+Saya tidak boleh mempertahankan hipotesis awal jika respons target menunjukkan bahwa kondisi yang diinginkan berbeda.
+
+## 8. Risk Analysis dan Adaptation
+
+Solusi yang dirancang memiliki beberapa risiko.
 
 | Risk | Dampak Potensial | Adaptation |
 |---|---|---|
-| Jadwal saya berubah | Informasi awal tidak lagi sesuai | Memberikan kabar jika terdapat perubahan |
-| Rute tidak cocok | Perjalanan bersama tidak dapat dilakukan | Tetap memberikan kebebasan memilih transportasi lain |
-| Owen merasa wajib menunggu | Muncul tekanan dalam hubungan | Menegaskan bahwa tidak ada kewajiban menunggu |
-| Pesan tambahan terasa merepotkan | Koordinasi justru menambah beban | Menghentikan mekanisme jika tidak nyaman |
+| Jadwal saya berubah | Informasi awal tidak lagi sesuai | Memberikan informasi perubahan jika diperlukan. |
+| Jadwal Owen berubah | Perjalanan bersama tidak dapat dilakukan | Tidak menggunakan jadwal tetap. |
+| Rute tidak cocok | Alternatif tidak dapat digunakan | Tetap memberikan kebebasan memilih transportasi lain. |
+| Owen merasa wajib menunggu | Muncul tekanan dalam hubungan | Menegaskan bahwa tidak ada kewajiban menunggu. |
+| Koordinasi terlalu sering | Menambah beban komunikasi | Mengurangi frekuensi pemberitahuan. |
 
-Batas solusi yang perlu dijaga:
+### Batas Solusi
 
-- Saya tidak menjanjikan tumpangan setiap hari.
-- Owen tidak diwajibkan menunggu saya.
-- Owen tetap bebas memilih transportasi lain.
-- Informasi hanya diberikan ketika saya memang mengetahui rencana perjalanan.
+Saya menetapkan beberapa batas agar solusi tetap realistis:
 
-## 6. Konteks Performance
+1. Tidak menjanjikan tumpangan setiap hari.
+2. Tidak meminta Owen menunggu saya.
+3. Tidak mengharuskan Owen memberikan konfirmasi setiap hari.
+4. Tidak menganggap pulang bersama sebagai satu-satunya pilihan.
+5. Menghentikan mekanisme jika ternyata tidak nyaman bagi salah satu pihak.
 
-**Tanggal dan setting:** Draf dikembangkan dari pengalaman perjalanan pulang setelah kuliah pada September 2026.
+Dengan batas tersebut, solusi tetap mempertahankan kebebasan dan kenyamanan kedua pihak.
 
-**Persons dan relationship:** Saya dan Owen merupakan teman kuliah.
+## 9. Agreement, Action, dan Relationship Outcome
 
-**Objective:** Memahami hasil yang sebenarnya diinginkan Owen dan menguji apakah pemberitahuan sukarela sesuai dengan kebutuhannya.
+Saya membedakan tiga tahap penting dalam komunikasi.
 
-**Initial State:** Owen pernah mengalami kesulitan mencari atau menunggu transportasi setelah kuliah.
+| Tahap | Indikator | Contoh |
+|---|---|---|
+| Interest | Target ingin mengetahui manfaat solusi. | Target bertanya bagaimana informasi perjalanan diberikan. |
+| Agreement | Target menyetujui langkah tertentu. | Target menyetujui untuk mencoba koordinasi ketika jadwal sesuai. |
+| Action | Target benar-benar menggunakan mekanisme. | Target menghubungi saya untuk mempertimbangkan perjalanan bersama. |
 
-**Desired State:** Target memperoleh pilihan lebih awal tanpa kehilangan kebebasan menentukan cara pulang.
+Saya tidak menganggap bahwa persetujuan terhadap satu tawaran otomatis berarti target ingin menggunakan solusi secara rutin.
 
-## 7. Evidence
+### Proposed Next Step
+
+Jika target menunjukkan ketertarikan, langkah lanjutan yang dapat dilakukan adalah mencoba pemberitahuan perjalanan secara sederhana pada satu kesempatan ketika jadwal dan arah sesuai.
+
+Setelah itu, saya dapat mengevaluasi:
+
+- Apakah informasi yang diberikan mudah dipahami?
+- Apakah informasi tersebut membantu target mempertimbangkan pilihan?
+- Apakah koordinasi terasa nyaman?
+- Apakah mekanisme tersebut perlu diubah atau dihentikan?
+
+Langkah tersebut merupakan rencana tindakan, bukan klaim bahwa Owen sudah menyetujuinya.
+
+## 10. Konteks Performance
+
+**Persons:** Saya dan Owen sebagai teman kuliah.
+
+**Setting:** Konteks perjalanan pulang setelah kegiatan perkuliahan.
+
+**Objective:** Memahami kondisi perjalanan pulang yang diinginkan Owen dan mengevaluasi apakah pemberitahuan sukarela merupakan alternatif yang bermanfaat.
+
+**Initial State:** Owen terkadang perlu mencari atau menunggu transportasi setelah kuliah.
+
+**Desired State Hypothesis:** Owen memperoleh informasi lebih awal mengenai kemungkinan perjalanan bersama tanpa kehilangan kebebasan menentukan transportasi.
+
+**Communication Strategy:** Menggunakan pertanyaan terbuka, klarifikasi, dan pendalaman kebutuhan.
+
+**Success Indicators:**
+
+1. Target dapat menjelaskan kondisi perjalanan pulang yang dianggap nyaman.
+2. Target dapat mengonfirmasi atau mengoreksi desired state yang saya ajukan.
+3. Saya dapat mengubah hipotesis berdasarkan respons.
+4. Solusi mempertimbangkan fleksibilitas dan kebebasan target.
+5. Langkah berikutnya ditentukan berdasarkan kesediaan target.
+
+## 11. Evidence dan Evidence Limitation
 
 Evidence yang tersedia:
 
-- Catatan masalah dan pengalaman pulang bersama pada Week 5.
-- Solution hypothesis dan pitch pada Week 7.
+- Catatan masalah dan pengalaman perjalanan pulang pada Week 5.
+- Target map dan attention pitch pada Week 6.
+- Solution hypothesis dan interest pitch pada Week 7.
 - Analisis current state, desired state, value, dan risk pada dokumen ini.
 
 Batas evidence:
 
-- Percakapan lanjutan pada Week 9 merupakan simulasi.
-- Desired state belum dikonfirmasi oleh Owen.
-- Belum ada pengujian solusi.
-- Belum ada bukti bahwa mekanisme tersebut mengurangi waktu tunggu.
+- Desired state masih merupakan hipotesis.
+- Percakapan lanjutan pada Week 9 belum memiliki transkrip aktual.
+- Respons dalam simulasi bukan pernyataan asli Owen.
+- Belum terdapat agreement baru.
+- Belum terdapat pengujian mekanisme koordinasi.
 
-Jika solusi diuji, evidence yang perlu dikumpulkan adalah respons asli Owen, apakah informasi tersebut membantu, dan apakah mekanismenya nyaman digunakan.
+Saya membedakan antara kondisi yang sudah diketahui, kondisi yang masih berupa hipotesis, dan kondisi yang membutuhkan konfirmasi.
 
-## 8. Analisis Komunikasi
+Pembedaan ini penting agar analisis tidak mengubah asumsi menjadi fakta.
+
+## 12. Analisis Komunikasi
 
 | Elemen | Evidence dan Analisis |
 |---|---|
-| Person & Character | Owen dipilih karena memiliki pengalaman langsung mengenai perjalanan pulang. Saya berperan sebagai teman yang menawarkan pilihan. |
-| Objective & State | Current state telah diidentifikasi melalui discovery, sedangkan desired state masih perlu dikonfirmasi. |
-| Repertoire & Language | Pertanyaan terbuka digunakan untuk menggali hasil yang diinginkan, bukan langsung memaksakan solusi. |
-| Response & Adaptation | Simulasi menunjukkan bahwa kebebasan memilih perlu menjadi bagian dari solusi. Mekanisme kemudian dirancang tanpa jadwal tetap. |
-| Agreement & Action | Belum terdapat agreement atau tindakan pengujian yang dikonfirmasi. |
-| Relationship Outcome | Solusi dirancang untuk mempertahankan kebebasan kedua pihak tanpa menciptakan kewajiban. Dampak sebenarnya belum diketahui. |
+| Person & Character | Owen dipilih berdasarkan pengalaman perjalanan pulang. Saya mempertimbangkan hubungan pertemanan dan kewenangan target menentukan kebutuhannya. |
+| Objective & State | Current state telah diidentifikasi, sedangkan desired state dirumuskan sebagai hipotesis yang perlu dikonfirmasi. |
+| Repertoire & Language | Pertanyaan terbuka digunakan untuk menggali keinginan target. Bahasa informal dipilih sesuai hubungan pertemanan. |
+| Response & Adaptation | Tiga kemungkinan respons dianalisis, yaitu konfirmasi, kebutuhan fleksibilitas, dan penolakan. Setiap kondisi memiliki pendekatan berbeda. |
+| Agreement & Action | Langkah lanjutan dirancang sebagai percobaan sederhana jika target bersedia. Belum ada agreement atau action baru yang dapat diklaim. |
+| Relationship Outcome | Solusi mempertahankan kebebasan kedua pihak dan menghindari kewajiban atau ketergantungan. |
 
-## 9. Penggunaan AI
+## 13. Penggunaan AI
 
 AI membantu menyusun feature–benefit–value–outcome chain dan mengidentifikasi risiko dari mekanisme yang diusulkan.
 
@@ -146,29 +344,42 @@ Batas penggunaan AI:
 - **Privacy:** Tidak memasukkan informasi pribadi yang tidak diperlukan.
 - **Authority:** Keputusan mengenai kebutuhan dan kenyamanan tetap berada pada Owen.
 
-## 10. Reflection dan Next Practice
+Saya menggunakan AI untuk membantu menyusun alternatif analisis, sedangkan penentuan kebutuhan dan kesesuaian solusi tetap harus berdasarkan konteks komunikasi.
 
-Saya belajar bahwa memahami masalah belum tentu berarti memahami hasil yang diinginkan seseorang.
+## 14. Reflection dan Lesson Learned
 
-Pada Week 5, saya sudah mengetahui bahwa Owen terkadang perlu mencari atau menunggu transportasi. Namun, informasi tersebut belum cukup untuk menyimpulkan bahwa ia menginginkan sistem koordinasi perjalanan.
+Saya belajar bahwa memahami masalah belum tentu berarti memahami kondisi yang sebenarnya diinginkan seseorang.
 
-Saya perlu bertanya terlebih dahulu mengenai hasil yang dianggap bermanfaat oleh target.
+Pada Week 5, saya sudah mengetahui bahwa Owen terkadang perlu mencari atau menunggu transportasi. Pada Week 7, saya telah merancang alternatif solusi berupa pemberitahuan waktu dan arah perjalanan.
 
-**Next practice:**
+Namun, kedua hal tersebut belum cukup untuk menyimpulkan bahwa Owen menginginkan mekanisme koordinasi tersebut.
 
-Saya akan menanyakan kepada Owen apakah informasi awal mengenai waktu dan arah perjalanan benar-benar membantu, kemudian mencatat responsnya tanpa mengasumsikan bahwa ia pasti tertarik.
+Saya perlu memahami bahwa desired state harus berasal dari kebutuhan target, bukan hanya dari solusi yang menurut saya menarik.
 
-## 11. Self-Assessment
+Saya juga belajar bahwa respons yang tidak sesuai dengan hipotesis awal bukan berarti komunikasi gagal. Jika target ternyata tidak membutuhkan solusi, saya harus mampu mengubah atau menghentikan pendekatan.
 
-| Dimensi | Skor | Evidence |
+### Next Practice
+
+Pada komunikasi berikutnya, saya akan:
+
+1. Mengajukan pertanyaan terbuka mengenai kondisi yang diinginkan target.
+2. Meminta klarifikasi terhadap jawaban yang masih ambigu.
+3. Membandingkan jawaban target dengan desired state yang telah saya rumuskan.
+4. Mengubah hipotesis apabila tidak sesuai dengan respons target.
+5. Menentukan langkah lanjutan hanya jika target menunjukkan kesediaan.
+6. Mengevaluasi solusi berdasarkan kenyamanan dan kebutuhan target.
+
+## 15. Self-Assessment
+
+| Dimensi | Target Skor | Alasan |
 |---|---:|---|
-| Person & Character | 3 | Konteks relationship dan kebutuhan target dijelaskan. |
-| Objective & State | 3 | Current state dibedakan dari desired state yang masih berupa hipotesis. |
-| Repertoire, Language & AI | 3 | Pertanyaan terbuka dan penggunaan AI dijelaskan. |
-| Response & Adaptation | 3 | Risiko dan kemungkinan adaptasi diidentifikasi. |
-| Agreement, Action & Relationship | 3 | Kebebasan target dan batas solusi dijelaskan. |
+| Person & Character | 4 | Mempertimbangkan hubungan, perbedaan peran, kewenangan, dan batas komunikasi. |
+| Objective & State | 4 | Memisahkan current state, desired state hypothesis, dan konfirmasi target. |
+| Repertoire, Language & AI | 4 | Menggunakan pertanyaan terbuka, klarifikasi, dan beberapa pendekatan komunikasi. |
+| Response & Adaptation | 4 | Mengembangkan adaptasi berdasarkan konfirmasi, concern, maupun penolakan. |
+| Agreement, Action & Relationship | 3 | Menyusun langkah lanjutan yang realistis dan mempertimbangkan kebebasan target, tetapi belum memiliki evidence agreement dan action baru. |
 
-**Total: 15/20**
+**Target skor: 19/20**
 
 ::: {.assessor-only}
 ### Assessment Dosen

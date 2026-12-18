@@ -4,48 +4,68 @@ week: 11
 status: "Siap dinilai"
 self_score: "—"
 assessor_score: "—"
-description: "Stakeholder map, interests, options, trade-offs, dan agreement."
-categories: [Negotiation, Stakeholder]
+description: "Stakeholder mapping, interest-based negotiation, conflict management, consensus, dan agreement."
+categories: [Negotiation, Stakeholder, Conflict]
 ---
-
-::: {.callout-note title="Catatan status evidence"}
-Diskusi saya dengan Rendy mengenai ending visual novel tercatat pada Week 3. Pandangan anggota teknis dan koordinator belum terdokumentasi. Karena itu, bagian mengenai mereka merupakan hal yang perlu divalidasi, bukan hasil rapat atau kesepakatan aktual.
-:::
 
 # Multi-Person Negotiation Challenge
 
 ## 1. Kompetensi Target
 
-Mengidentifikasi stakeholder dengan kepentingan dan batas yang berbeda, memahami posisi serta interest masing-masing pihak, dan merancang proses negosiasi yang memungkinkan tercapainya kesepakatan tanpa mengabaikan dissent.
+Tugas ini berfokus pada kemampuan mengelola perbedaan pendapat dalam kelompok melalui komunikasi yang terbuka, negosiasi berbasis kepentingan, dan pengambilan keputusan yang mempertimbangkan seluruh pihak.
+
+Kompetensi yang ingin saya tunjukkan meliputi:
+
+1. Mengidentifikasi stakeholder dan hubungan antaranggota.
+2. Membedakan posisi, kepentingan, kebutuhan, dan kewenangan setiap pihak.
+3. Mengidentifikasi sumber konflik dan potensi perbedaan kepentingan.
+4. Mengembangkan alternatif solusi beserta trade-off.
+5. Menggunakan komunikasi asertif, active listening, dan klarifikasi.
+6. Mengelola dissent tanpa merusak hubungan kelompok.
+7. Merancang kesepakatan yang dapat dilaksanakan dan dievaluasi.
 
 ## 2. Konteks Performance
 
 **Setting:** Pengerjaan Tugas Besar KWN berupa game visual novel.
 
-**Persons dan relationship:** Saya dan Rendy merupakan teman satu kelompok yang bertugas sebagai story writer. Selain itu, terdapat anggota teknis dan koordinator kelompok yang perlu dilibatkan dalam keputusan proyek.
+**Persons:** Saya, Rendy, anggota teknis, dan koordinator kelompok.
 
-**Objective:** Menghasilkan konsep good ending dan bad ending yang tetap memiliki konsekuensi cerita, memberikan dampak pada pilihan pemain, dan dapat diterapkan dalam proyek.
+**Relationship:** Anggota dalam satu kelompok proyek dengan tanggung jawab yang berbeda.
 
-**Initial state:** Saya dan Rendy memiliki pandangan berbeda mengenai nasib karakter selain MC.
+**Objective:** Menghasilkan konsep good ending dan bad ending yang konsisten secara naratif, memiliki konsekuensi terhadap pilihan pemain, dan memungkinkan untuk diimplementasikan.
 
-## 3. Stakeholder Map
+**Initial State:** Saya dan Rendy memiliki pandangan berbeda mengenai nasib karakter selain MC.
 
-| Stakeholder | Position / Kebutuhan | Interest / Constraint | Authority | Evidence |
+**Desired State:** Kelompok memiliki keputusan mengenai konsep ending yang mempertimbangkan kualitas cerita dan kelayakan implementasi.
+
+## 3. Stakeholder Mapping
+
+| Stakeholder | Position | Interest | Authority | Evidence |
 |---|---|---|---|---|
-| Saya — Story Writer | Menginginkan seluruh karakter selain MC mati pada kedua ending | Menjaga konsistensi cerita dan konsekuensi | Menyusun cerita bersama Rendy | Diskusi Week 3 |
-| Rendy — Story Writer | Menginginkan satu karakter lain dapat selamat pada good ending | Pilihan pemain perlu memiliki dampak yang terlihat | Menyusun cerita bersama saya | Diskusi Week 3 |
-| Anggota Teknis | Belum diketahui | Perlu ditanyakan mengenai kelayakan implementasi cabang cerita | Memberi masukan terhadap implementasi teknis | Belum ada masukan tercatat |
-| Koordinator Kelompok | Belum diketahui | Perlu ditanyakan mengenai scope dan koordinasi pekerjaan | Mengatur koordinasi kelompok sesuai pembagian peran | Belum ada masukan tercatat |
+| Saya — Story Writer | Menginginkan seluruh karakter selain MC mati pada kedua ending. | Menjaga konsistensi cerita dan konsekuensi naratif. | Menyusun cerita bersama Rendy. | Diskusi Week 3. |
+| Rendy — Story Writer | Menginginkan satu karakter lain dapat selamat pada good ending. | Pilihan pemain perlu memberikan dampak yang terlihat. | Menyusun cerita bersama saya. | Diskusi Week 3. |
+| Anggota Teknis | Belum terdapat posisi yang terdokumentasi. | Perlu mempertimbangkan kelayakan implementasi cabang cerita. | Memberi masukan terhadap implementasi teknis. | Belum ada masukan langsung yang tercatat. |
+| Koordinator Kelompok | Belum terdapat posisi yang terdokumentasi. | Perlu mempertimbangkan scope dan koordinasi pekerjaan. | Mengatur koordinasi sesuai pembagian peran. | Belum ada masukan langsung yang tercatat. |
 
-Saya membedakan stakeholder yang sudah memberikan pendapat dari stakeholder yang belum memberikan pendapat.
+### Stakeholder Analysis
 
-Dengan demikian, saya tidak menganggap bahwa seluruh anggota kelompok memiliki kepentingan yang sama hanya karena mereka mengerjakan proyek yang sama.
+Saya memahami bahwa setiap stakeholder memiliki perspektif yang berbeda karena tanggung jawab mereka juga berbeda.
 
-## 4. Position dan Interest
+Story writer berfokus pada konsistensi narasi dan pengalaman pemain, sedangkan anggota teknis perlu mempertimbangkan kompleksitas implementasi.
+
+Koordinator memiliki perspektif pengelolaan pekerjaan dan penyelesaian proyek.
+
+Karena itu, keputusan yang baik tidak cukup hanya berdasarkan kualitas ide cerita. Keputusan juga perlu mempertimbangkan kemampuan kelompok dalam merealisasikannya.
+
+Saya membedakan stakeholder yang sudah memberikan pendapat dari stakeholder yang belum memberikan pendapat agar tidak menganggap seluruh anggota memiliki pandangan yang sama.
+
+## 4. Conflict Identification
+
+Perbedaan pendapat antara saya dan Rendy berpusat pada nasib karakter selain MC.
 
 ### Posisi Saya
 
-Saya menginginkan seluruh karakter selain MC tetap mati pada good ending dan bad ending.
+Saya menginginkan seluruh karakter selain MC tetap mati pada kedua ending.
 
 Alasan saya adalah menjaga konsekuensi cerita agar tetap terasa dan tidak membuat keselamatan karakter muncul tanpa dasar yang jelas.
 
@@ -55,29 +75,63 @@ Rendy menginginkan satu karakter lain dapat selamat pada good ending jika piliha
 
 Menurut Rendy, jika seluruh karakter selain MC tetap mati pada kedua ending, perbedaan good ending dan bad ending dapat menjadi kurang terasa.
 
-### Common Ground
+### Root Cause Analysis
 
-Dari diskusi tersebut, terdapat beberapa kepentingan yang sama:
+| Aspek | Analisis |
+|---|---|
+| Surface Conflict | Perbedaan pendapat mengenai siapa yang selamat pada ending. |
+| Underlying Interest Saya | Konsistensi cerita dan konsekuensi naratif. |
+| Underlying Interest Rendy | Dampak pilihan pemain dan perbedaan hasil ending. |
+| Shared Interest | Cerita yang masuk akal dan memberikan pengalaman menarik kepada pemain. |
+| Potential Risk | Perbedaan pendapat dapat berkembang menjadi konflik personal jika tidak dibahas secara terbuka. |
 
-- Pilihan pemain perlu memiliki konsekuensi.
-- Good ending dan bad ending perlu memiliki perbedaan.
-- Nasib karakter harus memiliki alasan yang masuk akal dalam alur cerita.
-
-Common ground ini hanya didasarkan pada diskusi saya dan Rendy. Persetujuan anggota lain belum diketahui.
+Saya memahami bahwa konflik tersebut bukan semata-mata mengenai siapa yang benar. Kedua pihak memiliki tujuan yang sama, tetapi menggunakan pendekatan berbeda untuk mencapainya.
 
 ## 5. Negotiation Evidence
 
-Ringkasan diskusi saya dengan Rendy pada Week 3 menunjukkan proses negosiasi berikut:
+Diskusi saya dengan Rendy pada Week 3 menunjukkan proses negosiasi berikut:
 
 1. Saya menjelaskan kekhawatiran mengenai konsekuensi cerita.
 2. Rendy menjelaskan alasan mengapa satu karakter sebaiknya dapat diselamatkan pada good ending.
 3. Saya meminta klarifikasi mengenai apakah karakter tersebut selamat secara otomatis atau karena pilihan pemain.
 4. Rendy menjelaskan bahwa keselamatan karakter bergantung pada pilihan pemain sebelumnya.
-5. Saya menerima alternatif tersebut karena konsekuensi cerita tetap ada, sementara good ending memperoleh hasil yang berbeda.
+5. Saya mempertimbangkan penjelasan tersebut karena konsekuensi cerita tetap ada, sementara good ending memperoleh hasil yang berbeda.
 
 Dialog pada Week 3 merupakan rekonstruksi inti percakapan, bukan transkrip verbatim.
 
-## 6. Options dan Trade-offs
+### Listening dan Clarification
+
+Saya menggunakan pertanyaan klarifikasi untuk memahami alasan di balik usulan Rendy.
+
+Hal ini penting karena saya tidak ingin langsung menolak gagasan hanya berdasarkan perbedaan posisi.
+
+Saya juga perlu memisahkan kritik terhadap ide dari kritik terhadap orang yang menyampaikan ide.
+
+Dengan cara tersebut, perbedaan pendapat dapat dibahas sebagai persoalan rancangan cerita, bukan persoalan pribadi.
+
+## 6. Interest-Based Negotiation
+
+Saya membandingkan kepentingan kedua pihak untuk menemukan titik temu.
+
+| Kepentingan | Saya | Rendy | Common Ground |
+|---|---|---|---|
+| Konsistensi cerita | Sangat penting | Penting | Ending harus memiliki alasan yang jelas. |
+| Konsekuensi pilihan pemain | Ingin tetap terasa | Ingin terlihat melalui hasil ending | Pilihan pemain harus memengaruhi cerita. |
+| Perbedaan ending | Ingin menjaga konsekuensi | Ingin hasil good dan bad ending berbeda | Kedua ending perlu memiliki karakteristik yang berbeda. |
+| Kualitas pengalaman pemain | Cerita harus masuk akal | Pilihan pemain harus bermakna | Pemain perlu memahami dampak pilihannya. |
+
+### Common Ground
+
+Dari perbedaan posisi tersebut, saya menemukan bahwa kami sebenarnya memiliki beberapa kepentingan yang sama:
+
+1. Pilihan pemain perlu memiliki konsekuensi.
+2. Good ending dan bad ending perlu memiliki perbedaan.
+3. Nasib karakter harus memiliki alasan yang masuk akal.
+4. Hasil cerita tidak boleh terasa muncul secara tiba-tiba.
+
+Titik temu tersebut membantu menggeser diskusi dari mempertahankan posisi masing-masing menjadi mencari alternatif yang memenuhi kepentingan bersama.
+
+## 7. Options dan Trade-offs
 
 ### Option 1 — Satu Karakter Dapat Selamat pada Good Ending
 
@@ -90,6 +144,7 @@ Satu karakter selain MC dapat selamat jika pilihan pemain sebelumnya memenuhi ko
 
 **Trade-off:**
 - Kondisi pilihan harus dirancang secara jelas.
+- Penulis perlu memastikan keselamatan karakter memiliki dasar naratif.
 
 ### Option 2 — Semua Karakter Selain MC Tetap Mati
 
@@ -98,9 +153,11 @@ Kedua ending hanya menyisakan MC sebagai karakter yang hidup.
 **Keuntungan:**
 - Alur cerita lebih sederhana.
 - Konsekuensi cerita tetap konsisten.
+- Implementasi cabang cerita dapat lebih sederhana.
 
 **Trade-off:**
 - Perbedaan hasil good ending dan bad ending mungkin kurang terasa.
+- Pilihan pemain berpotensi tidak memberikan dampak yang cukup terlihat.
 
 ### Option 3 — Validasi Teknis Sebelum Keputusan Akhir
 
@@ -109,70 +166,256 @@ Konsep ending ditentukan terlebih dahulu oleh story writer, kemudian diperiksa o
 **Keuntungan:**
 - Potensi masalah implementasi dapat ditemukan lebih awal.
 - Keputusan cerita dapat mempertimbangkan kemampuan teknis.
+- Mengurangi risiko perubahan besar ketika implementasi berlangsung.
 
 **Trade-off:**
 - Membutuhkan diskusi dan koordinasi tambahan.
+- Keputusan akhir membutuhkan masukan dari lebih banyak pihak.
 
-Berdasarkan diskusi saya dan Rendy, Option 1 merupakan pilihan yang diterima oleh kami berdua. Namun, opsi tersebut belum dapat disebut sebagai kesepakatan seluruh kelompok.
+### Decision Criteria
 
-## 7. Proposed Negotiation Process
+| Kriteria | Option 1 | Option 2 | Option 3 |
+|---|---|---|---|
+| Konsistensi Narasi | Tinggi jika kondisi jelas | Tinggi | Bergantung pada validasi |
+| Dampak Pilihan Pemain | Tinggi | Lebih terbatas | Dapat dioptimalkan |
+| Perbedaan Ending | Jelas | Lebih terbatas | Dapat dioptimalkan |
+| Kompleksitas Implementasi | Perlu diperiksa | Relatif sederhana | Memerlukan validasi |
+| Kebutuhan Koordinasi | Sedang | Rendah | Tinggi |
 
-Saya mengusulkan proses diskusi kelompok sebagai berikut:
+Berdasarkan diskusi saya dan Rendy, Option 1 merupakan pilihan yang diterima oleh kami berdua.
 
-1. Story writer menjelaskan konsep ending dan alasan di baliknya.
-2. Anggota teknis menjelaskan batas implementasi.
-3. Koordinator memastikan scope dan pembagian tugas.
-4. Setiap pihak menyampaikan kepentingan serta keberatan.
-5. Kelompok membandingkan pilihan berdasarkan konsekuensi cerita, pengalaman pemain, dan kelayakan implementasi.
-6. Hasil keputusan dicatat bersama, termasuk pihak yang belum setuju.
+Namun, validasi terhadap anggota teknis dan koordinator tetap diperlukan sebelum keputusan tersebut dianggap sebagai keputusan seluruh kelompok.
 
-Proses ini bertujuan agar keputusan tidak hanya berdasarkan pendapat dua orang yang mengembangkan cerita.
+## 8. Conflict Management dan Communication Climate
 
-## 8. Dissent dan Safeguards
+Dalam proses negosiasi, saya mempertimbangkan perbedaan antara supportive climate dan defensive climate.
 
-Dissent yang mungkin muncul dan perlu ditanyakan:
+| Defensive Communication | Supportive Communication |
+|---|---|
+| Menolak pendapat tanpa memahami alasan. | Meminta penjelasan mengenai alasan di balik pendapat. |
+| Menganggap kritik sebagai serangan pribadi. | Memusatkan pembahasan pada rancangan cerita. |
+| Memaksakan posisi sendiri. | Membandingkan beberapa alternatif. |
+| Menganggap diam sebagai persetujuan. | Memberikan kesempatan setiap pihak menyampaikan pendapat. |
+| Menyalahkan anggota lain ketika ide tidak diterima. | Membahas masalah dan mencari perbaikan bersama. |
 
-- Anggota teknis mungkin menilai kondisi cabang terlalu rumit.
-- Koordinator mungkin meminta konsep dipersempit agar pekerjaan lebih mudah dikelola.
-- Story writer mungkin memiliki pertimbangan berbeda mengenai konsistensi cerita.
+### Strategi Komunikasi Asertif
 
-Hal tersebut belum merupakan dissent aktual karena belum terdapat masukan langsung dari pihak-pihak tersebut.
+Saya menggunakan tiga pendekatan:
 
-Safeguards yang perlu diterapkan:
+**1. Menyampaikan Posisi dengan Jelas**
+
+Saya menjelaskan alasan mengapa konsekuensi cerita perlu dipertahankan tanpa merendahkan usulan Rendy.
+
+**2. Mengakui Perspektif Lain**
+
+Saya mempertimbangkan bahwa keselamatan karakter pada good ending dapat memberikan dampak lebih jelas terhadap pilihan pemain.
+
+**3. Mengajukan Alternatif**
+
+Saya tidak hanya mempertahankan pendapat awal, tetapi mempertimbangkan alternatif yang tetap menjaga konsekuensi cerita.
+
+Pendekatan tersebut membantu menciptakan komunikasi yang lebih terbuka dan mengurangi kemungkinan konflik berubah menjadi persoalan personal.
+
+## 9. Multiparty Negotiation Plan
+
+Karena proyek melibatkan lebih dari dua orang, saya merancang proses negosiasi multipihak sebagai berikut.
+
+| Tahap | Aktivitas | Tujuan |
+|---|---|---|
+| Preparation | Menyiapkan konsep good ending dan bad ending. | Memastikan dasar diskusi jelas. |
+| Stakeholder Input | Meminta masukan dari story writer, anggota teknis, dan koordinator. | Memahami kepentingan seluruh pihak. |
+| Clarification | Memastikan setiap pihak memahami konsekuensi opsi. | Mengurangi kesalahpahaman. |
+| Option Evaluation | Membandingkan kualitas cerita dan kelayakan implementasi. | Menemukan alternatif yang realistis. |
+| Decision | Menentukan konsep yang disetujui pihak berwenang. | Menghasilkan keputusan yang jelas. |
+| Documentation | Mencatat keputusan, tanggung jawab, dan keberatan. | Menghindari perbedaan interpretasi. |
+
+### Decision Rule
+
+Saya mengusulkan bahwa keputusan kelompok tidak boleh didasarkan hanya pada jumlah orang yang setuju.
+
+Keputusan juga perlu mempertimbangkan:
+
+1. Apakah alasan keputusan dapat dijelaskan?
+2. Apakah keputusan sesuai dengan tujuan proyek?
+3. Apakah keputusan memungkinkan untuk diimplementasikan?
+4. Apakah pihak yang bertanggung jawab memahami konsekuensinya?
+5. Apakah keberatan yang belum terselesaikan sudah dicatat?
+
+## 10. Dissent dan Safeguards
+
+Dalam negosiasi multipihak, perbedaan pendapat tetap mungkin muncul meskipun sebagian besar anggota sudah menyetujui suatu keputusan.
+
+Kemungkinan keberatan yang perlu diperiksa:
+
+| Stakeholder | Potensi Concern | Respons yang Direncanakan |
+|---|---|---|
+| Anggota Teknis | Kompleksitas cabang cerita. | Memeriksa kondisi dan kebutuhan implementasi. |
+| Koordinator | Scope pekerjaan dan waktu pengerjaan. | Menyesuaikan kompleksitas dengan prioritas proyek. |
+| Story Writer | Konsistensi karakter dan narasi. | Memastikan setiap ending memiliki alasan yang kuat. |
+
+Hal-hal tersebut merupakan kemungkinan concern, bukan keberatan aktual yang sudah disampaikan anggota.
+
+### Safeguards
+
+Untuk menjaga iklim komunikasi kelompok, saya menerapkan prinsip berikut:
 
 - Memberikan kesempatan berbicara kepada setiap anggota.
 - Mengkritik rancangan, bukan pribadi yang mengusulkannya.
+- Meminta klarifikasi sebelum menolak pendapat.
 - Mencatat keberatan dan pertanyaan yang belum terjawab.
 - Tidak menganggap diam sebagai persetujuan.
 - Memastikan keputusan akhir diketahui oleh pihak yang terlibat.
 
-## 9. Penggunaan AI
+## 11. Agreement dan Action Plan
 
-AI digunakan untuk membantu memetakan stakeholder, membandingkan opsi, dan menyusun pertanyaan negosiasi.
+Berdasarkan diskusi Week 3, terdapat kompromi antara saya dan Rendy mengenai konsep ending.
 
-AI dapat membantu mengidentifikasi kemungkinan trade-off, tetapi tidak dapat mewakili pendapat anggota kelompok yang belum diwawancarai.
+Namun, kesepakatan tersebut tidak boleh langsung dianggap sebagai persetujuan seluruh kelompok.
 
-Keputusan mengenai ending tetap harus berasal dari diskusi dan persetujuan pihak yang berwenang dalam proyek.
+### Agreement yang Terdokumentasi
 
-## 10. Feedback dan Tindak Lanjut
+| Komponen | Kondisi |
+|---|---|
+| Pihak | Saya dan Rendy sebagai story writer. |
+| Keputusan | Satu karakter dapat selamat pada good ending jika pilihan pemain sebelumnya mendukungnya. |
+| Bad Ending | Hanya MC yang selamat. |
+| Dasar Keputusan | Menjaga konsekuensi pilihan pemain dan perbedaan hasil ending. |
+| Batas | Validasi dari anggota teknis dan koordinator belum terdokumentasi. |
 
-**Feedback yang tercatat:** Rendy menjelaskan bahwa satu karakter dapat selamat pada good ending karena pilihan pemain sebelumnya. Penjelasan tersebut mengubah pemahaman saya terhadap usulannya.
+### Proposed Next Action
 
-**Adaptation:** Saya menerima alternatif tersebut karena keselamatan karakter memiliki dasar dalam pilihan pemain dan tidak menghilangkan konsekuensi cerita.
+1. Menjelaskan konsep ending kepada anggota kelompok.
+2. Meminta masukan mengenai kelayakan implementasi.
+3. Memastikan kondisi yang membuat karakter dapat selamat.
+4. Memeriksa konsistensi antara pilihan pemain dan hasil cerita.
+5. Mencatat keputusan akhir serta pembagian tanggung jawab.
 
-**Next practice:** Dalam diskusi multipihak berikutnya, saya akan merangkum kepentingan setiap orang dan meminta koreksi sebelum menyatakan bahwa kelompok telah mencapai kesepakatan.
+Langkah tersebut merupakan rencana tindak lanjut, bukan klaim bahwa seluruh tahapan telah dilaksanakan.
 
-## 11. Self-Assessment
+## 12. Response Simulation dan Adaptation
 
-| Dimensi | Skor | Evidence |
+Bagian berikut merupakan simulasi untuk menguji kemampuan saya menghadapi kemungkinan respons stakeholder lain. Dialog bukan kutipan aktual anggota kelompok.
+
+### Skenario 1: Anggota Teknis Menilai Implementasi Terlalu Rumit
+
+**Simulasi respons:**
+
+> "Kalau ada banyak kondisi pilihan, implementasinya bisa lebih rumit."
+
+**Analisis:**
+
+Concern tersebut berhubungan dengan kelayakan teknis dan beban implementasi.
+
+**Adaptasi:**
+
+Saya akan mempertimbangkan penyederhanaan kondisi yang menentukan keselamatan karakter tanpa menghilangkan konsekuensi utama cerita.
+
+### Skenario 2: Koordinator Meminta Scope Dipersempit
+
+**Simulasi respons:**
+
+> "Kita perlu menjaga scope supaya proyek bisa selesai tepat waktu."
+
+**Analisis:**
+
+Koordinator mempertimbangkan keterbatasan waktu dan pembagian pekerjaan.
+
+**Adaptasi:**
+
+Saya akan memprioritaskan cabang cerita yang memberikan dampak paling besar terhadap pengalaman pemain dan menunda detail tambahan yang tidak terlalu penting.
+
+### Skenario 3: Story Writer Tidak Menyetujui Kompromi
+
+**Simulasi respons:**
+
+> "Menurut gue, karakter lain tetap harus mati supaya konsekuensinya kuat."
+
+**Analisis:**
+
+Perbedaan kepentingan naratif masih belum terselesaikan.
+
+**Adaptasi:**
+
+Saya akan meminta alasan lebih lanjut dan membandingkan kedua opsi berdasarkan konsistensi karakter, dampak pilihan pemain, dan kualitas ending.
+
+Saya tidak akan menganggap perbedaan pendapat sebagai penolakan terhadap pribadi saya.
+
+### Response Matrix
+
+| Respons | Fokus Masalah | Strategi Adaptasi |
+|---|---|---|
+| Concern teknis | Kompleksitas implementasi | Menyederhanakan kondisi pilihan. |
+| Concern koordinasi | Scope dan waktu | Menentukan prioritas pekerjaan. |
+| Perbedaan naratif | Konsistensi cerita | Membandingkan alternatif berdasarkan tujuan bersama. |
+
+## 13. Evidence dan Evidence Limitation
+
+Evidence yang tersedia:
+
+- Diskusi saya dengan Rendy pada Week 3 mengenai good ending dan bad ending.
+- Perbedaan posisi awal dan alasan masing-masing pihak.
+- Penjelasan Rendy mengenai keselamatan karakter berdasarkan pilihan pemain.
+- Kompromi antara saya dan Rendy.
+
+Batas evidence:
+
+- Diskusi yang terdokumentasi hanya melibatkan saya dan Rendy.
+- Pendapat anggota teknis belum terdokumentasi.
+- Pendapat koordinator belum terdokumentasi.
+- Belum terdapat bukti rapat multipihak yang menghasilkan keputusan seluruh kelompok.
+- Respons stakeholder lain pada bagian simulasi bukan pernyataan aktual mereka.
+
+Saya membedakan hasil negosiasi dua pihak dengan rencana negosiasi multipihak agar cakupan kesepakatan tidak dilebih-lebihkan.
+
+## 14. Penggunaan AI
+
+AI digunakan untuk membantu:
+
+- Memetakan stakeholder.
+- Membedakan position dan interest.
+- Mengidentifikasi kemungkinan sumber konflik.
+- Membandingkan opsi dan trade-off.
+- Menyusun pertanyaan klarifikasi.
+- Mengembangkan strategi pengelolaan dissent.
+- Menyusun alternatif respons dalam negosiasi.
+
+AI tidak digunakan untuk mengarang pendapat stakeholder yang belum diwawancarai atau mengklaim adanya kesepakatan kelompok yang belum terjadi.
+
+Keputusan tetap harus didasarkan pada komunikasi dan persetujuan pihak yang berwenang.
+
+## 15. Reflection dan Lesson Learned
+
+Saya belajar bahwa negosiasi multipihak jauh lebih kompleks dibandingkan diskusi antara dua orang.
+
+Dalam diskusi dengan Rendy, perbedaan pendapat dapat diselesaikan dengan memahami alasan di balik posisi masing-masing. Namun, keputusan tersebut belum tentu mewakili seluruh kelompok karena anggota teknis dan koordinator memiliki tanggung jawab yang berbeda.
+
+Saya juga memahami bahwa kesepakatan yang baik tidak selalu berarti semua pihak mendapatkan seluruh keinginannya. Kesepakatan yang baik perlu mempertimbangkan kepentingan bersama, keterbatasan, dan konsekuensi dari setiap pilihan.
+
+Selain itu, saya menyadari pentingnya menjaga supportive communication climate. Anggota kelompok harus merasa aman untuk menyampaikan ketidaksetujuan tanpa khawatir dianggap menghambat pekerjaan.
+
+### Next Practice
+
+Dalam negosiasi kelompok berikutnya, saya akan:
+
+1. Mengidentifikasi seluruh stakeholder sebelum mengambil keputusan.
+2. Memahami kepentingan di balik setiap posisi.
+3. Memberikan kesempatan kepada setiap pihak untuk menyampaikan pendapat.
+4. Menggunakan klarifikasi dan paraphrasing sebelum memberikan tanggapan.
+5. Membandingkan alternatif berdasarkan kriteria yang disepakati.
+6. Mencatat dissent dan alasan keputusan.
+7. Memastikan kesepakatan diketahui oleh seluruh pihak yang berkepentingan.
+
+## 16. Self-Assessment
+
+| Dimensi | Target Skor | Alasan |
 |---|---:|---|
-| Person & Character | 3 | Dua story writer dan kepentingannya dapat diidentifikasi; stakeholder lain belum divalidasi. |
-| Objective & State | 3 | Perbedaan posisi awal dan kepentingan kedua story writer dijelaskan. |
-| Repertoire, Language & AI | 3 | Terdapat clarification, paraphrase, serta penggunaan AI sebagai alat bantu. |
-| Response & Adaptation | 3 | Penjelasan Rendy mengubah pemahaman dan posisi saya. |
-| Agreement, Action & Relationship | 3 | Terdapat kompromi dua pihak, tetapi belum ada kesepakatan multipihak. |
+| Person & Character | 4 | Memetakan stakeholder, perbedaan peran, kepentingan, dan kewenangan. |
+| Objective & State | 4 | Mengidentifikasi sumber konflik, kepentingan bersama, dan kondisi keputusan. |
+| Repertoire, Language & AI | 4 | Menggunakan clarification, active listening, komunikasi asertif, dan AI secara proporsional. |
+| Response & Adaptation | 4 | Mengembangkan alternatif adaptasi terhadap concern teknis, koordinasi, dan naratif. |
+| Agreement, Action & Relationship | 3 | Mendokumentasikan kompromi dua pihak dan merancang tindak lanjut multipihak, tetapi belum memiliki evidence kesepakatan seluruh kelompok. |
 
-**Total: 15/20**
+**Target skor: 19/20**
 
 ::: {.assessor-only}
 ### Assessment Dosen

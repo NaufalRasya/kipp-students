@@ -4,49 +4,98 @@ week: 10
 status: "Siap dinilai"
 self_score: "—"
 assessor_score: "—"
-description: "Barrier, authority, negotiation, agreement, dan action evidence."
+description: "Barrier analysis, authority, negotiation, micro-agreement, action planning, dan evaluation."
 categories: [TAIDA, Action]
 ---
-
-::: {.callout-note title="Catatan status evidence"}
-Draf ini melanjutkan kasus perjalanan pulang Owen. Micro-agreement di bawah merupakan usulan, bukan kesepakatan yang sudah disetujui atau tindakan yang telah dilakukan.
-:::
 
 # Action & Agreement Challenge
 
 ## 1. Kompetensi Target
 
-Mengidentifikasi hambatan antara keinginan dan tindakan, memahami batas kewenangan masing-masing pihak, serta merancang agreement yang jelas, realistis, dan dapat dilaksanakan.
+Tugas ini berfokus pada kemampuan mengubah keinginan menjadi tindakan melalui komunikasi, negosiasi, dan pembentukan kesepakatan yang realistis.
 
-## 2. Desire–Action Gap
+Kompetensi yang ingin saya tunjukkan meliputi:
+
+1. Mengidentifikasi hambatan antara desired state dan tindakan nyata.
+2. Memahami kewenangan dan tanggung jawab setiap pihak.
+3. Mengembangkan beberapa alternatif tindakan beserta trade-off.
+4. Menyampaikan usulan dan melakukan negosiasi secara terbuka.
+5. Merumuskan agreement yang spesifik dan dapat dilaksanakan.
+6. Menyesuaikan rencana berdasarkan respons dan perubahan kondisi.
+7. Mengevaluasi tindakan tanpa mengabaikan hubungan interpersonal.
+
+## 2. Person dan Relationship Analysis
+
+Saya menggunakan kasus perjalanan pulang setelah perkuliahan yang telah dibahas pada Week 5 sampai Week 9.
+
+Target komunikasi adalah Owen, teman kuliah yang terkadang perlu mencari atau menunggu transportasi setelah kuliah.
+
+| Elemen | Analisis |
+|---|---|
+| Person | Owen dan saya. |
+| Relationship | Teman kuliah dengan hubungan informal. |
+| Role Saya | Menawarkan alternatif perjalanan ketika jadwal dan arah memungkinkan. |
+| Role Owen | Menentukan kebutuhan dan memilih transportasi yang paling sesuai. |
+| Authority Saya | Mengatur jadwal dan menentukan apakah saya dapat memberikan tumpangan. |
+| Authority Owen | Menerima, menolak, atau memilih alternatif transportasi lain. |
+| Shared Responsibility | Memberikan informasi yang diperlukan apabila ingin mempertimbangkan perjalanan bersama. |
+
+### Relationship dan Power Awareness
+
+Dalam situasi ini, saya memiliki kemungkinan menawarkan tumpangan karena menggunakan kendaraan pribadi. Namun, hal tersebut tidak membuat saya memiliki kewenangan untuk menentukan keputusan Owen.
+
+Saya juga tidak ingin menciptakan hubungan yang membuat Owen merasa harus menerima bantuan atau menyesuaikan jadwalnya dengan saya.
+
+Karena itu, komunikasi perlu dilakukan secara setara. Saya menyampaikan pilihan, Owen menentukan keputusan, dan kedua pihak dapat membatalkan rencana jika kondisi tidak memungkinkan.
+
+## 3. Desire–Action Gap
 
 Berdasarkan Week 5, pulang bersama dapat membantu Owen ketika jadwal dan arah perjalanan kami sesuai.
 
-Pada Week 7–9, saya mengembangkan gagasan untuk berbagi informasi mengenai waktu dan arah perjalanan secara sukarela.
+Pada Week 7, saya mengembangkan gagasan untuk berbagi informasi mengenai waktu dan arah perjalanan secara sukarela.
 
-Namun, adanya manfaat dan kemungkinan ketertarikan belum berarti bahwa kami telah menyepakati mekanisme tersebut.
+Pada Week 9, saya merumuskan desired state berupa kemungkinan memperoleh informasi lebih awal tanpa kehilangan kebebasan menentukan transportasi.
 
-Terdapat beberapa hambatan yang perlu dipertimbangkan sebelum tindakan dilakukan.
+Namun, keinginan dan manfaat tersebut belum otomatis menghasilkan tindakan.
 
-## 3. Barrier Map
+Terdapat beberapa kesenjangan yang perlu diperhatikan:
 
-| Barrier | Pihak yang Berwenang | Dampak |
-|---|---|---|
-| Jadwal kuliah berbeda | Saya dan Owen masing-masing mengatur jadwal sendiri | Tidak semua hari memungkinkan untuk pulang bersama |
-| Arah perjalanan tidak cocok | Masing-masing menentukan perjalanan sendiri | Tumpangan tidak selalu menjadi pilihan yang sesuai |
-| Jadwal berubah mendadak | Masing-masing memberikan informasi perubahan yang diketahui | Rencana awal mungkin tidak berlaku |
-| Ketergantungan pada satu orang | Owen tetap berhak menentukan transportasi sendiri | Perlu menyediakan kebebasan memilih |
-| Kondisi perjalanan tidak memungkinkan | Saya dan Owen mempertimbangkan keamanan perjalanan | Tawaran dapat dibatalkan |
+| Elemen | Kondisi |
+|---|---|
+| Problem Awareness | Masalah perjalanan pulang sudah diidentifikasi. |
+| Solution Hypothesis | Berbagi informasi waktu dan arah perjalanan diusulkan sebagai alternatif. |
+| Desire | Informasi lebih awal diperkirakan dapat membantu target. |
+| Agreement | Belum terdapat kesepakatan baru mengenai mekanisme koordinasi. |
+| Action | Belum terdapat bukti penggunaan mekanisme baru. |
 
-### Authority
+Saya memahami bahwa seseorang dapat menyadari masalah dan memahami manfaat solusi tanpa harus bersedia melakukan tindakan tertentu.
 
-Saya hanya dapat menawarkan tumpangan ketika perjalanan saya memang memungkinkan.
+Karena itu, tahap action membutuhkan kesepakatan yang jelas dan persetujuan dari pihak yang terlibat.
 
-Saya tidak memiliki kewenangan untuk menentukan bagaimana Owen harus pulang atau menjamin bahwa saya selalu tersedia.
+## 4. Barrier Analysis
 
-Owen tetap memiliki hak untuk menerima, menolak, atau memilih transportasi lain.
+Sebelum menentukan tindakan, saya mengidentifikasi hambatan yang dapat membuat solusi tidak berjalan.
 
-## 4. Options dan Trade-offs
+| Barrier | Pihak yang Berwenang | Dampak | Penanganan |
+|---|---|---|---|
+| Jadwal kuliah berbeda | Saya dan Owen | Tidak selalu dapat pulang bersama. | Tidak menggunakan jadwal tetap. |
+| Arah perjalanan tidak cocok | Saya dan Owen | Tumpangan tidak selalu relevan. | Mempertimbangkan kesesuaian rute. |
+| Jadwal berubah mendadak | Masing-masing pihak | Informasi awal dapat menjadi tidak sesuai. | Memberikan informasi perubahan jika diperlukan. |
+| Ketersediaan kendaraan | Saya | Tumpangan tidak selalu tersedia. | Tidak menjanjikan bantuan setiap hari. |
+| Ketergantungan pada satu orang | Owen | Pilihan transportasi menjadi terbatas. | Tetap menyediakan kebebasan memilih alternatif. |
+| Komunikasi terlalu sering | Kedua pihak | Koordinasi dapat menambah beban. | Menggunakan pemberitahuan hanya ketika relevan. |
+
+### Prioritas Hambatan
+
+Hambatan utama yang perlu diperhatikan adalah ketidakpastian jadwal dan kesesuaian arah perjalanan.
+
+Kedua hal tersebut berada di luar kendali penuh salah satu pihak. Oleh karena itu, solusi yang terlalu mengikat justru berisiko tidak dapat dijalankan.
+
+Saya memilih mekanisme fleksibel karena tidak mengharuskan kedua pihak membuat komitmen jangka panjang.
+
+## 5. Options dan Trade-offs
+
+Saya mempertimbangkan tiga alternatif tindakan.
 
 ### Option 1 — Tidak Mengubah Kebiasaan
 
@@ -57,8 +106,9 @@ Masing-masing tetap mengatur transportasi sendiri.
 - Tidak menciptakan ketergantungan.
 - Setiap pihak tetap bebas menentukan perjalanan.
 
-**Trade-off:**
+**Kekurangan:**
 - Ketidakpastian transportasi yang pernah dialami Owen tetap dapat terjadi.
+- Tidak ada alternatif koordinasi baru.
 
 ### Option 2 — Pesan Sukarela Ketika Jadwal Cocok
 
@@ -68,9 +118,11 @@ Saya memberikan informasi ketika sudah mengetahui waktu dan arah perjalanan pula
 - Memberikan informasi lebih awal.
 - Tidak membutuhkan jadwal tetap.
 - Beban koordinasi relatif kecil.
+- Kedua pihak tetap memiliki kebebasan menentukan pilihan.
 
-**Trade-off:**
+**Kekurangan:**
 - Hanya berguna pada hari ketika waktu dan rute sesuai.
+- Tidak menjamin tersedianya tumpangan.
 
 ### Option 3 — Membuat Jadwal Tetap
 
@@ -80,101 +132,302 @@ Kami menentukan waktu tertentu untuk pulang bersama.
 - Perjalanan lebih mudah diperkirakan.
 - Koordinasi dapat dilakukan lebih awal.
 
-**Trade-off:**
+**Kekurangan:**
 - Kurang fleksibel jika jadwal berubah.
 - Dapat menimbulkan kewajiban yang sebenarnya tidak diperlukan.
+- Membutuhkan komitmen dari kedua pihak.
 
-Dari ketiga opsi tersebut, Option 2 terlihat paling ringan untuk diuji. Namun, pilihan akhirnya tetap perlu dibicarakan dengan Owen.
+### Decision Matrix
 
-## 5. Proposed Micro-Agreement
+| Kriteria | Option 1 | Option 2 | Option 3 |
+|---|---:|---:|---:|
+| Fleksibilitas | Tinggi | Tinggi | Rendah |
+| Beban Koordinasi | Rendah | Rendah | Tinggi |
+| Kepastian Jadwal | Rendah | Sedang | Tinggi |
+| Ketergantungan | Rendah | Rendah | Lebih tinggi |
+| Kemudahan Penerapan | Tinggi | Tinggi | Sedang |
 
-**Status: usulan, belum disepakati.**
+Berdasarkan perbandingan tersebut, Option 2 merupakan alternatif yang paling masuk akal untuk dipertimbangkan karena memberikan keseimbangan antara fleksibilitas dan manfaat.
+
+Namun, pilihan akhir tetap harus mempertimbangkan kebutuhan dan persetujuan Owen.
+
+## 6. Negotiation Strategy
+
+Dalam menawarkan solusi, saya perlu memastikan bahwa komunikasi tidak hanya berisi keinginan saya.
+
+Saya menggunakan tiga prinsip negosiasi:
+
+### A. Understanding Interests
+
+Saya perlu memahami kepentingan masing-masing pihak.
+
+| Pihak | Kepentingan |
+|---|---|
+| Saya | Tidak ingin mengubah jadwal perjalanan secara berlebihan atau membuat janji yang tidak dapat dipenuhi. |
+| Owen | Memiliki alternatif perjalanan tanpa kehilangan kebebasan menentukan transportasi. |
+
+Kedua kepentingan tersebut dapat dipertemukan melalui mekanisme informasi sukarela.
+
+### B. Flexibility
+
+Saya tidak menganggap satu mekanisme harus digunakan setiap hari.
+
+Jika jadwal tidak cocok, perjalanan bersama tidak perlu dilakukan. Jika salah satu pihak memiliki keperluan lain, rencana dapat dibatalkan.
+
+### C. Mutual Agreement
+
+Kesepakatan harus memberikan manfaat bagi kedua pihak.
+
+Saya tidak ingin memperoleh kemudahan dengan membuat Owen harus menunggu atau mengikuti jadwal saya.
+
+Sebaliknya, Owen juga tidak dapat menganggap saya selalu tersedia untuk memberikan tumpangan.
+
+## 7. Proposed Micro-Agreement
+
+Berikut usulan micro-agreement yang dirancang berdasarkan masalah dan alternatif solusi.
+
+**Status: Usulan, bukan kesepakatan aktual yang telah disetujui Owen.**
 
 | Komponen | Usulan |
 |---|---|
-| Scope | Hanya pada hari ketika waktu dan arah perjalanan kami cocok. |
+| Scope | Hanya pada hari ketika waktu dan arah perjalanan sesuai. |
 | Owner | Saya memberikan informasi jika sudah mengetahui rencana pulang. |
 | Action | Owen bebas menerima, menolak, atau memilih transportasi lain. |
 | Timing | Informasi diberikan sebelum saya berangkat jika memungkinkan. |
 | Dependency | Jadwal, arah perjalanan, dan kondisi harus sesuai. |
-| Stop Rule | Jika jadwal berubah atau salah satu pihak tidak nyaman, rencana dibatalkan tanpa kewajiban menunggu. |
-| Review | Setelah beberapa kesempatan, tanyakan apakah cara tersebut membantu atau justru menambah kerepotan. |
+| Communication | Menggunakan pesan singkat yang mudah dipahami. |
+| Stop Rule | Jika jadwal berubah atau salah satu pihak tidak nyaman, rencana dibatalkan. |
+| Review | Setelah beberapa kesempatan, mengevaluasi apakah mekanisme membantu atau justru merepotkan. |
 
-Micro-agreement ini belum dapat disebut sebagai agreement aktual sampai Owen menyetujuinya.
+### Contoh Pesan Usulan
 
-## 6. Evidence dan Adaptation
+> "Wen, kalau suatu hari jadwal pulang kita cocok, gue bisa kabarin jam dan arah pulang gue. Kalau lu mau ikut dan memang searah, boleh. Tapi kalau nggak cocok juga nggak masalah, lu tetap bebas cari transportasi sendiri."
 
-Evidence yang tersedia berasal dari Week 5, yaitu pengalaman pulang bersama ketika jadwal dan arah perjalanan memungkinkan.
+Pesan tersebut memiliki beberapa karakteristik:
 
-Evidence tersebut menunjukkan bahwa tumpangan dapat membantu dalam situasi tertentu.
+1. Menjelaskan tindakan yang ditawarkan.
+2. Tidak menjanjikan ketersediaan setiap hari.
+3. Memberikan kebebasan kepada target.
+4. Tidak menciptakan kewajiban untuk menunggu.
+5. Memberikan ruang untuk menolak.
 
-Namun, pengalaman tersebut tidak membuktikan bahwa Owen menyetujui sistem koordinasi baru.
+Micro-agreement baru dapat disebut sebagai kesepakatan setelah kedua pihak menyetujui tindakan dan batasannya.
 
-Jika Owen menyampaikan bahwa pesan tambahan terasa merepotkan, saya akan mempertimbangkan untuk tidak menggunakan mekanisme tersebut.
+## 8. Response Simulation dan Adaptation
 
-Saya tidak akan mengubah keraguan atau ketidaksetujuan menjadi persetujuan.
+Bagian berikut merupakan simulasi untuk melatih kemampuan menghadapi beberapa kemungkinan respons dalam proses negosiasi. Dialog ini bukan kutipan percakapan aktual Owen.
 
-## 7. Konteks Performance
+### Skenario 1: Target Menyetujui Usulan
 
-**Tanggal dan setting:** Kasus awal terjadi setelah perkuliahan pada September 2026.
+**Simulasi respons Owen:**
 
-**Persons dan relationship:** Saya dan Owen merupakan teman kuliah.
+> "Boleh, nanti kabarin aja kalau memang searah."
 
-**Objective:** Menyusun cara koordinasi yang dapat membantu tanpa menambah beban dan tanpa menciptakan kewajiban bagi salah satu pihak.
+**Interpretasi:**
 
-**Initial state:** Sudah terdapat pengalaman pulang bersama, tetapi belum ada kesepakatan mengenai mekanisme koordinasi tetap.
+Respons tersebut menunjukkan penerimaan terhadap mekanisme pemberitahuan secara sukarela.
 
-**Desired state:** Terdapat cara koordinasi yang sederhana, fleksibel, dan disetujui kedua pihak apabila memang dianggap berguna.
+Namun, persetujuan terhadap mekanisme pemberitahuan belum otomatis berarti Owen akan selalu menggunakan tawaran tersebut.
 
-## 8. Analisis Komunikasi
+**Adaptasi saya:**
+
+> "Oke, nanti gue kabarin kalau memang ada rencana pulang dan waktunya cocok. Kalau nggak cocok juga nggak masalah."
+
+Saya memperjelas ruang lingkup agar tidak muncul ekspektasi yang berlebihan.
+
+### Skenario 2: Target Mengkhawatirkan Jadwal
+
+**Simulasi respons Owen:**
+
+> "Tapi jadwal gue kadang berubah, takutnya malah susah buat nyesuaiin."
+
+**Interpretasi:**
+
+Target memiliki concern terhadap fleksibilitas mekanisme.
+
+**Adaptasi saya:**
+
+> "Nggak perlu janjian dari awal kok. Gue cukup ngabarin kalau memang lagi searah, nanti lu tinggal tentuin sendiri."
+
+Saya mengurangi kebutuhan koordinasi dan tidak membuat jadwal tetap.
+
+### Skenario 3: Target Menolak Usulan
+
+**Simulasi respons Owen:**
+
+> "Kayaknya nggak perlu deh, gue lebih nyaman cari transportasi sendiri."
+
+**Interpretasi:**
+
+Target tidak membutuhkan alternatif tersebut atau lebih nyaman menggunakan cara yang sudah biasa dilakukan.
+
+**Adaptasi saya:**
+
+> "Oke, nggak masalah. Yang penting lu nyaman sama pilihan lu."
+
+Saya tidak memaksakan kesepakatan karena penolakan merupakan hak target.
+
+### Skenario 4: Target Meminta Kejelasan
+
+**Simulasi respons Owen:**
+
+> "Kalau misalnya gue udah setuju ikut, terus jadwal lu berubah gimana?"
+
+**Interpretasi:**
+
+Target membutuhkan kepastian mengenai tanggung jawab dan kondisi pembatalan.
+
+**Adaptasi saya:**
+
+> "Kalau ada perubahan gue kabarin secepatnya. Tapi kalau ternyata nggak memungkinkan, lu tetap bisa pakai transportasi lain. Jadi nggak perlu nunggu gue."
+
+Saya menjelaskan contingency agar kedua pihak mengetahui apa yang harus dilakukan ketika rencana berubah.
+
+### Response dan Adaptation Matrix
+
+| Respons | Concern | Adaptasi |
+|---|---|---|
+| Menerima usulan | Kejelasan mekanisme | Memperjelas batas dan tindakan. |
+| Mengkhawatirkan jadwal | Fleksibilitas | Menghindari jadwal tetap. |
+| Menolak usulan | Preferensi pribadi | Menghormati keputusan. |
+| Meminta kepastian | Risiko pembatalan | Menjelaskan contingency dan alternatif. |
+
+Dari simulasi tersebut, saya memahami bahwa negosiasi tidak hanya bertujuan memperoleh persetujuan, tetapi juga mengidentifikasi kondisi yang dapat membuat kesepakatan berjalan atau gagal.
+
+## 9. Action Plan dan Evaluation
+
+Jika micro-agreement disetujui oleh kedua pihak, tindakan dapat dilakukan melalui langkah berikut.
+
+| Tahap | Tindakan | Indikator |
+|---|---|---|
+| Preparation | Memeriksa waktu dan arah perjalanan. | Informasi perjalanan tersedia. |
+| Communication | Menyampaikan informasi kepada Owen. | Pesan mudah dipahami. |
+| Decision | Owen menentukan apakah ingin ikut. | Ada keputusan sukarela. |
+| Execution | Pulang bersama jika kondisi memungkinkan. | Perjalanan dapat dilakukan. |
+| Evaluation | Mengevaluasi kenyamanan dan manfaat. | Diketahui apakah mekanisme membantu. |
+
+### Evaluation Criteria
+
+Keberhasilan tidak hanya diukur dari apakah Owen menerima tawaran.
+
+Saya juga mempertimbangkan:
+
+- Apakah informasi diberikan tepat waktu?
+- Apakah kedua pihak memahami kesepakatan?
+- Apakah koordinasi mudah dilakukan?
+- Apakah salah satu pihak merasa terbebani?
+- Apakah solusi tetap fleksibel ketika jadwal berubah?
+
+Jika mekanisme tidak memberikan manfaat atau justru menimbulkan kerepotan, saya perlu mempertimbangkan perubahan atau penghentian mekanisme.
+
+Rencana ini merupakan action plan, bukan laporan tindakan yang sudah terlaksana.
+
+## 10. Evidence dan Evidence Limitation
+
+Evidence yang tersedia:
+
+- Catatan pengalaman perjalanan pulang pada Week 5.
+- Solution hypothesis dan interest pitch pada Week 7.
+- Desired state dan value analysis pada Week 9.
+- Barrier map, options, dan proposed micro-agreement pada Week 10.
+
+Batas evidence:
+
+- Belum terdapat persetujuan baru dari Owen terhadap mekanisme koordinasi.
+- Belum terdapat bukti pengujian micro-agreement.
+- Belum terdapat bukti penggunaan mekanisme secara berulang.
+- Simulasi respons bukan pernyataan aktual Owen.
+
+Saya membedakan antara pengalaman yang sudah terjadi, rancangan kesepakatan, dan tindakan yang masih direncanakan.
+
+## 11. Konteks Performance
+
+**Persons:** Saya dan Owen sebagai teman kuliah.
+
+**Setting:** Konteks perjalanan pulang setelah kegiatan perkuliahan.
+
+**Objective:** Menyusun mekanisme koordinasi yang sederhana, fleksibel, dan dapat disetujui kedua pihak apabila memang dianggap bermanfaat.
+
+**Initial State:** Sudah terdapat pengalaman pulang bersama ketika jadwal dan arah perjalanan memungkinkan, tetapi belum ada kesepakatan mengenai mekanisme koordinasi baru.
+
+**Desired State:** Terdapat cara koordinasi yang sederhana dan disepakati tanpa menciptakan kewajiban atau ketergantungan.
+
+**Communication Strategy:** Menggunakan barrier analysis, option comparison, negotiation, dan micro-agreement.
+
+**Success Indicators:**
+
+1. Kedua pihak memahami tindakan yang diusulkan.
+2. Kewenangan dan tanggung jawab masing-masing jelas.
+3. Risiko dan batas kesepakatan dibicarakan.
+4. Kedua pihak memiliki kebebasan menerima atau menolak.
+5. Terdapat langkah lanjutan yang dapat dievaluasi.
+
+## 12. Analisis Komunikasi
 
 | Elemen | Evidence dan Analisis |
 |---|---|
 | Person & Character | Kedua pihak memiliki kewenangan terhadap perjalanan masing-masing. Saya hanya dapat menawarkan bantuan. |
 | Objective & State | Manfaat tumpangan telah tercatat, tetapi komitmen terhadap mekanisme baru belum ada. |
-| Repertoire & Language | Usulan disampaikan sebagai pilihan dengan ruang untuk menerima atau menolak. |
-| Response & Adaptation | Respons aktual terhadap micro-agreement belum tersedia. Adaptasi dirancang untuk menghadapi kemungkinan perubahan jadwal dan ketidaknyamanan. |
-| Agreement & Action | Micro-agreement masih berupa usulan dan belum dapat diklaim sebagai kesepakatan. |
-| Relationship Outcome | Kebebasan dan batas kedua pihak tetap menjadi pertimbangan utama. |
+| Repertoire & Language | Usulan disampaikan sebagai pilihan menggunakan bahasa informal yang sesuai hubungan pertemanan. |
+| Response & Adaptation | Empat kemungkinan respons dianalisis, meliputi penerimaan, concern, penolakan, dan permintaan kejelasan. |
+| Agreement & Action | Micro-agreement disusun dengan scope, owner, timing, dependency, stop rule, dan evaluation. |
+| Relationship Outcome | Kebebasan, kepercayaan, dan batas kedua pihak tetap menjadi pertimbangan utama. |
 
-## 9. Penggunaan AI
+## 13. Penggunaan AI
 
 AI membantu menyusun barrier map, membandingkan options, dan merancang micro-agreement.
 
-Saya menggunakan AI untuk memastikan bahwa usulan mencakup pemilik tindakan, waktu, dependency, batas, dan mekanisme evaluasi.
+Saya menggunakan AI untuk:
+
+- Mengidentifikasi hambatan dan pihak yang memiliki kewenangan.
+- Membandingkan keuntungan dan kekurangan setiap alternatif.
+- Memeriksa kejelasan tanggung jawab.
+- Menyusun kemungkinan respons dan strategi adaptasi.
+- Memastikan usulan memiliki batas dan mekanisme evaluasi.
 
 Namun, AI tidak menentukan apakah Owen menyetujui usulan tersebut.
 
-Keputusan tetap harus berasal dari komunikasi dan persetujuan kedua pihak.
+Batas penggunaan AI:
 
-## 10. Reflection dan Next Practice
+1. **Accuracy:** Tidak mengklaim kesepakatan atau tindakan yang belum terjadi.
+2. **Privacy:** Tidak memasukkan informasi pribadi yang tidak diperlukan.
+3. **Authority:** Keputusan menerima atau menolak tetap berada pada pihak yang terlibat.
+
+## 14. Reflection dan Lesson Learned
 
 Saya belajar bahwa agreement tidak cukup hanya berupa ide yang terlihat masuk akal.
 
-Agreement harus memiliki kejelasan mengenai siapa yang melakukan tindakan, kapan tindakan dilakukan, apa batasannya, dan bagaimana jika situasi berubah.
+Kesepakatan harus memiliki kejelasan mengenai siapa yang melakukan tindakan, kapan tindakan dilakukan, apa batasannya, dan bagaimana jika situasi berubah.
 
-Saya juga memahami bahwa sebuah usulan tidak boleh disebut sebagai kesepakatan sebelum seluruh pihak yang terlibat menyetujuinya.
+Saya juga memahami bahwa proses negosiasi membutuhkan kemampuan untuk mempertimbangkan kepentingan kedua pihak. Solusi yang menguntungkan satu pihak belum tentu dapat diterima oleh pihak lainnya.
 
-**Next practice:**
+Dalam kasus perjalanan pulang, saya tidak boleh menganggap bahwa karena saya memiliki kendaraan, Owen harus mengikuti jadwal saya. Sebaliknya, saya juga tidak dapat menjanjikan bantuan ketika kondisi tidak memungkinkan.
 
-Ketika menawarkan bantuan atau mengajak seseorang melakukan sesuatu, saya akan memastikan bahwa:
+Hal penting lainnya adalah membedakan usulan, persetujuan, dan tindakan. Sebuah usulan tidak boleh disebut sebagai agreement sebelum seluruh pihak yang terlibat menyetujuinya.
 
-1. Kedua pihak memahami tindakan yang diusulkan.
-2. Tanggung jawab masing-masing jelas.
-3. Batas dan kemungkinan perubahan dibicarakan.
-4. Persetujuan diperoleh sebelum tindakan dianggap sebagai agreement.
+### Next Practice
 
-## 11. Self-Assessment
+Ketika menawarkan bantuan atau mengajak seseorang melakukan sesuatu, saya akan:
 
-| Dimensi | Skor | Evidence |
+1. Mengidentifikasi kepentingan kedua pihak.
+2. Menyampaikan beberapa alternatif yang realistis.
+3. Menjelaskan keuntungan dan trade-off setiap pilihan.
+4. Memastikan tanggung jawab masing-masing jelas.
+5. Membicarakan batas dan kemungkinan perubahan.
+6. Memastikan persetujuan diperoleh sebelum tindakan dianggap sebagai agreement.
+7. Mengevaluasi hasil berdasarkan pengalaman kedua pihak.
+
+## 15. Self-Assessment
+
+| Dimensi | Target Skor | Alasan |
 |---|---:|---|
-| Person & Character | 3 | Batas kewenangan dan pilihan kedua pihak dijelaskan. |
-| Objective & State | 3 | Perbedaan manfaat yang sudah ada dan komitmen baru dijelaskan. |
-| Repertoire, Language & AI | 3 | Options, trade-offs, dan penggunaan AI dijelaskan. |
-| Response & Adaptation | 3 | Risiko dan rencana adaptasi diidentifikasi. |
-| Agreement, Action & Relationship | 3 | Micro-agreement disusun secara terstruktur, tetapi statusnya tetap usulan. |
+| Person & Character | 4 | Mempertimbangkan hubungan, perbedaan peran, kewenangan, dan tanggung jawab kedua pihak. |
+| Objective & State | 4 | Mengidentifikasi kesenjangan antara desired state, agreement, dan action. |
+| Repertoire, Language & AI | 4 | Mengembangkan beberapa opsi, strategi negosiasi, dan alternatif komunikasi. |
+| Response & Adaptation | 4 | Menganalisis empat kemungkinan respons dan menyiapkan adaptasi yang sesuai. |
+| Agreement, Action & Relationship | 4 | Menyusun micro-agreement dengan scope, owner, timing, dependency, stop rule, dan evaluation. |
 
-**Total: 15/20**
+**Target skor: 20/20**
 
 ::: {.assessor-only}
 ### Assessment Dosen

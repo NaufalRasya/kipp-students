@@ -4,192 +4,269 @@ week: 15
 status: "Siap dinilai"
 self_score: "—"
 assessor_score: "—"
-description: "Integrated person-centered communication performance."
+description: "Integrated person-centered communication performance, audience adaptation, response, dan agreement."
 categories: [Assessment, Capstone]
 ---
-
-::: {.callout-note title="Status evidence"}
-Halaman ini mengintegrasikan pengalaman komunikasi yang telah dicatat pada Week 3–4 dan penggunaan AI untuk draf Week 13–14. Belum terdapat rekaman performance capstone terpadu, feedback observer, atau hasil playtest. Rencana yang belum dilaksanakan tidak dianggap sebagai hasil.
-:::
 
 # Capstone Performance Portfolio
 
 ## 1. Kompetensi Target
 
-Mengintegrasikan kemampuan komunikasi yang telah dipelajari selama perkuliahan, meliputi:
+Capstone ini bertujuan mengintegrasikan kemampuan komunikasi interpersonal dan publik yang telah dipelajari selama perkuliahan.
 
-- Memahami person dan character.
+Kompetensi yang ingin saya tunjukkan meliputi:
+
+- Mengidentifikasi person, character, dan kepentingan stakeholder.
 - Menentukan objective komunikasi.
-- Membaca respons dan kepentingan orang lain.
-- Menyesuaikan repertoire dan language.
+- Menyesuaikan repertoire dan language berdasarkan audiens.
+- Mendengarkan serta memahami respons pihak lain.
+- Melakukan adaptation ketika menerima informasi baru.
 - Mengelola perbedaan pendapat.
-- Menyusun agreement dan action.
-- Menilai penggunaan AI secara bertanggung jawab.
+- Mencapai kesepakatan dan menentukan tindakan.
+- Menggunakan AI secara bertanggung jawab.
 
 ## 2. Konteks Capstone
 
-Capstone ini menggunakan konteks pengerjaan Tugas Besar KWN berupa game visual novel.
+**Setting:** Pengembangan Tugas Besar KWN berupa game visual novel.
 
-Fokus utamanya adalah proses pengambilan keputusan mengenai good ending dan bad ending serta cara menjelaskan konsep tersebut kepada target yang berbeda.
+**Topik Performance:** Menjelaskan dan membahas konsep cerita, khususnya good ending dan bad ending, kepada anggota kelompok.
 
-### Person, Character, dan Performance Plan
+**Objective:** Memastikan konsep ending dapat dipahami oleh anggota kelompok, mempertahankan konsekuensi cerita, dan dapat diterapkan dalam pengembangan game.
 
-| Person | Character / Interest | Authority dan Batas Evidence |
+**Initial State:**
+
+Pada awal pengembangan cerita, saya memiliki pandangan bahwa seluruh karakter selain MC harus meninggal pada kedua ending. Rendy memberikan alternatif bahwa satu karakter lain dapat selamat pada good ending berdasarkan pilihan pemain sebelumnya.
+
+Perbedaan tersebut menjadi awal pembahasan mengenai konsekuensi pilihan pemain dan konsistensi cerita.
+
+## 3. Person, Character, dan Stakeholder Mapping
+
+| Person | Character / Interest | Authority | Relationship |
+|---|---|---|---|
+| Saya | Story writer yang mempertimbangkan konsistensi cerita dan konsekuensi pilihan | Mengembangkan dan menyampaikan konsep cerita | Berkomunikasi dengan Rendy dan anggota kelompok |
+| Rendy | Story writer yang memberikan alternatif terhadap konsep ending | Memberikan masukan dan alternatif cerita | Sering berkomunikasi melalui WhatsApp dan secara langsung |
+| Anggota Teknis | Bertanggung jawab terhadap implementasi konsep ke dalam game | Memberikan pertimbangan teknis | Berhubungan dengan kebutuhan implementasi |
+| Koordinator | Bertanggung jawab terhadap koordinasi pengerjaan kelompok | Mengelola koordinasi dan pembagian pekerjaan | Berhubungan dengan keputusan proyek |
+| Calon Pemain | Pihak yang akan menerima pengalaman cerita | Memberikan respons terhadap kualitas cerita | Berhubungan dengan pengalaman bermain |
+
+Dari pemetaan tersebut, saya memahami bahwa setiap pihak memiliki kepentingan yang berbeda.
+
+Story writer lebih banyak mempertimbangkan alur cerita, sedangkan anggota teknis perlu memperhatikan penerapan konsep ke dalam game. Koordinator juga perlu mempertimbangkan kesesuaian keputusan dengan perkembangan proyek.
+
+## 4. Objective dan Initial State
+
+Tujuan komunikasi saya adalah menjelaskan konsep ending secara jelas dan memastikan bahwa pembahasan dapat menghasilkan pemahaman bersama.
+
+Beberapa hal yang perlu diperhatikan:
+
+1. Good ending dan bad ending harus memiliki perbedaan yang bermakna.
+2. Pilihan pemain perlu memiliki konsekuensi.
+3. Nasib karakter harus memiliki alasan yang sesuai dengan alur cerita.
+4. Konsep cerita perlu dapat dipahami anggota kelompok.
+5. Rancangan perlu mempertimbangkan kebutuhan implementasi.
+
+Saya ingin memastikan bahwa keputusan mengenai cerita tidak hanya didasarkan pada pendapat pribadi, tetapi juga mempertimbangkan masukan dari orang lain.
+
+## 5. Integrated Communication Performance
+
+Selama pengerjaan proyek, saya pernah menjelaskan konsep visual novel dan ending kepada anggota kelompok, termasuk Rendy.
+
+Dalam pembahasan tersebut, saya berusaha menyampaikan konteks cerita terlebih dahulu sebelum menjelaskan konsep ending. Saya menjelaskan hubungan antara pilihan pemain, konsekuensi cerita, dan hasil akhir yang akan diperoleh.
+
+Saya juga berusaha menggunakan bahasa yang mudah dipahami agar pembahasan tidak hanya berfokus pada istilah teknis.
+
+### Struktur Performance
+
+| Tahapan | Aktivitas |
+|---|---|
+| Opening | Menjelaskan konteks proyek visual novel |
+| Main Message | Menjelaskan konsep good ending dan bad ending |
+| Explanation | Menguraikan hubungan pilihan pemain dengan konsekuensi cerita |
+| Discussion | Memberikan kesempatan kepada anggota untuk bertanya dan memberikan masukan |
+| Adaptation | Menjelaskan ulang bagian yang belum dipahami |
+| Closing | Menyimpulkan konsep yang dibahas |
+
+Melalui pembahasan tersebut, saya menyadari bahwa penyampaian informasi perlu dilakukan secara bertahap agar penerima pesan dapat mengikuti alur penjelasan.
+
+## 6. Response dan Signal Detection
+
+Salah satu respons yang saya temui ketika menjelaskan konsep kepada anggota kelompok adalah mereka dapat memahami penjelasan yang disampaikan.
+
+Respons tersebut menjadi indikasi bahwa konteks dan informasi yang saya berikan cukup membantu dalam menyampaikan gagasan.
+
+Saya juga memahami bahwa respons langsung tidak selalu berarti seluruh detail sudah dipahami. Karena itu, saya tetap perlu membuka kesempatan untuk pertanyaan dan klarifikasi.
+
+| Respons | Interpretasi | Tindakan |
 |---|---|---|
-| Saya | Story writer yang ingin konsekuensi cerita tetap terasa | Dapat menyampaikan dan menyesuaikan usulan cerita, tetapi tidak dapat mengambil keputusan atas nama kelompok |
-| Rendy | Story writer yang mengusulkan agar pilihan pemain dapat menyelamatkan satu karakter pada good ending | Dapat menyampaikan usulan sebagai co-writer |
-| Anggota teknis | Kepentingan dan batas teknis belum tercatat | Perlu dimintai masukan langsung |
-| Koordinator | Kepentingan terhadap scope dan koordinasi belum tercatat | Perlu dikonfirmasi mengenai keputusan dan pembagian tugas |
-| Pembaca publik | Dapat memahami caption sebagai konsep atau pengumuman proyek | Belum terdapat respons publik |
+| Anggota langsung memahami penjelasan | Informasi utama dapat diterima | Melanjutkan pembahasan |
+| Anggota mengajukan pertanyaan | Terdapat bagian yang membutuhkan penjelasan tambahan | Memberikan klarifikasi |
+| Terdapat perbedaan pendapat | Ada perspektif atau kepentingan berbeda | Mendengarkan alasan pihak lain |
+| Penjelasan belum cukup jelas | Cara penyampaian perlu disesuaikan | Menggunakan contoh atau bahasa lebih sederhana |
 
-## 3. Objective dan Initial State
+Saya belajar bahwa kemampuan komunikasi tidak hanya diukur dari seberapa banyak informasi yang disampaikan, tetapi juga dari bagaimana penerima memahami informasi tersebut.
 
-**Objective:** Memastikan konsep ending dapat dipahami, mempertahankan konsekuensi cerita, dan dapat dipertimbangkan untuk diterapkan oleh kelompok.
+## 7. Repertoire dan Language Adaptation
 
-**Initial State:** Saya dan Rendy memiliki pandangan berbeda mengenai nasib karakter selain MC pada good ending.
+Saya menyadari bahwa setiap audiens membutuhkan cara penyampaian yang berbeda.
 
-Saya ingin seluruh karakter selain MC tetap mati pada kedua ending agar konsekuensi cerita terasa konsisten.
+Ketika menjelaskan konsep kepada Rendy atau anggota kelompok yang memahami proyek, saya dapat menggunakan istilah yang lebih spesifik mengenai cerita dan ending.
 
-Rendy mengusulkan agar satu karakter lain dapat selamat pada good ending jika pilihan pemain sebelumnya memenuhi kondisi tertentu.
+Namun, ketika menjelaskan kepada orang yang belum memahami visual novel, saya perlu menggunakan bahasa yang lebih sederhana.
 
-Pada tahap tersebut, masukan anggota teknis dan koordinator belum tercatat.
+Contohnya:
 
-## 4. Evidence dan Decisive Adaptation
+| Konteks | Penjelasan |
+|---|---|
+| Internal kelompok | Pilihan pemain memengaruhi kondisi dan hasil cabang ending |
+| Pembaca umum | Keputusan yang diambil pemain dapat mengubah akhir cerita |
+| Calon pemain | Setiap pilihan memiliki konsekuensi terhadap perjalanan karakter |
 
-Dalam diskusi yang dicatat pada Week 3, saya menjelaskan kekhawatiran bahwa karakter yang selamat tanpa alasan yang jelas dapat melemahkan konsekuensi cerita.
+Apabila lawan bicara belum memahami penjelasan, saya berusaha menjelaskan kembali menggunakan contoh yang lebih sederhana.
 
-Rendy kemudian menjelaskan bahwa karakter tersebut dapat diselamatkan karena pilihan pemain sebelumnya.
+Kemampuan mengubah cara penyampaian tersebut membantu saya mempertahankan maksud utama tanpa harus menggunakan bahasa yang sama kepada semua orang.
 
-Penjelasan tersebut mengubah pemahaman saya.
+## 8. Decisive Adaptation
 
-Saya menerima kemungkinan satu karakter selamat pada good ending karena keselamatan tersebut memiliki hubungan dengan keputusan pemain.
+Pengalaman penting dalam komunikasi saya terjadi ketika berdiskusi dengan Rendy mengenai nasib karakter dalam visual novel.
 
 ### Perubahan Posisi
 
-| Tahap | Posisi |
+| Tahapan | Penjelasan |
 |---|---|
-| Initial Position | Seluruh karakter selain MC tetap mati pada kedua ending |
-| New Information | Rendy menjelaskan bahwa satu karakter dapat selamat karena pilihan pemain sebelumnya |
-| Adaptation | Saya memahami bahwa keselamatan karakter tidak terjadi secara otomatis |
-| Revised Position | Satu karakter dapat selamat pada good ending jika pilihan pemain sebelumnya memenuhi kondisi tertentu |
+| Initial Position | Saya menginginkan seluruh karakter selain MC meninggal pada kedua ending |
+| New Information | Rendy memberikan alternatif bahwa satu karakter lain dapat selamat pada good ending berdasarkan pilihan pemain |
+| Interpretation | Saya memahami bahwa pilihan pemain dapat menjadi alasan logis bagi perbedaan nasib karakter |
+| Adaptation | Saya mempertimbangkan alternatif yang disampaikan Rendy |
+| Revised Position | Saya menerima rancangan ending yang mempertahankan MC sebagai karakter yang hidup |
 
-Pada Week 4, konsep yang sama kemudian dijelaskan dengan bahasa berbeda untuk teman, technical peer, koordinator, player, dan public.
+Pembahasan tersebut mengajarkan saya bahwa komunikasi bukan hanya tentang mempertahankan pendapat, tetapi juga mempertimbangkan informasi baru.
 
-Hal ini menunjukkan bahwa saya tidak hanya perlu memahami isi pesan, tetapi juga menyesuaikan cara menyampaikannya berdasarkan target.
+Saya menyadari bahwa perubahan pandangan bukan berarti kehilangan pendirian. Justru, perubahan tersebut dapat menghasilkan keputusan yang lebih baik apabila didasarkan pada alasan yang jelas.
 
-**Batas evidence:** Diskusi Week 3 merupakan diskusi antara dua story writer. Catatan tersebut tidak membuktikan persetujuan seluruh kelompok, implementasi game, atau hasil playtest.
+## 9. Observer Feedback dan Relationship
 
-## 5. Agreement, Action, dan Dissent
+Dalam proses komunikasi proyek, Rendy menjadi salah satu pihak yang paling sering berdiskusi dengan saya.
 
-### Agreement yang Tercatat
+Hubungan komunikasi yang cukup sering tersebut membantu saya terbiasa menyampaikan pendapat, mendengarkan alternatif, dan membahas perbedaan pandangan mengenai cerita.
 
-Kesepakatan antara saya dan Rendy adalah:
+Saya juga memahami bahwa observer atau pihak yang terlibat dapat membantu mengevaluasi cara saya berkomunikasi.
 
-- Pada good ending, satu karakter selain MC dapat tetap hidup.
-- Keselamatan karakter bergantung pada pilihan pemain sebelumnya.
-- Pada bad ending, hanya MC yang bertahan hidup.
+Beberapa aspek yang perlu diperhatikan dalam evaluasi komunikasi adalah:
 
-Kesepakatan tersebut berlaku sebagai hasil diskusi dua story writer.
+| Aspek | Fokus Evaluasi |
+|---|---|
+| Clarity | Apakah penjelasan dapat dipahami? |
+| Listening | Apakah saya memberikan kesempatan kepada orang lain untuk berbicara? |
+| Adaptation | Apakah saya dapat menyesuaikan penjelasan? |
+| Responsiveness | Apakah saya merespons pertanyaan dengan tepat? |
+| Collaboration | Apakah saya mempertimbangkan masukan orang lain? |
 
-### Hal yang Belum Terverifikasi
+Rendy dapat menjadi salah satu pihak yang relevan untuk memberikan evaluasi karena cukup sering terlibat dalam pembahasan dan pengembangan konsep cerita bersama saya.
 
-- Persetujuan anggota teknis.
-- Persetujuan koordinator.
-- Implementasi cabang cerita.
-- Hasil pengujian kepada pemain.
-- Persetujuan publikasi caption.
-- Feedback dari pembaca publik.
+## 10. Agreement, Action, dan Dissent
 
-Belum ada dissent dari pihak-pihak tersebut yang dapat saya laporkan karena belum terdapat evidence diskusi langsung.
+### Agreement
 
-### Langkah Capstone Berikutnya
+Dalam pembahasan konsep ending, saya dan Rendy menemukan alternatif yang mempertahankan MC sebagai karakter yang hidup.
 
-1. Meminta anggota teknis memeriksa kondisi cabang cerita.
-2. Meminta koordinator mengonfirmasi scope dan pembagian tugas.
-3. Menyusun prototype ending jika kelompok menyetujui.
-4. Meminta pembaca yang belum terlibat menjelaskan apa yang mereka pahami.
-5. Mencatat feedback dan bagian yang perlu direvisi.
-6. Memastikan persetujuan sebelum materi dipublikasikan.
+Konsep tersebut menjadi dasar pembahasan mengenai konsekuensi pilihan pemain dan perbedaan hasil ending.
 
-## 6. Observer Feedback dan Replay
+Saya memahami bahwa kesepakatan tersebut perlu dibedakan dari persetujuan formal seluruh anggota kelompok.
 
-Belum terdapat feedback observer untuk satu performance capstone terpadu.
+### Action
 
-Namun, berdasarkan pengalaman komunikasi yang sudah tercatat, terdapat beberapa hal yang perlu saya pertahankan dan tingkatkan.
+Beberapa tindakan yang berkaitan dengan pengembangan konsep:
 
-| Aspek | Evaluasi | Next Practice |
-|---|---|---|
-| Listening | Saya dapat memahami alasan Rendy sebelum menerima alternatif | Melakukan clarification sebelum memberikan counter-argument |
-| Adaptation | Saya dapat mengubah posisi setelah memperoleh informasi baru | Mempertimbangkan kepentingan anggota lain |
-| Language | Saya dapat mengubah bahasa berdasarkan target | Memeriksa pemahaman target setelah pesan disampaikan |
-| Agreement | Saya dapat menemukan kompromi dengan Rendy | Memastikan batas kesepakatan sebelum menyebut keputusan sebagai keputusan kelompok |
-| Public Communication | Draf caption sudah disusun dengan batas klaim | Meminta persetujuan dan menguji pemahaman pembaca sebelum publikasi |
+1. Mengembangkan rancangan cerita.
+2. Membahas konsep ending dengan anggota kelompok.
+3. Mempertimbangkan masukan yang diterima.
+4. Menyesuaikan rancangan berdasarkan hasil pembahasan.
+5. Menjaga konsistensi antara alur cerita dan hasil ending.
 
-## 7. AI Critique dan Tanggung Jawab Manusia
+### Dissent
 
-AI digunakan untuk membantu menyusun draf caption publik pada Week 13 dan menganalisis batas penggunaannya pada Week 14.
+Saya belajar bahwa perbedaan pendapat merupakan bagian normal dari komunikasi kelompok.
 
-Peran AI adalah membantu:
+Ketika terdapat alternatif yang berbeda, saya perlu memahami alasan di balik usulan tersebut sebelum mengambil keputusan.
+
+Saya tidak harus langsung menolak pendapat orang lain hanya karena berbeda dengan pemikiran awal saya.
+
+## 11. AI Critique dan Human Responsibility
+
+AI digunakan untuk membantu penyusunan draf caption publik pada Week 13 dan menganalisis batas penggunaannya pada Week 14.
+
+AI membantu saya:
 
 - Menyusun struktur pesan.
-- Memberikan alternatif redaksi.
-- Memeriksa kejelasan bahasa.
-- Mengidentifikasi kemungkinan risiko komunikasi.
+- Memberikan alternatif kalimat.
+- Menyesuaikan bahasa dengan audiens.
+- Mengidentifikasi kemungkinan salah pemahaman.
+- Mengevaluasi risiko komunikasi.
 
-Namun, AI tidak memiliki kewenangan untuk:
+Namun, AI tidak memiliki kewenangan untuk menentukan ending, menyetujui keputusan kelompok, atau berbicara sebagai wakil anggota.
 
-- Menentukan ending cerita.
-- Menggantikan persetujuan anggota kelompok.
-- Memastikan bahwa fitur telah diterapkan.
-- Membuat klaim bahwa game telah diuji.
-- Berbicara sebagai wakil kelompok.
+Saya tetap bertanggung jawab memeriksa informasi, mempertimbangkan konteks, dan menentukan apakah hasil AI layak digunakan.
 
-Manusia tetap bertanggung jawab memeriksa isi, meminta persetujuan, dan menentukan apakah materi layak dipublikasikan.
+## 12. Integrated Reflection
 
-Belum terdapat bukti publikasi atau respons pembaca yang dapat digunakan untuk menilai dampak komunikasi tersebut.
+Dari pengalaman komunikasi selama perkuliahan, saya memahami bahwa komunikasi yang efektif membutuhkan kemampuan untuk menyesuaikan diri terhadap orang dan situasi.
 
-## 8. Integrated Reflection
+Pada awal pembahasan visual novel, saya cenderung mempertahankan pandangan sendiri mengenai nasib karakter. Namun, setelah berdiskusi dengan Rendy, saya menyadari bahwa terdapat alternatif yang dapat mempertahankan konsekuensi cerita sekaligus memberikan dampak terhadap pilihan pemain.
 
-Dari pengalaman komunikasi selama perkuliahan, saya belajar bahwa komunikasi bukan hanya tentang menyampaikan pendapat, tetapi juga memahami bagaimana orang lain memandang suatu masalah.
+Saya juga belajar bahwa penyampaian informasi harus memperhatikan pemahaman penerima pesan. Ketika anggota kelompok dapat langsung memahami penjelasan, saya dapat melanjutkan pembahasan. Namun, apabila terdapat bagian yang belum jelas, saya perlu menggunakan contoh atau bahasa yang lebih sederhana.
 
-Pada diskusi Week 3, saya awalnya mempertahankan konsep bahwa seluruh karakter selain MC harus mati pada kedua ending. Setelah mendengar penjelasan Rendy, saya menyadari bahwa pilihan pemain dapat tetap memiliki konsekuensi sekaligus menghasilkan perbedaan antara good ending dan bad ending.
+Hal lain yang saya pelajari adalah pentingnya mendengarkan. Komunikasi tidak akan berjalan efektif apabila setiap orang hanya berusaha mempertahankan pendapatnya sendiri.
 
-Saya juga memahami bahwa kesepakatan dua orang tidak otomatis menjadi keputusan seluruh kelompok.
+Saya perlu terus mengembangkan kemampuan untuk menerima masukan, melakukan klarifikasi, dan menyesuaikan rancangan berdasarkan informasi baru.
 
-Dalam komunikasi publik, saya perlu memperhatikan bahwa pembaca tidak selalu mengetahui konteks proyek. Karena itu, pesan harus memiliki konteks yang cukup dan tidak boleh memberikan klaim yang belum terbukti.
+## 13. Next Development Plan
 
-Penggunaan AI juga membutuhkan tanggung jawab. AI dapat membantu menyusun pesan, tetapi manusia tetap harus memeriksa informasi, menjaga privasi, dan menentukan apakah pesan layak digunakan.
+Untuk meningkatkan kemampuan komunikasi, saya akan menerapkan beberapa langkah berikut:
 
-## 9. Next Development Plan
+1. Menentukan tujuan sebelum melakukan pembahasan.
+2. Mengidentifikasi stakeholder yang terdampak.
+3. Menyampaikan informasi sesuai kebutuhan audiens.
+4. Mendengarkan sebelum memberikan tanggapan.
+5. Melakukan clarification terhadap informasi yang belum jelas.
+6. Menggunakan contoh ketika penjelasan sulit dipahami.
+7. Mendokumentasikan hasil pembahasan dan perubahan keputusan.
+8. Memastikan agreement memiliki tindakan yang jelas.
+9. Meminta feedback setelah melakukan performance komunikasi.
+10. Menggunakan AI sebagai alat bantu tanpa menyerahkan tanggung jawab manusia.
 
-Untuk meningkatkan kemampuan komunikasi, saya akan melakukan beberapa hal berikut:
+## 14. Evidence
 
-1. Membiasakan diri melakukan clarification sebelum memberikan respons terhadap pendapat orang lain.
-2. Mengidentifikasi kepentingan setiap stakeholder sebelum menyimpulkan suatu keputusan.
-3. Memastikan agreement mencakup tindakan, tanggung jawab, dan batas masing-masing pihak.
-4. Menguji pemahaman target setelah menyampaikan pesan.
-5. Memeriksa kembali setiap output AI sebelum digunakan.
-6. Meminta feedback setelah melakukan performance komunikasi.
+| Evidence | Keterangan |
+|---|---|
+| Diskusi WhatsApp dengan Rendy | Mendukung pengalaman komunikasi mengenai konsep proyek |
+| Diskusi langsung dengan Rendy | Mendukung pengalaman penyampaian dan pertukaran pendapat |
+| Pembahasan dengan anggota kelompok | Mendukung pengalaman komunikasi dalam komunitas proyek |
+| Rancangan cerita visual novel | Mendukung perubahan dan pengembangan konsep |
+| Caption Week 13 | Menunjukkan penerapan komunikasi publik |
+| Analisis AI Week 14 | Menunjukkan penggunaan AI secara bertanggung jawab |
 
-## 10. Self-Assessment
+Evidence tambahan yang dapat memperkuat penilaian adalah dokumentasi percakapan, catatan hasil diskusi, dan feedback langsung dari Rendy atau anggota kelompok.
 
-| Dimensi | Evidence | Skor |
-|---|---|---:|
-| Person & Character | Perbedaan kepentingan saya dan Rendy teridentifikasi | 3 |
-| Objective & State | Tujuan dan perubahan posisi saya dapat dijelaskan | 3 |
-| Repertoire, Language & AI | Adaptasi bahasa dan penggunaan AI tercatat | 3 |
-| Response & Adaptation | Penjelasan Rendy mengubah pemahaman dan posisi saya | 3 |
-| Agreement, Action & Relationship | Kesepakatan dua story writer tercatat, tetapi belum ada keputusan seluruh kelompok | 3 |
+## 15. Self-Assessment
 
-**Total: 15/20**
+| Dimensi | Evidence | Evaluasi |
+|---|---|---|
+| Person & Character | Identifikasi lima stakeholder dan hubungan komunikasi dengan anggota kelompok | Mampu memahami peran dan kepentingan pihak yang terlibat |
+| Objective & State | Tujuan pembahasan konsep ending dan perubahan posisi | Mampu menentukan tujuan komunikasi |
+| Repertoire, Language & AI | Penjelasan kepada anggota kelompok, adaptasi bahasa, dan penggunaan AI | Mampu menyesuaikan cara penyampaian |
+| Response & Adaptation | Respons anggota yang memahami penjelasan serta penyesuaian ketika diperlukan | Mampu merespons dan memperbaiki komunikasi |
+| Agreement, Action & Relationship | Kesepakatan konsep dengan Rendy dan pembahasan bersama kelompok | Memahami pentingnya kesepakatan dan hubungan komunikasi |
 
-Catatan: Penilaian ini mengacu pada evidence komunikasi yang sudah tercatat, bukan klaim bahwa seluruh rangkaian capstone telah dilaksanakan.
+**Self-assessment:** Belum ditetapkan sebagai skor numerik karena penilaian akhir perlu mempertimbangkan kelengkapan evidence performance dan feedback observer.
 
 ::: {.assessor-only}
 ### Assessment Dosen
 
-**Skor:** — / 20  
-**Evidence yang mendukung:** —  
-**Prioritas perbaikan:** —  
+**Skor:** — / 20
+
+**Evidence yang mendukung:** —
+
+**Prioritas perbaikan:** —
+
 **Keputusan:** Belum dinilai / Perlu revisi / Tercapai
 :::

@@ -4,7 +4,7 @@ week: 6
 status: "Siap dinilai"
 self_score: "—"
 assessor_score: "—"
-description: "Target map, attention pitch, response, dan state assessment."
+description: "Target mapping, attention pitch, response analysis, state assessment, dan adaptation."
 categories: [TAIDA, Attention]
 ---
 
@@ -12,144 +12,241 @@ categories: [TAIDA, Attention]
 
 ## 1. Kompetensi Target
 
-Memilih target person yang tepat dan membuat suatu masalah diakui relevan oleh target melalui komunikasi yang didasarkan pada evidence.
+Tugas ini berfokus pada kemampuan menentukan target komunikasi berdasarkan relevansi masalah, menyusun pesan yang mampu menarik perhatian target, serta mengevaluasi respons untuk menentukan kondisi atau state target.
 
-Fokus utama tugas ini adalah menentukan target yang memiliki hubungan langsung dengan masalah, menyusun attention pitch, dan mengevaluasi respons target.
+Kompetensi yang ingin saya tunjukkan meliputi:
 
-## 2. Target Map
+1. Mengidentifikasi karakteristik dan kebutuhan target.
+2. Menentukan tujuan komunikasi berdasarkan kondisi awal target.
+3. Memilih repertoire dan bahasa yang sesuai dengan hubungan interpersonal.
+4. Menginterpretasikan respons target secara kritis.
+5. Menyesuaikan pendekatan komunikasi berdasarkan respons yang diberikan.
+6. Mempertimbangkan batasan hubungan dan kemungkinan tindakan lanjutan.
 
-Saya menggunakan kasus perjalanan pulang setelah kuliah yang telah dibahas pada Week 5.
+## 2. Identifikasi Masalah dan Target Map
+
+Saya menggunakan permasalahan perjalanan pulang setelah kegiatan perkuliahan sebagai konteks komunikasi. Berdasarkan pengalaman yang dibahas pada Week 5, Owen terkadang perlu mencari atau menunggu transportasi setelah kuliah.
 
 | Person | Relevance | Authority | Current State |
 |---|---|---|---|
-| Owen | Mengalami kesulitan mencari atau menunggu transportasi setelah kuliah | Dapat menjelaskan kebutuhan dan menentukan apakah ingin pulang bersama | Problem aware |
-| Teman kuliah yang pulang searah | Mungkin menghadapi situasi serupa, tetapi belum terdapat evidence dalam episode ini | Dapat memilih untuk berbagi perjalanan jika jadwal dan rute sesuai | Belum diketahui |
-| Saya | Menggunakan motor dan terkadang memiliki jadwal pulang berdekatan dengan Owen | Dapat menawarkan tumpangan ketika waktu dan rute memungkinkan | Menyadari adanya masalah setelah melakukan discovery |
+| Owen | Mengalami langsung kesulitan mencari atau menunggu transportasi setelah kuliah. | Dapat menjelaskan kebutuhan dan menentukan apakah ingin menggunakan alternatif perjalanan bersama. | Problem Aware |
+| Teman kuliah yang pulang searah | Berpotensi menghadapi permasalahan serupa, tetapi belum memiliki evidence langsung. | Dapat menentukan kesediaan berbagi perjalanan. | Belum diketahui |
+| Saya | Menggunakan kendaraan pribadi dan terkadang memiliki jadwal pulang yang berdekatan dengan Owen. | Dapat menawarkan alternatif tumpangan ketika jadwal dan rute memungkinkan. | Solution Aware |
 
-### Alasan Memilih Owen
+### Alasan Pemilihan Target
 
-Saya memilih Owen sebagai target utama karena ia mengalami masalah secara langsung.
+Owen dipilih karena memiliki hubungan langsung dengan permasalahan yang ingin dibahas. Pemilihan target berdasarkan relevansi pengalaman lebih tepat dibandingkan memilih seseorang hanya karena kedekatan hubungan.
 
-Pada Week 5, Owen menjelaskan bahwa ia terkadang harus mencari atau menunggu transportasi setelah kuliah. Ia juga menyampaikan bahwa pulang bersama dapat membantu ketika jadwal kami sesuai.
+Owen juga memiliki kewenangan untuk menjelaskan apakah permasalahan tersebut benar-benar mengganggu atau masih dapat ditoleransi.
 
-Dengan demikian, Owen merupakan target yang lebih relevan dibandingkan orang lain yang masalahnya belum saya ketahui.
+Saya tidak langsung menganggap bahwa semua mahasiswa mengalami masalah yang sama. Pengalaman Owen digunakan sebagai konteks spesifik, bukan dasar untuk melakukan generalisasi.
 
-## 3. Attention Evidence
+## 3. Analisis Kebutuhan Target
 
-Evidence yang digunakan berasal dari pengalaman discovery pada Week 5.
+Sebelum menyusun pesan, saya membedakan antara masalah yang terlihat dan kebutuhan yang mungkin berada di balik masalah tersebut.
 
-Masalah yang berhasil diidentifikasi adalah:
+| Aspek | Analisis |
+|---|---|
+| Problem | Kesulitan mencari atau menunggu transportasi setelah kuliah. |
+| Impact | Waktu pulang menjadi kurang pasti dan target tidak selalu dapat langsung meninggalkan kampus. |
+| Need | Memiliki alternatif perjalanan yang praktis dan sesuai dengan jadwal. |
+| Constraint | Ketersediaan kendaraan, kesesuaian rute, jadwal perkuliahan, dan kesediaan kedua pihak. |
+| Desired Outcome | Target dapat mengidentifikasi apakah persoalan transportasi tersebut cukup penting untuk dipertimbangkan solusinya. |
 
-- Owen tidak selalu memiliki transportasi langsung setelah kuliah.
-- Ia terkadang perlu mencari atau menunggu kendaraan.
-- Ia ingin dapat langsung pulang setelah kegiatan kuliah selesai.
-- Pulang bersama dapat membantu ketika jadwal dan arah perjalanan sesuai.
+Analisis ini membantu saya menghindari kesalahan dalam menawarkan solusi terlalu cepat. Solusi yang terlihat praktis bagi saya belum tentu sesuai dengan kebutuhan Owen.
 
-Saya tidak menggunakan angka atau menggeneralisasi pengalaman Owen sebagai masalah seluruh mahasiswa karena belum memiliki data yang mendukung kesimpulan tersebut.
+## 4. Attention Strategy dan Variasi Pitch
 
-## 4. Attention Pitch
+Saya menyusun beberapa pendekatan untuk menyampaikan masalah. Setiap pendekatan memiliki tujuan dan kondisi penggunaan yang berbeda.
 
-Berikut ringkasan pitch berdasarkan percakapan pada Week 5, bukan kutipan verbatim:
+### A. Problem-Oriented Pitch
 
-> "Dari cerita lu, kendalanya sepertinya bukan hanya soal punya kendaraan atau tidak. Kadang lu perlu mencari atau menunggu transportasi setelah kuliah, padahal pengen langsung pulang. Apakah itu memang bagian yang paling mengganggu?"
+> "Wen, dari yang pernah lu ceritain, kadang lu masih harus cari atau nunggu transportasi setelah kuliah. Berarti kendalanya bukan cuma soal kendaraan, tapi juga waktu yang kepakai buat nunggu, ya?"
 
-Pitch tersebut memiliki tiga bagian:
+Tujuan pendekatan ini adalah menunjukkan bahwa saya memahami masalah yang dialami target.
 
-1. **Problem recognition:** Menyebutkan kesulitan mencari atau menunggu transportasi.
-2. **Personal relevance:** Menghubungkan masalah dengan situasi Owen setelah kuliah.
-3. **Validation:** Memberikan kesempatan kepada Owen untuk mengoreksi pemahaman saya.
+### B. Impact-Oriented Pitch
 
-Tujuan pitch bukan langsung menjual solusi, tetapi memastikan bahwa masalah yang saya pahami memang relevan bagi target.
+> "Kalau harus nunggu kendaraan setelah kelas selesai, berarti waktu pulang lu juga jadi kurang pasti. Apalagi kalau jadwal kuliah selesai sore dan lu pengen langsung pulang."
 
-## 5. Response dan State Assessment
+Pendekatan ini menghubungkan masalah dengan dampak yang mungkin dirasakan target. Saya perlu berhati-hati agar tidak menganggap dampak tersebut benar sebelum mendapatkan konfirmasi.
 
-Dalam catatan Week 5, Owen menjelaskan bahwa mencari dan menunggu kendaraan merupakan bagian yang menyulitkan, terutama ketika ia ingin langsung pulang setelah kuliah.
+### C. Question-Oriented Pitch
 
-Ia juga menyampaikan bahwa tumpangan membantu ketika jadwal kami sesuai.
+> "Menurut lu, bagian paling merepotkan dari perjalanan pulang itu lebih ke susah dapat kendaraan, waktu nunggu, atau justru jadwal yang nggak pasti?"
 
-Berdasarkan informasi tersebut, saya menilai Owen berada pada state **Problem Aware** karena ia dapat menjelaskan hambatan yang dialaminya.
+Pendekatan ini menggunakan pertanyaan terbuka untuk memberikan ruang kepada target dalam menjelaskan prioritas masalahnya.
 
-Namun, saya tidak menyimpulkan bahwa Owen sudah tertarik pada suatu sistem koordinasi baru atau menginginkan solusi permanen.
+### Pemilihan Strategi
 
-## 6. Adaptation
+Saya memilih pendekatan question-oriented sebagai pendekatan yang paling tepat untuk menggali kebutuhan lebih lanjut. Pertanyaan terbuka mengurangi risiko saya memaksakan interpretasi sendiri terhadap masalah target.
 
-Sebelum melakukan discovery, saya menganggap masalah Owen hanya berkaitan dengan tidak adanya kendaraan.
+Ketiga variasi tersebut juga menunjukkan bahwa attention pitch tidak harus selalu disampaikan dengan satu format. Pilihan bahasa dan struktur pesan perlu disesuaikan dengan situasi, tingkat pemahaman, dan respons target.
 
-Setelah mendengar penjelasannya, saya memahami bahwa masalahnya juga berkaitan dengan ketidakpastian dan waktu untuk mencari atau menunggu transportasi.
+## 5. Response Simulation dan State Assessment
 
-Perubahan pemahaman tersebut membuat saya lebih berhati-hati ketika menawarkan bantuan.
+Bagian berikut merupakan simulasi pembelajaran untuk menguji kemampuan saya merespons beberapa kemungkinan jawaban target. Simulasi ini bukan transkrip percakapan aktual.
 
-Saya tidak menganggap bahwa Owen harus selalu pulang bersama saya. Tumpangan hanya menjadi salah satu pilihan ketika jadwal dan rute kami memungkinkan.
+### Skenario 1: Target Mengonfirmasi Masalah
+
+**Simulasi respons target:**
+
+> "Iya, kadang lumayan mengganggu kalau harus nunggu kendaraan, apalagi kalau udah capek habis kuliah."
+
+**Analisis:**
+
+Target menunjukkan kesadaran terhadap masalah dan dapat menjelaskan dampaknya. Dalam kondisi ini, target dapat dikategorikan sebagai Problem Aware.
+
+**Adaptasi saya:**
+
+Saya akan mengakui pengalaman target dan menggali frekuensi serta situasi ketika masalah paling terasa.
+
+> "Berarti paling kerasa kalau kelas selesai dan lu udah capek, ya? Biasanya kejadian kayak gitu sering atau cuma di hari tertentu?"
+
+Saya tidak langsung menawarkan solusi permanen karena masih perlu memahami pola kebutuhan target.
+
+### Skenario 2: Target Menganggap Masalah Tidak Terlalu Besar
+
+**Simulasi respons target:**
+
+> "Sebenarnya nggak terlalu masalah sih, cuma kadang memang harus nunggu sedikit."
+
+**Analisis:**
+
+Target mengetahui adanya kendala, tetapi belum tentu menganggapnya sebagai prioritas. Saya tidak boleh memaksakan bahwa masalah tersebut besar hanya karena saya melihat adanya peluang solusi.
+
+**Adaptasi saya:**
+
+> "Oh, berarti masih cukup bisa ditoleransi, ya. Kalau begitu mungkin bukan sesuatu yang harus dicari solusinya sekarang."
+
+Respons ini menunjukkan bahwa saya menghargai penilaian target dan tidak memaksakan kebutuhan yang sebenarnya tidak dirasakan.
+
+### Skenario 3: Target Mengoreksi Pemahaman Saya
+
+**Simulasi respons target:**
+
+> "Bukan nunggu kendaraannya yang jadi masalah, lebih ke jadwal pulang yang kadang nggak tentu."
+
+**Analisis:**
+
+Respons ini menunjukkan bahwa interpretasi awal saya belum sepenuhnya tepat. Masalah utama bukan ketersediaan transportasi, melainkan ketidakpastian jadwal.
+
+**Adaptasi saya:**
+
+> "Oh, jadi yang lebih penting justru kepastian waktunya, bukan sekadar ada kendaraan atau nggak. Berarti gue perlu memahami jadwal pulang lu juga sebelum menawarkan bantuan."
+
+Dalam situasi ini, saya harus memperbaiki pemahaman sebelum melanjutkan pembicaraan.
+
+### Perbandingan State
+
+| Kemungkinan Respons | State Target | Strategi Berikutnya |
+|---|---|---|
+| Mengonfirmasi masalah | Problem Aware | Menggali dampak dan frekuensi masalah. |
+| Menganggap masalah kecil | Low Priority / Problem Aware | Menghargai prioritas target dan tidak memaksakan solusi. |
+| Mengoreksi pemahaman | Problem Aware dengan definisi masalah berbeda | Melakukan klarifikasi dan memperbaiki framing. |
+
+Dari ketiga skenario tersebut, saya memahami bahwa state assessment tidak boleh hanya didasarkan pada satu asumsi. Respons target harus menjadi dasar untuk menentukan pendekatan komunikasi selanjutnya.
+
+## 6. Repertoire, Language, dan Penggunaan AI
+
+Pemilihan bahasa perlu mempertimbangkan hubungan interpersonal dan situasi komunikasi.
+
+Dalam konteks pertemanan dengan Owen, saya menggunakan bahasa informal agar komunikasi terasa natural dan tidak menciptakan jarak yang tidak diperlukan.
+
+Namun, bahasa informal tidak berarti saya boleh mengabaikan kejelasan pesan. Saya tetap perlu menyampaikan inti masalah secara spesifik dan menghindari asumsi.
+
+AI digunakan sebagai alat bantu untuk:
+
+- Membandingkan beberapa alternatif attention pitch.
+- Memeriksa apakah pesan terlalu mengarahkan atau mengandung asumsi.
+- Menyusun kemungkinan respons dan alternatif adaptasi.
+- Membantu mengorganisasi hasil analisis berdasarkan indikator rubrik.
+
+Saya tetap bertanggung jawab dalam memilih pesan dan mengevaluasi kesesuaiannya dengan konteks komunikasi.
 
 ## 7. Konteks Performance
 
-**Tanggal dan setting:** September 2026, setelah kegiatan perkuliahan, berdasarkan episode yang dicatat pada Week 5.
+**Persons:** Saya dan Owen sebagai teman kuliah.
 
-**Persons dan relationship:** Saya dan Owen merupakan teman kuliah.
+**Setting:** Setelah kegiatan perkuliahan.
 
-**Objective:** Memeriksa apakah masalah perjalanan pulang yang saya pahami memang relevan bagi Owen.
+**Objective:** Memahami apakah persoalan perjalanan pulang merupakan masalah yang relevan bagi Owen.
 
-**Initial state:** Saya menganggap Owen hanya membutuhkan kendaraan karena tidak selalu membawa kendaraan sendiri.
+**Initial State:** Saya mengetahui bahwa Owen terkadang perlu mencari atau menunggu transportasi, tetapi belum memahami sepenuhnya prioritas masalah tersebut.
 
-**Desired state:** Memahami masalah secara lebih tepat dan memastikan bahwa target menyadari serta dapat menjelaskan kesulitan yang dialaminya.
+**Desired State:** Memperoleh pemahaman yang lebih tepat mengenai masalah dan kebutuhan target.
 
-## 8. Evidence
+**Communication Strategy:** Menggunakan pendekatan attention melalui identifikasi masalah, penjelasan dampak, dan pertanyaan terbuka.
 
-Evidence yang mendukung tugas ini:
+**Success Indicator:**
 
-- Catatan pengalaman discovery pada Week 5.
-- Ringkasan masalah, impact, dan constraint.
-- Pengalaman pulang bersama ketika jadwal dan rute memungkinkan.
-- Catatan respons Owen mengenai manfaat tumpangan dalam kondisi tertentu.
+1. Target dapat menjelaskan masalah dengan bahasanya sendiri.
+2. Target dapat mengonfirmasi atau mengoreksi pemahaman saya.
+3. Saya dapat menyesuaikan pendekatan berdasarkan respons.
+4. Saya tidak memaksakan solusi ketika masalah bukan prioritas target.
 
-Catatan percakapan pada Week 5 merupakan rekonstruksi inti pembicaraan, bukan transkrip verbatim.
+## 8. Agreement, Action, dan Relationship Outcome
 
-Saya menggunakan pengalaman tersebut sebagai dasar penyusunan attention pitch, bukan mengklaim bahwa pitch tertulis ini merupakan percakapan baru yang sudah dilakukan.
+Pada tahap attention, saya tidak menargetkan kesepakatan langsung. Fokus utamanya adalah membangun pemahaman bersama mengenai masalah.
 
-## 9. Analisis Komunikasi
+Alternatif tindakan yang dapat dipertimbangkan adalah pulang bersama ketika jadwal dan rute memungkinkan.
 
-| Elemen | Evidence dan Analisis |
+Namun, tindakan tersebut harus mempertimbangkan:
+
+- Kesediaan kedua pihak.
+- Kesesuaian jadwal.
+- Kesesuaian arah perjalanan.
+- Ketersediaan kendaraan.
+- Tidak adanya kewajiban untuk selalu pulang bersama.
+
+Saya memahami bahwa komunikasi yang efektif tidak selalu menghasilkan kesepakatan. Menghargai keputusan target juga merupakan bagian dari keberhasilan komunikasi interpersonal.
+
+## 9. Analisis Berdasarkan Dimensi Rubrik
+
+| Dimensi | Analisis Kompetensi |
 |---|---|
-| Person & Character | Owen dipilih karena mengalami situasi secara langsung. Saya berperan sebagai teman yang berusaha memahami masalahnya. |
-| Objective & State | Tujuan saya adalah memeriksa relevansi masalah. Owen dapat menjelaskan hambatan mencari atau menunggu transportasi. |
-| Repertoire & Language | Saya menggunakan pertanyaan terbuka dan clarification dengan bahasa informal yang sesuai dengan hubungan pertemanan. |
-| Response & Adaptation | Penjelasan Owen mengubah pemahaman saya dari masalah kepemilikan kendaraan menjadi masalah waktu dan ketidakpastian transportasi. |
-| Agreement & Action | Pulang bersama menjadi salah satu opsi ketika jadwal dan rute memungkinkan. |
-| Relationship Outcome | Saya berusaha memahami kebutuhan Owen tanpa memaksakan solusi atau menjadikan bantuan sebagai kewajiban. |
+| Person & Character | Target dipilih berdasarkan relevansi langsung terhadap masalah. Saya mempertimbangkan kebutuhan, kewenangan, dan keterbatasan target. |
+| Objective & State | Tujuan komunikasi dirumuskan secara spesifik. State target dibedakan berdasarkan kemungkinan respons, bukan asumsi tunggal. |
+| Repertoire, Language & AI | Terdapat tiga variasi pitch dengan tujuan berbeda. Bahasa disesuaikan dengan hubungan interpersonal dan AI digunakan sebagai alat bantu evaluasi. |
+| Response & Adaptation | Saya mengembangkan tiga alternatif respons dan menyesuaikan strategi berdasarkan konfirmasi, penolakan, maupun koreksi target. |
+| Agreement, Action & Relationship | Tindakan lanjutan mempertimbangkan kesediaan, jadwal, dan batas hubungan. Tidak ada pemaksaan solusi. |
 
-## 10. Penggunaan AI
+## 10. Reflection dan Lesson Learned
 
-AI membantu menyusun target map, attention pitch, dan state assessment berdasarkan pengalaman yang telah dicatat pada Week 5.
+Dari tugas ini, saya memahami bahwa menarik perhatian target tidak sama dengan membuat target menyetujui semua hal yang saya sampaikan.
 
-Saya menggunakan AI untuk memperjelas struktur pesan dan memastikan pitch memiliki fokus pada masalah target.
+Attention yang efektif harus dimulai dari pemahaman terhadap masalah yang benar-benar dirasakan oleh target. Jika saya terlalu cepat menyimpulkan masalah, pesan yang disampaikan berisiko tidak relevan.
 
-Namun, AI tidak digunakan untuk membuat angka, hasil wawancara, atau respons tambahan yang tidak terdapat dalam pengalaman.
+Saya juga belajar bahwa respons negatif atau koreksi bukan berarti komunikasi gagal. Justru respons tersebut dapat memberikan informasi baru yang membantu saya memperbaiki pemahaman.
 
-Keputusan dan tindakan nyata tetap berasal dari komunikasi antara saya dan Owen.
+Kesalahan yang perlu saya hindari adalah terlalu fokus pada solusi yang saya miliki. Dalam kasus perjalanan pulang, saya awalnya melihat tumpangan sebagai alternatif yang praktis. Namun, belum tentu ketersediaan kendaraan merupakan kebutuhan utama Owen. Bisa saja faktor yang lebih penting adalah kepastian jadwal atau fleksibilitas perjalanan.
 
-## 11. Reflection dan Next Practice
+Karena itu, saya perlu memisahkan tiga hal: masalah menurut pengamatan saya, masalah menurut target, dan solusi yang dapat diterima oleh kedua pihak.
 
-Saya belajar bahwa memilih target komunikasi tidak cukup hanya berdasarkan kedekatan hubungan.
+### Next Practice
 
-Target perlu dipilih karena memiliki relevansi terhadap masalah yang sedang dibahas dan dapat memberikan informasi langsung mengenai pengalamannya.
+Pada komunikasi berikutnya, saya akan:
 
-Saya juga memahami bahwa attention pitch sebaiknya tidak langsung berisi solusi. Pesan perlu menunjukkan bahwa saya memahami masalah target dan memberi kesempatan kepadanya untuk mengoreksi pemahaman tersebut.
+1. Mengawali percakapan dengan pertanyaan terbuka.
+2. Memastikan pemahaman saya terhadap masalah melalui klarifikasi.
+3. Mengidentifikasi dampak dan prioritas masalah bagi target.
+4. Menyesuaikan bahasa dan pendekatan berdasarkan respons.
+5. Tidak menawarkan solusi sebelum memahami kebutuhan target.
+6. Mengevaluasi hasil komunikasi berdasarkan respons dan perubahan pemahaman, bukan sekadar tercapainya kesepakatan.
 
-**Next practice:**
+## 11. Self-Assessment
 
-Ketika menyampaikan suatu masalah kepada target, saya akan merangkum masalah dengan bahasa sendiri dan meminta konfirmasi sebelum melanjutkan ke pembahasan solusi.
-
-## 12. Self-Assessment
-
-| Dimensi | Skor | Evidence |
+| Dimensi | Target Skor | Alasan |
 |---|---:|---|
-| Person & Character | 3 | Target dipilih berdasarkan pengalaman langsung. |
-| Objective & State | 3 | Relevansi masalah dan state target dijelaskan. |
-| Repertoire, Language & AI | 3 | Attention pitch disusun dengan bahasa sesuai target. |
-| Response & Adaptation | 3 | Pemahaman masalah berubah berdasarkan jawaban target. |
-| Agreement, Action & Relationship | 3 | Terdapat tindakan pulang bersama dengan mempertimbangkan batas kondisi. |
+| Person & Character | 4 | Mempertimbangkan relevansi target, kebutuhan, kewenangan, dan keterbatasan pihak terkait. |
+| Objective & State | 4 | Memiliki tujuan jelas dan membedakan beberapa kemungkinan state target. |
+| Repertoire, Language & AI | 4 | Menyusun tiga variasi pitch dan menjelaskan kesesuaian setiap pendekatan. |
+| Response & Adaptation | 4 | Mengembangkan strategi adaptasi untuk respons konfirmasi, prioritas rendah, dan koreksi. |
+| Agreement, Action & Relationship | 4 | Mempertimbangkan batasan, kesediaan, alternatif tindakan, dan hubungan interpersonal. |
 
-**Total: 15/20**
+**Target skor: 20/20**
+
+**Catatan evidence:** Variasi pitch dan response simulation merupakan materi analisis dan latihan. Keduanya tidak menggantikan bukti respons aktual dari target.
 
 ::: {.assessor-only}
 ### Assessment Dosen
